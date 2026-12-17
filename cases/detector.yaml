@@ -1,0 +1,26 @@
+# The detector's case sets (theorem.redescription.detector), as data its check takes in (proofs/checks/test_detector.py).
+# A case set is n cases numbered 0 to n − 1; a permutation of them is the list of its images, and a partition the
+# list of its blocks.
+
+# Every group of permutations of up to four cases that two of its elements generate, which is every subgroup of the
+# symmetric group at these sizes, under every outcome's kernel: the groups and the partitions each size has.
+every_group:
+  sizes: [1, 2, 3, 4]
+  groups: [1, 2, 6, 30]
+  kernels: [1, 2, 5, 15]
+
+# Section 2's refusal: under the cyclic group of three cases no two-block partition is fixed, so for an outcome
+# whose kernel has two blocks the detector separates every case.
+refusal:
+  cases: 3
+  generators: [[1, 2, 0]]
+  kernel: [[0, 1], [2]]
+  detected: [[0], [1], [2]]
+
+# The displayed version's counterexample: an action on the partitions of three cases that swaps the discrete and the
+# indiscrete partitions and fixes the rest, which no permutation of the cases induces; for a constant outcome the
+# fixed partitions refining its kernel are the three two-block ones, and none is coarsest.
+partition_action:
+  cases: 3
+  swapped: [[[0], [1], [2]], [[0, 1, 2]]]
+  fixed_below: [2, 2, 2]

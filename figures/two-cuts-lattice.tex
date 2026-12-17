@@ -1,0 +1,14 @@
+% GENERATED from figures/__init__.py by `make generate`; edit the source, not this file.
+\begin{tikzpicture}[x=0.045\linewidth, y=0.045\linewidth, >=stealth, every node/.style={font=\small}]
+\node[draw, double, thick, rounded corners=3pt, align=center, inner sep=4pt] (p0) at (0,0) {$\{abc\}$\\ $0$};
+\node[draw, thick, rounded corners=3pt, align=center, inner sep=4pt] (p1) at (-6,-4) {$\{a \mid bc\}$\\ $1$};
+\node[draw, thick, rounded corners=3pt, align=center, inner sep=4pt] (p2) at (0,-4) {$\{ab \mid c\}$\\ $1$};
+\node[draw, dashed, rounded corners=3pt, align=center, inner sep=4pt] (p3) at (6,-4) {$\{ac \mid b\}$\\ $2$};
+\node[draw, dashed, rounded corners=3pt, align=center, inner sep=4pt] (p4) at (0,-8) {$\{a \mid b \mid c\}$\\ $2$};
+\draw (p1) -- (p0);
+\draw (p2) -- (p0);
+\draw (p3) -- (p0);
+\draw (p4) -- (p1);
+\draw (p4) -- (p2);
+\draw (p4) -- (p3);
+\end{tikzpicture}

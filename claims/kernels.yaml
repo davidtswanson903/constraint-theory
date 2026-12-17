@@ -1,0 +1,228 @@
+# Each theory's kernel, beside the claims: the objects it individuates, the measurable quantities, which pairs it
+# tells apart, and the relations over its classes. Every entry is taken from the definition that states it, named
+# under defined_by, which is a record of that theory's admitted class (theories.yaml). An object's key is the labels
+# table's row that names it, or with a name of its own where the table has none; a relation's relates lists the objects it
+# relates, and a quantity or a relation the table names gives its row under label. Every text here is a form, its
+# technical words tokens of the labels table, so the relabeling test renders it under a permuted table as it renders
+# the records.
+# Beside them, what each theory's disclosure (disclosure/) states of it: its candidates and, where its definition
+# names them, its constraints, each the definition's own words, a span the validator finds word for word in the
+# display's statement, a constraint naming under rejection the construction that exhibits what it forbids
+# (ct.disclosure); and, taken from a received statement with its source under read_from, a quantity left to
+# measurement (fillable) and the core object as mathematics (core).
+
+account:
+  candidates:
+    form: 'a set X of *⟦candidate:plural⟧*'
+    defined_by: term.theory
+  core:
+    object: description
+    words: 'the object is a map, its kernel a partition, the apparatus the partition lattice'
+    read_from: 'as received with the specification of the disclosure format'
+  objects:
+  - key: candidate
+    carrier: 'x ∈ X, the set a ⟦formal_theory⟧ judges'
+    defined_by: term.theory
+  - key: description
+    carrier: 'd: X → Y, from what is available at a ⟦site⟧ to what is recorded there'
+    defined_by: term.theory
+  - key: grain
+    carrier: 'ker d = {(x, x′) : d(x) = d(x′)}, a partition of X'
+    defined_by: term.theory
+  - key: block
+    carrier: 'a class of ker d, and q: X → X/ker d taking each element to its class'
+    defined_by: term.theory
+  - key: verdict
+    carrier: 'v: X → {0, 1} with v = w ∘ q'
+    defined_by: term.theory
+  - key: formal_theory
+    carrier: 'a ⟦grain⟧ on X with a ⟦verdict⟧'
+    defined_by: term.theory
+  - key: admitted_class
+    carrier: 'A = v⁻¹(1)'
+    defined_by: term.theory
+  - key: course
+    carrier: '(xₜ), one state of X at each step of a ⟦span⟧ T'
+    defined_by: term.hold
+  - key: hold
+    carrier: 'ι, a partition of X stipulated unchanged over T'
+    defined_by: term.hold
+  - key: crossing
+    carrier: 'a step t whose states xₜ and xₜ₊₁ lie in different ⟦block:plural⟧ of ι'
+    defined_by: term.hold
+  - key: relabeling
+    carrier: 'a substitution on a representation leaving its kernel and the relations over its classes as they are'
+    defined_by: term.constraint
+  - key: constraint
+    carrier: 'X/ker d with the relations its formalizations induce on the ⟦block:plural⟧, up to isomorphism commuting with q'
+    defined_by: term.constraint
+  - key: about_reality
+    carrier: 'a ⟦formal_theory⟧ over ⟦description:plural⟧ of reality whose rejected set v⁻¹(0) is not empty'
+    defined_by: term.proper
+  - key: typing_disclosure
+    carrier: 'the ⟦candidate:plural⟧, the ⟦grain⟧, the ⟦constraint⟧ stated, the ⟦admitted_class⟧ and each claim''s standing'
+    defined_by: term.disclosure
+  - key: inference_disclosure
+    carrier: 'which claims are derived and from what, which are filed from the record, which are fitted to one'
+    defined_by: term.disclosure
+  - key: cut
+    carrier: 'the ⟦site⟧, ⟦grain⟧ and ⟦registers:gerund⟧ sequence of a ⟦description⟧, each a ⟦hold⟧ over the ⟦span⟧ it ⟦registers⟧'
+    defined_by: term.cut
+  quantities:
+  - symbol: '⟦rate⟧(ι)'
+    label: rate
+    measures: 'the ⟦crossing:plural⟧ of ι per unit of T, a rational number'
+    defined_by: term.hold
+    fillable: 'as received, the labels table notes the ⟦rate⟧ as the fillable'
+  - symbol: 'the drift ι survives'
+    label: tolerance
+    measures: 'the drift under which what requires the ⟦hold⟧ is still served'
+    defined_by: term.hold
+  told_apart:
+  - form: 'two ⟦candidate:plural⟧ x, x′ exactly when d(x) ≠ d(x′): the ⟦grain⟧ declares which pairs are told apart, and a ⟦verdict⟧ separates no pair within a ⟦block⟧'
+    defined_by: term.theory
+  - form: 'two states of a ⟦course⟧, by the ⟦hold⟧ ι, exactly when they lie in different ⟦block:plural⟧ of ι'
+    defined_by: term.hold
+  - form: 'two representations of a ⟦formal_theory⟧ only where they differ in what a ⟦relabeling⟧ leaves as it is: the kernel and the relations over its classes'
+    defined_by: term.constraint
+  relations:
+  - name: 'the ⟦verdict⟧ on the ⟦block:plural⟧'
+    form: 'w: X/ker d → {0, 1} with v = w ∘ q'
+    relates: [block]
+    defined_by: term.theory
+  - name: 'a ⟦crossing⟧'
+    label: crossing
+    form: 'a step t of a ⟦course⟧ and a ⟦hold⟧ ι it leaves, [xₜ]ι ≠ [xₜ₊₁]ι'
+    relates: [course, hold]
+    defined_by: term.hold
+  - name: 'factoring'
+    form: 'dₖ₊₁ = fₖ ∘ dₖ, the ⟦sole_channel⟧ along a chain of ⟦description:plural⟧ when each later one factors so'
+    relates: [description, description]
+    defined_by: term.channel
+  - name: 'the induced relations'
+    form: 'the relations a formalization induces on X/ker d, which a ⟦relabeling⟧ carries onto their images'
+    relates: [block]
+    defined_by: term.constraint
+  - name: 'rejection'
+    form: 'v(x) = 0, the ⟦candidate:plural⟧ whose exhibition certifies ⟦properness⟧'
+    relates: [candidate, verdict]
+    defined_by: term.proper
+
+reality:
+  candidates:
+    form: 'arrangements of ⟦site:plural⟧, ⟦hop:plural⟧ and ⟦description:plural⟧ at ⟦event:plural⟧'
+    defined_by: term.reach.theory
+  constraints:
+  - label: situatedness
+    form: 'every ⟦description⟧ is made at an ⟦event⟧ e and *⟦registers⟧* only its ⟦cone⟧, that is, d(w) = g(w|C(e)) for some g'
+    defined_by: term.reach.theory
+    rejection: situatedness
+  - label: finite_reach
+    form: 'there are bounds r, τ > 0 such that every ⟦hop⟧ (s′, t′) → (s, t) has ρ(s′, s) ≤ r and t − t′ ≥ τ'
+    defined_by: term.reach.theory
+    rejection: finite_reach
+  objects:
+  - key: site
+    carrier: 's ∈ S, a finite set of at least two with a metric ρ'
+    defined_by: term.reach.theory
+  - key: event
+    carrier: 'e = (s, t) ∈ S × 𝕋, 𝕋 a finite set of times in ℝ'
+    defined_by: term.reach.theory
+  - key: assignment
+    carrier: 'w: E → V, V a set of at least two values'
+    defined_by: term.reach.theory
+  - key: cone
+    carrier: 'C(e) = {e′ : e′ ≼ e} ⊆ E'
+    defined_by: term.reach.theory
+  - key: description
+    carrier: 'd, a map on all ⟦assignment:plural⟧, made at an ⟦event⟧'
+    defined_by: term.reach.theory
+  quantities:
+  - symbol: 'ρ(s′, s)'
+    measures: 'the distance from one ⟦site⟧ to another'
+    defined_by: term.reach.theory
+  - symbol: 't − t′'
+    measures: 'the time from one ⟦event⟧ to another'
+    defined_by: term.reach.theory
+  - symbol: 'r, τ'
+    label: finite_reach
+    measures: 'the bounds on every ⟦hop⟧: ρ(s′, s) ≤ r and t − t′ ≥ τ'
+    defined_by: term.reach.theory
+  told_apart:
+  - form: 'two ⟦event:plural⟧ exactly when their ⟦site:plural⟧ or their times differ'
+    defined_by: term.reach.theory
+  - form: 'two ⟦assignment:plural⟧ exactly when some ⟦event⟧ takes different values under them'
+    defined_by: term.reach.theory
+  - form: 'two ⟦assignment:plural⟧, by a ⟦description⟧ at e, only when they differ on C(e): ⟦situatedness⟧'
+    defined_by: term.reach.theory
+  relations:
+  - name: 'a ⟦hop⟧'
+    label: hop
+    form: 'e′ → e, what is at e′ bearing directly on e'
+    relates: [event, event]
+    defined_by: term.reach.theory
+  - name: '⟦reach⟧'
+    label: reach
+    form: 'e′ ≼ e, the reflexive and transitive closure of the ⟦hop:plural⟧'
+    relates: [event, event]
+    defined_by: term.reach.theory
+  - name: 'fixing'
+    label: fixes
+    form: 'a ⟦description⟧ at e ⟦fixes⟧ the value at e′ when every two ⟦assignment:plural⟧ it records alike agree at e′'
+    relates: [description, event]
+    defined_by: term.reach.theory
+
+selection:
+  candidates:
+    form: 'records of two censuses with their parentage'
+    defined_by: term.selection.theory
+  constraints:
+  - label: descent
+    form: 'every member of P′ ⟦descent:verb⟧ from members of P, Σᵢ aⱼᵢ = 1 for every j, with one weight of 1 for an
+      asexual parent and two of ½ for two parents'
+    defined_by: term.selection.theory
+    rejection: descent
+  - label: faithful_transmission
+    form: "each offspring's trait is its parents' mean, z′ⱼ = Σᵢ aⱼᵢ zᵢ"
+    defined_by: term.selection.theory
+    rejection: faithful_transmission
+  objects:
+  - key: census
+    name: 'a census'
+    carrier: 'P, a finite set of members of a population, and P′ the next'
+    defined_by: term.selection.theory
+  - key: parentage
+    name: 'the parentage'
+    carrier: 'aⱼᵢ ≥ 0 for each j ∈ P′ and i ∈ P'
+    defined_by: term.selection.theory
+  quantities:
+  - symbol: 'z, z′'
+    measures: 'the trait, measured at P and at P′'
+    defined_by: term.selection.theory
+  - symbol: 'wᵢ = Σⱼ aⱼᵢ'
+    measures: 'the fitness of i'
+    defined_by: term.selection.theory
+  - symbol: 'z′ᵢ = Σⱼ aⱼᵢ z′ⱼ / wᵢ, Δzᵢ = z′ᵢ − zᵢ'
+    measures: 'the mean trait of the offspring of i, and its change'
+    defined_by: term.selection.theory
+  - symbol: 'w̄, Cov, Var'
+    measures: 'the mean fitness, covariances and variances, taken uniformly over P'
+    defined_by: term.selection.theory
+  told_apart:
+  - form: 'two members of a census as the census lists them, and two records of two censuses exactly when their parentage or their traits differ'
+    defined_by: term.selection.theory
+  relations:
+  - name: 'parentage'
+    form: 'aⱼᵢ > 0, j an offspring of i'
+    relates: [census, census]
+    defined_by: term.selection.theory
+  - name: '⟦descent⟧'
+    label: descent
+    form: 'Σᵢ aⱼᵢ = 1 for every j ∈ P′'
+    relates: [census, census]
+    defined_by: term.selection.theory
+  - name: '⟦faithful_transmission⟧'
+    label: faithful_transmission
+    form: 'z′ⱼ = Σᵢ aⱼᵢ zᵢ for every j ∈ P′'
+    relates: [census, census]
+    defined_by: term.selection.theory

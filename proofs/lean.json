@@ -1,0 +1,1223 @@
+{
+  "toolchain": "leanprover/lean4:v4.34.0",
+  "packages": {
+    "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+    "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+    "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+    "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+    "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+    "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+    "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+    "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+    "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204"
+  },
+  "sources": "322accdf0d1d8067cc5fd34b67b085c855a8730e2b624c049e9f2d8d2dad6974",
+  "declarations": {
+    "CT.Arrangement": {
+      "module": "CT.Reach",
+      "kind": "other",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.Arrangement.FiniteReach": {
+      "module": "CT.Reach",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.Arrangement.Situated": {
+      "module": "CT.Reach",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.Arrangement.cone": {
+      "module": "CT.Reach",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.Arrangement.reach": {
+      "module": "CT.Reach",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.Course": {
+      "module": "CT.Free",
+      "kind": "other",
+      "axioms": []
+    },
+    "CT.CourseModel": {
+      "module": "CT.Fitted",
+      "kind": "other",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.CourseRecord": {
+      "module": "CT.Registerable",
+      "kind": "other",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.Descent": {
+      "module": "CT.Selection",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.Event": {
+      "module": "CT.Reach",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.FaithfulTransmission": {
+      "module": "CT.Selection",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.Fixes": {
+      "module": "CT.Reach",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.FormalTheory": {
+      "module": "CT.Basic",
+      "kind": "other",
+      "axioms": []
+    },
+    "CT.FormalTheory.admitted": {
+      "module": "CT.Basic",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.FormalTheory.grain": {
+      "module": "CT.Basic",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.IsFixedBy": {
+      "module": "CT.Detector",
+      "kind": "def",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "CT.IsFree": {
+      "module": "CT.Free",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.IsProper": {
+      "module": "CT.Basic",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.KeptBy": {
+      "module": "CT.Budget",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.RejectsRecord": {
+      "module": "CT.Registerable",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.SoleChannel": {
+      "module": "CT.Basic",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.Sustainable": {
+      "module": "CT.Sustainable",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.admission_not_identification": {
+      "module": "CT.Admission",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.admits_alike": {
+      "module": "CT.Admission",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.admitted_ssubset_univ": {
+      "module": "CT.Thesis",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.agree_on_records": {
+      "module": "CT.Exclusion",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.block_function_const": {
+      "module": "CT.Ledger",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.bot_mem_fixed_le_ker": {
+      "module": "CT.Detector",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.card_crossings_le_sum_writes": {
+      "module": "CT.Budget",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.card_relays_of_chain": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.carries_of_pullback_eq": {
+      "module": "CT.Relations",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "CT.checkedPairs": {
+      "module": "CT.Basic",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.checkedPairs_eq_empty_of_ker_eq": {
+      "module": "CT.Certify",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.checkedPairs_eq_ker_diff": {
+      "module": "CT.Certify",
+      "kind": "theorem",
+      "axioms": []
+    },
+    "CT.checkedPairs_props": {
+      "module": "CT.Certify",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.checkedPairs_self": {
+      "module": "CT.Certify",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.comp_eq_of_merges": {
+      "module": "CT.Certify",
+      "kind": "theorem",
+      "axioms": []
+    },
+    "CT.cone_subset_cone_of_reach": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.consistent_grains_eq_Iic": {
+      "module": "CT.Certify",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.consistent_record_of_le_ker": {
+      "module": "CT.Owed",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.constraint_of_proper": {
+      "module": "CT.Thesis",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.cov": {
+      "module": "CT.Selection",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings": {
+      "module": "CT.Basic",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_bot_subset_of_two_states": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_empty_of_rate_zero": {
+      "module": "CT.Ledger",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_eq_empty_iff": {
+      "module": "CT.Free",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_eq_empty_of_rate_eq_zero": {
+      "module": "CT.Budget",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_firstCut": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_inf": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_lastCut": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_onCourse": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_subset_and_drift_le": {
+      "module": "CT.Ledger",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_subset_and_rate_le_of_le": {
+      "module": "CT.Budget",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.crossings_subset_of_le": {
+      "module": "CT.Budget",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.dist_le_card_toFinset_sub_one_mul": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.dist_le_of_fixes": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.dist_le_of_reach": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.distinguishes_iff_not_comp": {
+      "module": "CT.Fitted",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.eq_bot_or_eq_top_of_card_le_two": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.eq_iff_eq_of_ker_eq": {
+      "module": "CT.Orbit",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_checkedPairs_ne_swap": {
+      "module": "CT.Certify",
+      "kind": "theorem",
+      "axioms": []
+    },
+    "CT.exists_eq_comp_of_merges": {
+      "module": "CT.Fitted",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_equiv_carrying_iff": {
+      "module": "CT.Relations",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_equiv_comp_iff_ker_eq": {
+      "module": "CT.Orbit",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_finest_of_small": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_finest_of_two_states": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_hops_of_reach": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_isLeast_iff_sInf_minimal": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_minimal_le": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_renaming_changes_wordJoin": {
+      "module": "CT.Join",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.exists_swap_moves_pair": {
+      "module": "CT.Join",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.finite_Iic_onCourse": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.firstCut": {
+      "module": "CT.Sustainable",
+      "kind": "def",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "CT.fisher": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.fitness": {
+      "module": "CT.Selection",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.fitted_agrees": {
+      "module": "CT.Fitted",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.fitted_model_unseparated": {
+      "module": "CT.Fitted",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.grain": {
+      "module": "CT.Basic",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.holds_iff_of_universal": {
+      "module": "CT.Universal",
+      "kind": "theorem",
+      "axioms": []
+    },
+    "CT.inducedMap": {
+      "module": "CT.Orbit",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice"
+      ]
+    },
+    "CT.inducedMap_comp": {
+      "module": "CT.Orbit",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.inducedMap_injective": {
+      "module": "CT.Orbit",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.inducedMap_surjective": {
+      "module": "CT.Orbit",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.isFree_iff": {
+      "module": "CT.Free",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.isFree_iff_forall_step": {
+      "module": "CT.Free",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.isFree_iff_kept_at_zero": {
+      "module": "CT.Free",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.isFree_of_rate_eq_zero": {
+      "module": "CT.Ledger",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.isGreatest_sSup_fixed_le_ker": {
+      "module": "CT.Detector",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.isLeast_sInf_minimal": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.ker_comp_equiv": {
+      "module": "CT.Join",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.ker_eq_of_eq_comp": {
+      "module": "CT.Orbit",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.ker_first_le_of_soleChannel": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.ker_le_ker_of_eq_comp": {
+      "module": "CT.Coarsening",
+      "kind": "theorem",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "CT.ker_le_ker_of_le_of_soleChannel": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.ker_le_ker_top_of_soleChannel": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.kernelTheory": {
+      "module": "CT.Thesis",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.lag_of_fixes": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.lastCut": {
+      "module": "CT.Sustainable",
+      "kind": "def",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "CT.le_ker_of_factors": {
+      "module": "CT.Thesis",
+      "kind": "theorem",
+      "axioms": []
+    },
+    "CT.le_of_le_onCourse": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": []
+    },
+    "CT.lewontin": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.mean": {
+      "module": "CT.Selection",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.mean_fitness_mul_mean_eq": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.mean_fitness_pos": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.mean_sub": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.mem_cone_of_fixes": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.moveBlocks": {
+      "module": "CT.Detector",
+      "kind": "def",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "CT.moveBlocks_inv_cancel": {
+      "module": "CT.Detector",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.moveBlocks_mono": {
+      "module": "CT.Detector",
+      "kind": "theorem",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "CT.no_contrast_of_universal": {
+      "module": "CT.Universal",
+      "kind": "theorem",
+      "axioms": []
+    },
+    "CT.not_comp_of_distinguishes": {
+      "module": "CT.Fitted",
+      "kind": "theorem",
+      "axioms": []
+    },
+    "CT.not_fixes_present": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.not_fixes_system_present": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.not_rejected_of_admitted": {
+      "module": "CT.Admission",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.not_rejectsRecord_of_card_le_one": {
+      "module": "CT.Registerable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.not_sustainable_of_le_cuts": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.offspringSum": {
+      "module": "CT.Selection",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.onCourse": {
+      "module": "CT.Sustainable",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.owed_core": {
+      "module": "CT.Owed",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.price": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.pullback": {
+      "module": "CT.Relations",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.pullback_eq_of_carries": {
+      "module": "CT.Relations",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.rate": {
+      "module": "CT.Basic",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.rate_inf_onCourse": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.rate_le_of_kept": {
+      "module": "CT.Budget",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.rate_nonneg": {
+      "module": "CT.Budget",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sInf_minimal_eq_of_isLeast": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sSup_isFixedBy": {
+      "module": "CT.Detector",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.selection_term_eq_zero": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.site_eq_of_fixes_same_time": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.situated_combination": {
+      "module": "CT.Reach",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sound_admits_record": {
+      "module": "CT.Exclusion",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.stepPartition": {
+      "module": "CT.Free",
+      "kind": "def",
+      "axioms": []
+    },
+    "CT.stepPartition_le_iff": {
+      "module": "CT.Free",
+      "kind": "theorem",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sum_fitness_eq_card": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sum_offspringSum_eq": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sum_parentage_eq_one": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sustainable_cuts": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sustainable_of_le": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sustainable_sInf_of_steps_le_one": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.sustainable_top": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.three_points_no_finest": {
+      "module": "CT.Sustainable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.two_le_card_of_rejects": {
+      "module": "CT.Registerable",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.var": {
+      "module": "CT.Selection",
+      "kind": "def",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.var_eq_mean_sq_dev": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.var_eq_zero_iff": {
+      "module": "CT.Selection",
+      "kind": "theorem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "CT.wordJoin": {
+      "module": "CT.Join",
+      "kind": "def",
+      "axioms": []
+    }
+  }
+}

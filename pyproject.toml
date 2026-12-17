@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "constraint-theory"
+version = "1.0.0"
+description = "The claims, proofs, exact checks and generated tables of a paper on constraint theories."
+requires-python = ">=3.14"
+dependencies = ["pyyaml>=6.0", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+# The package ct: its root in src/ct, each part in the folder named for what it holds.
+[tool.setuptools]
+packages = ["ct", "ct.lattice", "ct.labels", "ct.validator", "ct.tables", "ct.figures", "ct.disclosure", "repokit"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+"ct.lattice" = "lattice"
+"ct.labels" = "labels"
+"ct.validator" = "validator"
+"ct.tables" = "tables"
+"ct.figures" = "figures"
+"ct.disclosure" = "disclosure"
+
+[tool.repokit]
+package = "ct"
+# The Lean project, and the paper labels its propositions by their claim keys, as its displays are headed.
+lean = "proofs/lean"
+lean_labels = "claims"
+# Its equations are labelled by the same keys: a function carries the key of the display whose formula it computes.
+equation_labels = "claims"
+# The table of those equations, their functions and their checks stands in the README alone, and Appendix B points to
+# the README for it: the paper's appendix keeps the table of displays and leaves the rest to the repository.
+equation_table = "readme"
+# The parts beyond the tables and figures whose generated text `make generate` writes: the disclosures.
+offers = ["disclosure"]
+# The generated LaTeX, the paper's parts and the tables' LaTeX, is written only where the paper takes it in; a table
+# the paper does not set is shown on its page in tables/ alone.
+latex_written = "inputs"
+
+# The public tree is laid out by the paper's own specification: the records in claims/, the proofs and their stored
+# report in proofs/, the generated tables in tables/, the paper and its generated parts in paper/.
+[tool.repokit.paths]
+data = "claims"
+results = "proofs"
+build = "paper/generated"
+latex = "paper/generated"
+tables = "tables"
+paper = "paper/paper.tex"
+blueprint = "proofs/blueprint.md"
+claims_page = ""
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "proofs/checks"]
+pythonpath = ["src"]
+
+# The record's fields in the specification's words: a record lists the claims it consumes.
+[tool.repokit.fields]
+uses = "consumes"

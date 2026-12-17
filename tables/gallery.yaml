@@ -1,0 +1,70 @@
+# Table 1, the gallery: one record per theory, its five cells as the paper's table gives them, and the
+# records its ledger outcome rests on, by the author-year keys under which sections 1 and 5 of the paper
+# cite them. The caption is the paper's. ct.tables renders the table and its ledger column; nothing here is
+# reworded.
+caption: "Six theories, each described at one grain, the level of detail at which it tells apart what it ranges over. Each row's content is a constraint, and where its makers claimed a carrier for the constraint, the claim has fared on its own."
+columns:
+- Theory
+- Candidates
+- The constraint, actually
+- Carrier claimed
+- Ledger
+rows:
+- theory: Mechanics, action form
+  candidates: histories of a system
+  constraint: "criticality: admitted histories make the action stationary"
+  carrier: none — force is the differential form
+  ledger: none owed; the clean case
+  resting_on:
+  - Lanczos (1970)
+  - Katzav (2004)
+  - Smart & Thébault (2015)
+- theory: The second law
+  candidates: coarse descriptions along a course
+  constraint: monotone loss under a sole channel
+  carrier: "caloric, once; entropy's substance grammar the residue"
+  ledger: refuted and abandoned; the historical exhibit
+  resting_on:
+  - Carnot (1824)
+  - Clausius (1850)
+  - Fox (1971)
+  - Rumford (1798)
+  - Joule (1850)
+- theory: Natural selection
+  candidates: populations followed through generations
+  constraint: "descent and transmission: the population-courses they admit"
+  carrier: "\"selection pressure\""
+  ledger: fitted — never found pushing; instance causes stay real
+  resting_on:
+  - Sober (1984)
+  - Endler (1980)
+  - Millstein (2006)
+  - Reisman & Forber (2005)
+  - Matthen & Ariew (2002)
+  - Walsh et al. (2002)
+- theory: No-arbitrage asset pricing
+  candidates: price systems
+  constraint: "consistency: no admitted state holds a free lunch"
+  carrier: "\"market forces\""
+  ledger: unentered — drift narrated as erosion, ledger unpaid
+  resting_on:
+  - Shleifer & Vishny (1997)
+- theory: A statute
+  candidates: conduct-descriptions
+  constraint: "the duty: the pairs conduct must separate"
+  carrier: enforcement
+  ledger: paid in part — a budget and a rate on the books
+  resting_on:
+  - Hart (1961)
+  - Becker (1968)
+  - Polinsky & Shavell (2000)
+- theory: Generative grammar
+  candidates: strings of a language
+  constraint: "grammaticality: one grain's admitted class"
+  carrier: an innate faculty
+  ledger: live — the test as referee
+  resting_on:
+  - Chomsky (1986)
+  - Chomsky (1981)
+  - Pullum & Scholz (2002)
+  - Berwick et al. (2011)

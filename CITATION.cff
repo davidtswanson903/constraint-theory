@@ -1,0 +1,1516 @@
+# GENERATED from the paper's sources; edit those, not this file.
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+title: Every theory about reality is a constraint theory
+type: software
+authors:
+- family-names: Swanson
+  given-names: David T.
+  orcid: https://orcid.org/0009-0003-0580-6476
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/davidtswanson903/constraint-theory
+doi: 10.5281/zenodo.25323309
+keywords:
+- constraint theory
+- admitted class
+- carrier
+- decay ledger
+- typing disclosure
+- partition lattice
+abstract: 'A theory says something about reality only by excluding descriptions of it, so every theory
+  about reality types as candidates, constraints, and an admitted class. I state the typing, derive what
+  it buys, and run it across domains: mechanics in action form, where the constraint is criticality and
+  no carrier is owed; the second law, where the constraint is monotone loss under a sole channel and the
+  carrier was hunted and abandoned; selection, equilibrium, statute, and grammar beside them. Three results
+  organize the cases. A constraint carried by every substrate admits no contrast class, so a search for
+  its specific carrier finds none, or keeps one only by exempting it from test — a retrodiction the record
+  bears out for caloric and the aether, with a stated falsifier. A theory that fixes a constraint to a
+  substrate owes a decay ledger — the substrate''s rate against the constraint''s drift — and the ledger''s
+  outcomes sort the gallery. And the standing dispute-form “is this regularity a force or a mere summary”
+  dissolves by level, as the dispute over selection shows. What the thesis obliges closes the paper: a
+  field that professes checkability owes, for each theory about reality it publishes, a disclosure of
+  its typing and of how each claim is reached.'
+references:
+- type: article
+  authors:
+  - family-names: Adlam
+    given-names: Emily
+  title: Laws of Nature as Constraints
+  journal: Foundations of Physics
+  year: 2022
+  volume: 52
+  issue: 1
+  doi: 10.1007/s10701-022-00546-0
+  url: https://doi.org/10.1007/s10701-022-00546-0
+- type: book
+  authors:
+  - family-names: Austin
+    given-names: John
+  title: The province of jurisprudence determined
+  publisher:
+    name: John Murray
+  year: 1832
+  url: https://openlibrary.org/books/OL13944573M
+- type: article
+  authors:
+  - family-names: Avery
+    given-names: Oswald T.
+  - family-names: MacLeod
+    given-names: Colin M.
+  - family-names: McCarty
+    given-names: Maclyn
+  title: Studies on the Chemical Nature of the Substance Inducing Transformation of Pneumococcal Types
+  journal: Journal of Experimental Medicine
+  year: 1944
+  volume: 79
+  issue: 2
+  start: 137
+  end: 158
+  doi: 10.1084/jem.79.2.137
+  url: https://doi.org/10.1084/jem.79.2.137
+- type: article
+  authors:
+  - family-names: Becker
+    given-names: Gary S.
+  title: 'Crime and Punishment: An Economic Approach'
+  journal: Journal of Political Economy
+  year: 1968
+  volume: 76
+  issue: 2
+  start: 169
+  end: 217
+  doi: 10.1086/259394
+  url: https://doi.org/10.1086/259394
+- type: article
+  authors:
+  - family-names: Bennett
+    given-names: Charles H.
+  title: The thermodynamics of computation—a review
+  journal: International Journal of Theoretical Physics
+  year: 1982
+  volume: 21
+  issue: 12
+  start: 905
+  end: 940
+  doi: 10.1007/bf02084158
+  url: https://doi.org/10.1007/bf02084158
+- type: article
+  authors:
+  - family-names: Berwick
+    given-names: Robert C.
+  - family-names: Pietroski
+    given-names: Paul
+  - family-names: Yankama
+    given-names: Beracah
+  - family-names: Chomsky
+    given-names: Noam
+  title: Poverty of the Stimulus Revisited
+  journal: Cognitive Science
+  year: 2011
+  volume: 35
+  issue: 7
+  start: 1207
+  end: 1242
+  doi: 10.1111/j.1551-6709.2011.01189.x
+  url: https://doi.org/10.1111/j.1551-6709.2011.01189.x
+- type: book
+  authors:
+  - family-names: Carnot
+    given-names: Sadi
+  title: Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance
+  publisher:
+    name: Bachelier Libraire
+  year: 1824
+  url: https://archive.org/details/bub_gb_QX9iIWF3yOMC
+- type: article
+  authors:
+  - family-names: Chambers
+    given-names: Christopher D.
+  title: 'Registered Reports: A new publishing initiative at Cortex'
+  journal: Cortex
+  year: 2013
+  volume: 49
+  issue: 3
+  start: 609
+  end: 610
+  doi: 10.1016/j.cortex.2012.12.016
+  url: https://doi.org/10.1016/j.cortex.2012.12.016
+- type: article
+  authors:
+  - family-names: Chandy
+    given-names: K. Mani
+  - family-names: Lamport
+    given-names: Leslie
+  title: 'Distributed snapshots: determining global states of distributed systems'
+  journal: ACM Transactions on Computer Systems
+  year: 1985
+  volume: 3
+  issue: 1
+  start: 63
+  end: 75
+  doi: 10.1145/214451.214456
+  url: https://doi.org/10.1145/214451.214456
+- type: generic
+  authors:
+  - family-names: Chen
+    given-names: Eddy Keming
+  - family-names: Goldstein
+    given-names: Sheldon
+  title: 'Governing Without a Fundamental Direction of Time: Minimal Primitivism About Laws of Nature'
+  collection-title: 'Rethinking the Concept of Law of Nature: Natural Order in the Light of Contemporary
+    Science'
+  publisher:
+    name: Springer International Publishing
+  year: 2022
+  start: 21
+  end: 64
+  doi: 10.1007/978-3-030-96775-8_2
+  url: https://doi.org/10.1007/978-3-030-96775-8_2
+- type: book
+  authors:
+  - family-names: Chomsky
+    given-names: Noam
+  title: Aspects of the theory of syntax
+  publisher:
+    name: M.I.T. Press
+  year: 1965
+  isbn: 026203011X
+  url: https://openlibrary.org/books/OL18399341M
+- type: book
+  authors:
+  - family-names: Chomsky
+    given-names: Noam
+  title: Lectures on government and binding
+  publisher:
+    name: Foris Publications
+  year: 1981
+  isbn: '9070176289'
+  url: https://openlibrary.org/books/OL3106609M
+- type: book
+  authors:
+  - family-names: Chomsky
+    given-names: Noam
+  title: 'Knowledge of language: its nature, origin, and use'
+  publisher:
+    name: Praeger
+  year: 1986
+  isbn: 0275900258
+  url: https://openlibrary.org/books/OL2531601M
+- type: article
+  authors:
+  - family-names: Clausius
+    given-names: R.
+  title: Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst
+    ableiten lassen
+  journal: Annalen der Physik
+  year: 1850
+  volume: 155
+  issue: 3
+  start: 368
+  end: 397
+  doi: 10.1002/andp.18501550306
+  url: https://doi.org/10.1002/andp.18501550306
+- type: book
+  authors:
+  - family-names: Craver
+    given-names: Carl F.
+  title: Explaining the Brain
+  publisher:
+    name: Oxford University Press
+  year: 2007
+  doi: 10.1093/acprof:oso/9780199299317.001.0001
+  url: https://doi.org/10.1093/acprof:oso/9780199299317.001.0001
+- type: article
+  authors:
+  - family-names: Delbaen
+    given-names: Freddy
+  - family-names: Schachermayer
+    given-names: Walter
+  title: A general version of the fundamental theorem of asset pricing
+  journal: Mathematische Annalen
+  year: 1994
+  volume: 300
+  issue: 1
+  start: 463
+  end: 520
+  doi: 10.1007/bf01450498
+  url: https://doi.org/10.1007/bf01450498
+- type: book
+  authors:
+  - family-names: Duhem
+    given-names: Pierre Maurice Marie
+  title: The Aim and Structure of Physical Theory
+  publisher:
+    name: Princeton University Press
+  year: 1954
+  doi: 10.1515/9780691233857
+  url: https://doi.org/10.1515/9780691233857
+- type: article
+  authors:
+  - family-names: Earman
+    given-names: John
+  - family-names: Norton
+    given-names: John D.
+  title: 'EXORCIST XIV: The Wrath of Maxwell’s Demon. Part II. From Szilard to Landauer and Beyond'
+  journal: 'Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of
+    Modern Physics'
+  year: 1999
+  volume: 30
+  issue: 1
+  start: 1
+  end: 40
+  doi: 10.1016/s1355-2198(98)00026-4
+  url: https://doi.org/10.1016/s1355-2198(98)00026-4
+- type: article
+  authors:
+  - family-names: Einstein
+    given-names: A.
+  title: Zur Elektrodynamik bewegter Körper
+  journal: Annalen der Physik
+  year: 1905
+  volume: 322
+  issue: 10
+  start: 891
+  end: 921
+  doi: 10.1002/andp.19053221004
+  url: https://doi.org/10.1002/andp.19053221004
+- type: article
+  authors:
+  - family-names: Endler
+    given-names: John A.
+  title: Natural Selection on Color Patterns in Poecilia reticulata
+  journal: Evolution
+  year: 1980
+  volume: 34
+  issue: 1
+  start: 76
+  end: 91
+  doi: 10.1111/j.1558-5646.1980.tb04790.x
+  url: https://doi.org/10.1111/j.1558-5646.1980.tb04790.x
+- type: article
+  authors:
+  - family-names: Finkelstein
+    given-names: David
+  title: Past-Future Asymmetry of the Gravitational Field of a Point Particle
+  journal: Physical Review
+  year: 1958
+  volume: 110
+  issue: 4
+  start: 965
+  end: 967
+  doi: 10.1103/physrev.110.965
+  url: https://doi.org/10.1103/physrev.110.965
+- type: article
+  authors:
+  - family-names: Fischer
+    given-names: Michael J.
+  - family-names: Lynch
+    given-names: Nancy A.
+  - family-names: Paterson
+    given-names: Michael S.
+  title: Impossibility of distributed consensus with one faulty process
+  journal: Journal of the ACM
+  year: 1985
+  volume: 32
+  issue: 2
+  start: 374
+  end: 382
+  doi: 10.1145/3149.214121
+  url: https://doi.org/10.1145/3149.214121
+- type: book
+  authors:
+  - family-names: Fisher
+    given-names: Ronald Aylmer
+  title: The genetical theory of natural selection
+  publisher:
+    name: Clarendon Press
+  year: 1930
+  doi: 10.5962/bhl.title.27468
+  url: https://doi.org/10.5962/bhl.title.27468
+- type: article
+  authors:
+  - family-names: FitzGerald
+    given-names: George Francis
+  title: The Ether and the Earth's Atmosphere
+  journal: Science
+  year: 1889
+  volume: ns-13
+  issue: 328
+  start: 390
+  doi: 10.1126/science.ns-13.328.390.a
+  url: https://doi.org/10.1126/science.ns-13.328.390.a
+- type: book
+  authors:
+  - family-names: Fox
+    given-names: Robert
+  title: 'The caloric theory of gases: from Lavoisier to Regnault'
+  publisher:
+    name: Clarendon Press
+  year: 1971
+  isbn: 0198581319
+  url: https://openlibrary.org/books/OL5012899M
+- type: article
+  authors:
+  - family-names: Frank
+    given-names: S. A.
+  title: Natural selection. IV. The Price equation
+  journal: Journal of Evolutionary Biology
+  year: 2012
+  volume: 25
+  issue: 6
+  start: 1002
+  end: 1019
+  doi: 10.1111/j.1420-9101.2012.02498.x
+  url: https://doi.org/10.1111/j.1420-9101.2012.02498.x
+- type: article
+  authors:
+  - family-names: Halpern
+    given-names: Joseph Y.
+  - family-names: Moses
+    given-names: Yoram
+  title: Knowledge and common knowledge in a distributed environment
+  journal: Journal of the ACM
+  year: 1990
+  volume: 37
+  issue: 3
+  start: 549
+  end: 587
+  doi: 10.1145/79147.79161
+  url: https://doi.org/10.1145/79147.79161
+- type: article
+  authors:
+  - family-names: Harrison
+    given-names: J. Michael
+  - family-names: Kreps
+    given-names: David M
+  title: Martingales and arbitrage in multiperiod securities markets
+  journal: Journal of Economic Theory
+  year: 1979
+  volume: 20
+  issue: 3
+  start: 381
+  end: 408
+  doi: 10.1016/0022-0531(79)90043-7
+  url: https://doi.org/10.1016/0022-0531(79)90043-7
+- type: article
+  authors:
+  - family-names: Harrison
+    given-names: J. Michael
+  - family-names: Pliska
+    given-names: Stanley R.
+  title: Martingales and stochastic integrals in the theory of continuous trading
+  journal: Stochastic Processes and their Applications
+  year: 1981
+  volume: 11
+  issue: 3
+  start: 215
+  end: 260
+  doi: 10.1016/0304-4149(81)90026-0
+  url: https://doi.org/10.1016/0304-4149(81)90026-0
+- type: book
+  authors:
+  - family-names: Hart
+    given-names: H. L. A.
+  title: The concept of law
+  publisher:
+    name: Clarendon Press
+  year: 1961
+  url: https://openlibrary.org/books/OL5829972M
+- type: article
+  authors:
+  - family-names: Hayek
+    given-names: Friedrich
+  title: The Use of Knowledge in Society
+  journal: American Economic Review
+  year: 1945
+  volume: 35
+  start: 519
+  end: 530
+- type: book
+  authors:
+  - family-names: Healey
+    given-names: Richard
+  title: Gauging What's Real
+  publisher:
+    name: Oxford University Press
+  year: 2007
+  doi: 10.1093/acprof:oso/9780199287963.001.0001
+  url: https://doi.org/10.1093/acprof:oso/9780199287963.001.0001
+- type: book
+  authors:
+  - family-names: Hirschman
+    given-names: Albert O.
+  title: 'The Passions and the Interests: Political Arguments for Capitalism before Its Triumph'
+  publisher:
+    name: Princeton University Press
+  year: 1977
+  doi: 10.1515/9781400848515
+  url: https://doi.org/10.1515/9781400848515
+- type: book
+  authors:
+  - family-names: Holland
+    given-names: John H
+  title: 'Adaptation in natural and artificial systems: an introductory analysis with applications to
+    biology, control, and artificial intelligence'
+  publisher:
+    name: University of Michigan Press
+  year: 1975
+  isbn: 0472084607
+  url: https://openlibrary.org/books/OL5070129M
+- type: book
+  authors:
+  - family-names: Hull
+    given-names: Clark Leonard
+  title: 'Principles of behavior: an introduction to behavior theory'
+  publisher:
+    name: D. Appleton-Century Company, incorporated
+  year: 1943
+  url: https://openlibrary.org/books/OL6454355M
+- type: book
+  authors:
+  - family-names: Innis
+    given-names: Harold Adams
+  title: Empire and communications
+  publisher:
+    name: Clarendon Press
+  year: 1950
+  url: https://openlibrary.org/books/OL6091845M
+- type: article
+  authors:
+  - family-names: Jaynes
+    given-names: E. T.
+  title: Gibbs vs Boltzmann Entropies
+  journal: American Journal of Physics
+  year: 1965
+  volume: 33
+  issue: 5
+  start: 391
+  end: 398
+  doi: 10.1119/1.1971557
+  url: https://doi.org/10.1119/1.1971557
+- type: article
+  authors:
+  - family-names: Joule
+    given-names: James Prescott
+  title: On the mechanical equivalent of heat
+  journal: Philosophical Transactions of the Royal Society of London
+  year: 1850
+  volume: 140
+  start: 61
+  end: 82
+  doi: 10.1098/rstl.1850.0004
+  url: https://doi.org/10.1098/rstl.1850.0004
+- type: article
+  authors:
+  - family-names: Katzav
+    given-names: J.
+  title: Dispositions and the principle of least action
+  journal: Analysis
+  year: 2004
+  volume: 64
+  issue: 3
+  start: 206
+  end: 214
+  doi: 10.1093/analys/64.3.206
+  url: https://doi.org/10.1093/analys/64.3.206
+- type: article
+  authors:
+  - family-names: Lamport
+    given-names: Leslie
+  title: Time, clocks, and the ordering of events in a distributed system
+  journal: Communications of the ACM
+  year: 1978
+  volume: 21
+  issue: 7
+  start: 558
+  end: 565
+  doi: 10.1145/359545.359563
+  url: https://doi.org/10.1145/359545.359563
+- type: book
+  authors:
+  - family-names: Lanczos
+    given-names: Cornelius
+  title: The variational principles of mechanics
+  publisher:
+    name: University of Toronto Press
+  year: 1970
+  edition: 4th ed
+  isbn: 0802017436
+  url: https://openlibrary.org/books/OL4887763M
+- type: book
+  authors:
+  - family-names: Lange
+    given-names: Marc
+  title: 'Because Without Cause: Non-Causal Explanations in Science and Mathematics'
+  publisher:
+    name: Oxford University Press
+  year: 2016
+  doi: 10.1093/acprof:oso/9780190269487.001.0001
+  url: https://doi.org/10.1093/acprof:oso/9780190269487.001.0001
+- type: article
+  authors:
+  - family-names: Lemaître
+    given-names: Georges
+  title: L'Univers en expansion
+  journal: Annales de la Société Scientifique de Bruxelles A
+  year: 1933
+  volume: 53
+  start: 51
+  url: https://doi.org/10.1023/a:1018855621348
+- type: article
+  authors:
+  - family-names: Lewontin
+    given-names: R. C.
+  title: The Units of Selection
+  journal: Annual Review of Ecology and Systematics
+  year: 1970
+  volume: 1
+  issue: 1
+  start: 1
+  end: 18
+  doi: 10.1146/annurev.es.01.110170.000245
+  url: https://doi.org/10.1146/annurev.es.01.110170.000245
+- type: article
+  authors:
+  - family-names: Lorentz
+    given-names: Hendrik
+  title: Electromagnetic phenomena in a system moving with any velocity smaller than that of light
+  journal: Proceedings of the Section of Sciences, Koninklijke Nederlandse Akademie van Wetenschappen
+    te Amsterdam
+  year: 1904
+  volume: 6
+  start: 809
+  end: 831
+  url: https://en.wikisource.org/wiki/Electromagnetic_phenomena
+- type: article
+  authors:
+  - family-names: MacCorquodale
+    given-names: Kenneth
+  - family-names: Meehl
+    given-names: Paul E.
+  title: On a distinction between hypothetical constructs and intervening variables
+  journal: Psychological Review
+  year: 1948
+  volume: 55
+  issue: 2
+  start: 95
+  end: 107
+  doi: 10.1037/h0056029
+  url: https://doi.org/10.1037/h0056029
+- type: article
+  authors:
+  - family-names: Machamer
+    given-names: Peter
+  - family-names: Darden
+    given-names: Lindley
+  - family-names: Craver
+    given-names: Carl F.
+  title: Thinking about Mechanisms
+  journal: Philosophy of Science
+  year: 2000
+  volume: 67
+  issue: 1
+  start: 1
+  end: 25
+  doi: 10.1086/392759
+  url: https://doi.org/10.1086/392759
+- type: article
+  authors:
+  - family-names: Matthen
+    given-names: Mohan
+  - family-names: Ariew
+    given-names: André
+  title: Two Ways of Thinking About Fitness and Natural Selection
+  journal: Journal of Philosophy
+  year: 2002
+  volume: 99
+  issue: 2
+  start: 55
+  end: 83
+  doi: 10.2307/3655552
+  url: https://doi.org/10.2307/3655552
+- type: generic
+  authors:
+  - family-names: Mayden
+    given-names: Richard L.
+  title: 'A hierarchy of species concepts: the denouement in the saga of the species problem'
+  collection-title: 'Species: the units of biodiversity'
+  publisher:
+    name: Chapman & Hall
+  year: 1997
+  start: 381
+  end: 423
+  url: https://api.openalex.org/works/W3041133358
+- type: article
+  authors:
+  - family-names: Meacham
+    given-names: Christopher J.
+  title: The Nomic Likelihood Account of Laws
+  journal: Ergo an Open Access Journal of Philosophy
+  year: 2023
+  volume: 9
+  doi: 10.3998/ergo.2265
+  url: https://doi.org/10.3998/ergo.2265
+- type: article
+  authors:
+  - family-names: Michelson
+    given-names: A. A.
+  - family-names: Morley
+    given-names: E. W.
+  title: On the relative motion of the Earth and the luminiferous ether
+  journal: American Journal of Science
+  year: 1887
+  volume: s3-34
+  issue: 203
+  start: 333
+  end: 345
+  doi: 10.2475/ajs.s3-34.203.333
+  url: https://doi.org/10.2475/ajs.s3-34.203.333
+- type: article
+  authors:
+  - family-names: Millstein
+    given-names: Roberta L.
+  title: Natural Selection as a Population-Level Causal Process
+  journal: The British Journal for the Philosophy of Science
+  year: 2006
+  volume: 57
+  issue: 4
+  start: 627
+  end: 653
+  doi: 10.1093/bjps/axl025
+  url: https://doi.org/10.1093/bjps/axl025
+- type: book
+  authors:
+  - family-names: Nelson
+    given-names: Richard R.
+  - family-names: Winter
+    given-names: Sidney G.
+  title: An evolutionary theory of economic change
+  publisher:
+    name: Belknap Press of Harvard University Press
+  year: 1982
+  isbn: '0674272277'
+  url: https://openlibrary.org/books/OL4267451M
+- type: article
+  authors:
+  - family-names: Nosek
+    given-names: B. A.
+  - family-names: Alter
+    given-names: G.
+  - family-names: Banks
+    given-names: G. C.
+  - family-names: Borsboom
+    given-names: D.
+  - family-names: Bowman
+    given-names: S. D.
+  - family-names: Breckler
+    given-names: S. J.
+  - family-names: Buck
+    given-names: S.
+  - family-names: Chambers
+    given-names: C. D.
+  - family-names: Chin
+    given-names: G.
+  - family-names: Christensen
+    given-names: G.
+  - family-names: Contestabile
+    given-names: M.
+  - family-names: Dafoe
+    given-names: A.
+  - family-names: Eich
+    given-names: E.
+  - family-names: Freese
+    given-names: J.
+  - family-names: Glennerster
+    given-names: R.
+  - family-names: Goroff
+    given-names: D.
+  - family-names: Green
+    given-names: D. P.
+  - family-names: Hesse
+    given-names: B.
+  - family-names: Humphreys
+    given-names: M.
+  - family-names: Ishiyama
+    given-names: J.
+  - family-names: Karlan
+    given-names: D.
+  - family-names: Kraut
+    given-names: A.
+  - family-names: Lupia
+    given-names: A.
+  - family-names: Mabry
+    given-names: P.
+  - family-names: Madon
+    given-names: T.
+  - family-names: Malhotra
+    given-names: N.
+  - family-names: Mayo-Wilson
+    given-names: E.
+  - family-names: McNutt
+    given-names: M.
+  - family-names: Miguel
+    given-names: E.
+  - family-names: Paluck
+    given-names: E. Levy
+  - family-names: Simonsohn
+    given-names: U.
+  - family-names: Soderberg
+    given-names: C.
+  - family-names: Spellman
+    given-names: B. A.
+  - family-names: Turitto
+    given-names: J.
+  - family-names: VandenBos
+    given-names: G.
+  - family-names: Vazire
+    given-names: S.
+  - family-names: Wagenmakers
+    given-names: E. J.
+  - family-names: Wilson
+    given-names: R.
+  - family-names: Yarkoni
+    given-names: T.
+  title: Promoting an open research culture
+  journal: Science
+  year: 2015
+  volume: 348
+  issue: 6242
+  start: 1422
+  end: 1425
+  doi: 10.1126/science.aab2374
+  url: https://doi.org/10.1126/science.aab2374
+- type: article
+  authors:
+  - family-names: Nosek
+    given-names: Brian A.
+  - family-names: Ebersole
+    given-names: Charles R.
+  - family-names: DeHaven
+    given-names: Alexander C.
+  - family-names: Mellor
+    given-names: David T.
+  title: The preregistration revolution
+  journal: Proceedings of the National Academy of Sciences
+  year: 2018
+  volume: 115
+  issue: 11
+  start: 2600
+  end: 2606
+  doi: 10.1073/pnas.1708274114
+  url: https://doi.org/10.1073/pnas.1708274114
+- type: book
+  authors:
+  - family-names: Okasha
+    given-names: Samir
+  title: Evolution and the Levels of Selection
+  publisher:
+    name: Oxford University Press
+  year: 2006
+  doi: 10.1093/acprof:oso/9780199267972.001.0001
+  url: https://doi.org/10.1093/acprof:oso/9780199267972.001.0001
+- type: article
+  authors:
+  - family-names: Otsuka
+    given-names: Jun
+  title: A critical review of the statisticalist debate
+  journal: Biology & Philosophy
+  year: 2016
+  volume: 31
+  issue: 4
+  start: 459
+  end: 482
+  doi: 10.1007/s10539-016-9528-0
+  url: https://doi.org/10.1007/s10539-016-9528-0
+- type: book
+  authors:
+  - family-names: Pence
+    given-names: Charles H.
+  title: The Causal Structure of Natural Selection
+  publisher:
+    name: Cambridge University Press
+  year: 2021
+  doi: 10.1017/9781108680691
+  url: https://doi.org/10.1017/9781108680691
+- type: article
+  authors:
+  - family-names: Polinsky
+    given-names: A. Mitchell
+  - family-names: Shavell
+    given-names: Steven
+  title: The Economic Theory of Public Enforcement of Law
+  journal: Journal of Economic Literature
+  year: 2000
+  volume: 38
+  issue: 1
+  start: 45
+  end: 76
+  doi: 10.1257/jel.38.1.45
+  url: https://doi.org/10.1257/jel.38.1.45
+- type: book
+  authors:
+  - family-names: Popper
+    given-names: Karl Raimund
+  title: The logic of scientific discovery
+  publisher:
+    name: Hutchinson
+  year: 1959
+  url: https://openlibrary.org/books/OL19479153M
+- type: article
+  authors:
+  - family-names: Price
+    given-names: GEORGE R.
+  title: Selection and Covariance
+  journal: Nature
+  year: 1970
+  volume: 227
+  issue: 5257
+  start: 520
+  end: 521
+  doi: 10.1038/227520a0
+  url: https://doi.org/10.1038/227520a0
+- type: article
+  authors:
+  - family-names: Pullum
+    given-names: Geoffrey K
+  - family-names: Scholz
+    given-names: Barbara C
+  title: Empirical assessment of stimulus poverty arguments
+  journal: The Linguistic Review
+  year: 2002
+  volume: 19
+  issue: 1-2
+  start: 9
+  end: 50
+  doi: 10.1515/tlir.19.1-2.9
+  url: https://doi.org/10.1515/tlir.19.1-2.9
+- type: article
+  authors:
+  - family-names: Quine
+    given-names: W. V.
+  title: Two Dogmas of Empiricism
+  journal: The Philosophical Review
+  year: 1951
+  volume: 60
+  issue: 1
+  start: 20
+  end: 43
+  doi: 10.2307/2181906
+  url: https://doi.org/10.2307/2181906
+- type: article
+  authors:
+  - family-names: Reisman
+    given-names: Kenneth
+  - family-names: Forber
+    given-names: Patrick
+  title: Manipulation and the Causes of Evolution
+  journal: Philosophy of Science
+  year: 2005
+  volume: 72
+  issue: 5
+  start: 1113
+  end: 1123
+  doi: 10.1086/508120
+  url: https://doi.org/10.1086/508120
+- type: article
+  authors:
+  - family-names: Rindler
+    given-names: W.
+  title: Visual Horizons in World Models
+  journal: Monthly Notices of the Royal Astronomical Society
+  year: 1956
+  volume: 116
+  issue: 6
+  start: 662
+  end: 677
+  doi: 10.1093/mnras/116.6.662
+  url: https://doi.org/10.1093/mnras/116.6.662
+- type: generic
+  authors:
+  - name: Royal Society
+  title: History of the Royal Society
+  url: https://royalsociety.org/about-us/who-we-are/history/
+- type: article
+  authors:
+  - family-names: Rumford
+    given-names: Benjamin
+  title: An inquiry concerning the source of the heat which is excited by friction
+  journal: Philosophical Transactions of the Royal Society of London
+  year: 1798
+  volume: 88
+  start: 80
+  end: 102
+  doi: 10.1098/rstl.1798.0006
+  url: https://doi.org/10.1098/rstl.1798.0006
+- type: article
+  authors:
+  - family-names: Sartori
+    given-names: Giovanni
+  title: Concept Misformation in Comparative Politics
+  journal: American Political Science Review
+  year: 1970
+  volume: 64
+  issue: 4
+  start: 1033
+  end: 1053
+  doi: 10.2307/1958356
+  url: https://doi.org/10.2307/1958356
+- type: article
+  authors:
+  - family-names: Shleifer
+    given-names: Andrei
+  - family-names: Vishny
+    given-names: Robert W.
+  title: The Limits of Arbitrage
+  journal: The Journal of Finance
+  year: 1997
+  volume: 52
+  issue: 1
+  start: 35
+  end: 55
+  doi: 10.1111/j.1540-6261.1997.tb03807.x
+  url: https://doi.org/10.1111/j.1540-6261.1997.tb03807.x
+- type: article
+  authors:
+  - family-names: Smart
+    given-names: Benjamin T. H.
+  - family-names: Thébault
+    given-names: Karim P. Y.
+  title: Dispositions and the principle of least action revisited
+  journal: Analysis
+  year: 2015
+  volume: 75
+  issue: 3
+  start: 386
+  end: 395
+  doi: 10.1093/analys/anv050
+  url: https://doi.org/10.1093/analys/anv050
+- type: book
+  authors:
+  - family-names: Sober
+    given-names: Elliott
+  title: 'The nature of selection: evolutionary theory in philosophical focus'
+  publisher:
+    name: MIT Press
+  year: 1984
+  isbn: 0262192322
+  url: https://openlibrary.org/books/OL2856894M
+- type: book
+  authors:
+  - family-names: Suppe
+    given-names: Frederick
+  title: The semantic conception of theories and scientific realism
+  publisher:
+    name: University of Illinois Press
+  year: 1989
+  isbn: 025201605X
+  url: https://openlibrary.org/books/OL2050293M
+- type: article
+  authors:
+  - family-names: Walsh
+    given-names: Denis M.
+  - family-names: Lewens
+    given-names: Tim
+  - family-names: Ariew
+    given-names: André
+  title: 'The Trials of Life: Natural Selection and Random Drift'
+  journal: Philosophy of Science
+  year: 2002
+  volume: 69
+  issue: 3
+  start: 452
+  end: 473
+  doi: 10.1086/342454
+  url: https://doi.org/10.1086/342454
+- type: article
+  authors:
+  - family-names: Winning
+    given-names: Jason
+  - family-names: Bechtel
+    given-names: William
+  title: 'Rethinking Causality in Biological and Neural Mechanisms: Constraints and Control'
+  journal: Minds and Machines
+  year: 2018
+  volume: 28
+  issue: 2
+  start: 287
+  end: 310
+  doi: 10.1007/s11023-018-9458-5
+  url: https://doi.org/10.1007/s11023-018-9458-5
+- type: article
+  authors:
+  - family-names: de Queiroz
+    given-names: Kevin
+  title: Species Concepts and Species Delimitation
+  journal: Systematic Biology
+  year: 2007
+  volume: 56
+  issue: 6
+  start: 879
+  end: 886
+  doi: 10.1080/10635150701701083
+  url: https://doi.org/10.1080/10635150701701083
+- type: book
+  authors:
+  - family-names: van Fraassen
+    given-names: Bas C.
+  title: The Scientific Image
+  publisher:
+    name: Oxford University Press
+  year: 1980
+  doi: 10.1093/0198244274.001.0001
+  url: https://doi.org/10.1093/0198244274.001.0001
+- type: article
+  authors:
+  - family-names: Ross
+    given-names: Lauren N.
+  title: 'The explanatory nature of constraints: Law-based, mathematical, and causal'
+  journal: Synthese
+  year: 2023
+  volume: 202
+  issue: 2
+  doi: 10.1007/s11229-023-04281-5
+  url: https://doi.org/10.1007/s11229-023-04281-5
+- type: article
+  authors:
+  - family-names: Ross
+    given-names: Lauren N.
+  title: Causal Constraints in the Life and Social Sciences
+  journal: Philosophy of Science
+  year: 2024
+  volume: 91
+  issue: 5
+  start: 1068
+  end: 1077
+  doi: 10.1017/psa.2023.165
+  url: https://doi.org/10.1017/psa.2023.165
+- type: article
+  authors:
+  - family-names: Ross
+    given-names: Lauren N.
+  title: What is social structural explanation? A causal account
+  journal: Noûs
+  year: 2024
+  volume: 58
+  issue: 1
+  start: 163
+  end: 179
+  doi: 10.1111/nous.12446
+  url: https://doi.org/10.1111/nous.12446
+- type: article
+  authors:
+  - family-names: Batterman
+    given-names: Robert W.
+  - family-names: Rice
+    given-names: Collin C.
+  title: Minimal Model Explanations
+  journal: Philosophy of Science
+  year: 2014
+  volume: 81
+  issue: 3
+  start: 349
+  end: 376
+  doi: 10.1086/676677
+  url: https://doi.org/10.1086/676677
+- type: article
+  authors:
+  - family-names: Green
+    given-names: Sara
+  - family-names: Jones
+    given-names: Nicholaos
+  title: 'Constraint-Based Reasoning for Search and Explanation: Strategies for Understanding Variation
+    and Patterns in Biology'
+  journal: Dialectica
+  year: 2016
+  volume: 70
+  issue: 3
+  start: 343
+  end: 374
+  doi: 10.1111/1746-8361.12145
+  url: https://doi.org/10.1111/1746-8361.12145
+- type: article
+  authors:
+  - family-names: Bechtel
+    given-names: William
+  title: 'The Importance of Constraints and Control in Biological Mechanisms: Insights from Cancer Research'
+  journal: Philosophy of Science
+  year: 2018
+  volume: 85
+  issue: 4
+  start: 573
+  end: 593
+  doi: 10.1086/699192
+  url: https://doi.org/10.1086/699192
+- type: article
+  authors:
+  - family-names: Winning
+    given-names: Jason
+  title: 'Mechanistic Causation and Constraints: Perspectival Parts and Powers, Non-perspectival Modal
+    Patterns'
+  journal: The British Journal for the Philosophy of Science
+  year: 2020
+  volume: 71
+  issue: 4
+  start: 1385
+  end: 1409
+  doi: 10.1093/bjps/axy042
+  url: https://doi.org/10.1093/bjps/axy042
+- type: article
+  authors:
+  - family-names: Villegas
+    given-names: Cristina
+  title: 'Variational propensities: development and ultimate causes'
+  journal: Synthese
+  year: 2024
+  volume: 203
+  issue: 5
+  doi: 10.1007/s11229-024-04576-1
+  url: https://doi.org/10.1007/s11229-024-04576-1
+- type: book
+  authors:
+  - family-names: Popper
+    given-names: Karl R.
+  title: 'Conjectures and refutations: the growth of scientific knowledge'
+  publisher:
+    name: Routledge & K. Paul
+  year: 1963
+  url: https://openlibrary.org/books/OL13574654M
+- type: book
+  authors:
+  - family-names: Reichenbach
+    given-names: Hans
+  title: Relativitätstheorie und Erkenntnis Apriori
+  publisher:
+    name: Springer Berlin Heidelberg
+  year: 1920
+  doi: 10.1007/978-3-642-50774-8
+  url: https://doi.org/10.1007/978-3-642-50774-8
+- type: book
+  authors:
+  - family-names: Friedman
+    given-names: Michael
+  title: Dynamics of reason
+  publisher:
+    name: CSLI Publications
+  year: 2001
+  isbn: '1575862913'
+  url: https://openlibrary.org/books/OL18165033M
+- type: article
+  authors:
+  - family-names: Chalmers
+    given-names: David J.
+  title: Verbal Disputes
+  journal: The Philosophical Review
+  year: 2011
+  volume: 120
+  issue: 4
+  start: 515
+  end: 566
+  doi: 10.1215/00318108-1334478
+  url: https://doi.org/10.1215/00318108-1334478
+- type: book
+  authors:
+  - family-names: Sider
+    given-names: Theodore
+  title: Writing the Book of the World
+  publisher:
+    name: Oxford University Press
+  year: 2011
+  doi: 10.1093/acprof:oso/9780199697908.001.0001
+  url: https://doi.org/10.1093/acprof:oso/9780199697908.001.0001
+- type: article
+  authors:
+  - family-names: Carnap
+    given-names: Rudolf
+  title: Empiricism, Semantics, and Ontology
+  journal: Revue Internationale de Philosophie
+  year: 1950
+  volume: 4
+  issue: 11
+  start: 20
+  end: 40
+- type: book
+  authors:
+  - family-names: Ladyman
+    given-names: James
+  - family-names: Ross
+    given-names: Don
+  title: 'Every Thing Must Go: Metaphysics Naturalized'
+  publisher:
+    name: Oxford University Press
+  year: 2007
+  doi: 10.1093/acprof:oso/9780199276196.001.0001
+  url: https://doi.org/10.1093/acprof:oso/9780199276196.001.0001
+- type: book
+  authors:
+  - family-names: Ben-Menahem
+    given-names: Yemima
+  title: Causation in Science
+  publisher:
+    name: Princeton University Press
+  year: 2018
+  doi: 10.23943/princeton/9780691174938.001.0001
+  url: https://doi.org/10.23943/princeton/9780691174938.001.0001
+- type: article
+  authors:
+  - family-names: Huneman
+    given-names: Philippe
+  title: Topological explanations and robustness in biological sciences
+  journal: Synthese
+  year: 2010
+  volume: 177
+  issue: 2
+  start: 213
+  end: 245
+  doi: 10.1007/s11229-010-9842-z
+  url: https://doi.org/10.1007/s11229-010-9842-z
+- type: article
+  authors:
+  - family-names: Bich
+    given-names: Leonardo
+  - family-names: Bechtel
+    given-names: William
+  title: 'Control mechanisms: Explaining the integration and versatility of biological organisms'
+  journal: Adaptive Behavior
+  year: 2022
+  volume: 30
+  issue: 5
+  start: 389
+  end: 407
+  doi: 10.1177/10597123221074429
+  url: https://doi.org/10.1177/10597123221074429
+- type: article
+  authors:
+  - family-names: Bar-Hillel
+    given-names: Yehoshua
+  - family-names: Carnap
+    given-names: Rudolf
+  title: Semantic Information
+  journal: The British Journal for the Philosophy of Science
+  year: 1953
+  volume: 4
+  issue: 14
+  start: 147
+  end: 157
+  doi: 10.1093/bjps/iv.14.147
+  url: https://doi.org/10.1093/bjps/iv.14.147
+- type: article
+  authors:
+  - family-names: Meacham
+    given-names: Christopher J.
+  title: Constraint Accounts of Laws
+  journal: Ergo an Open Access Journal of Philosophy
+  year: 2025
+  volume: 12
+  doi: 10.3998/ergo.7427
+  url: https://doi.org/10.3998/ergo.7427
+- type: article
+  authors:
+  - family-names: Walsh
+    given-names: D. M.
+  title: 'The Pomp of Superfluous Causes: The Interpretation of Evolutionary Theory'
+  journal: Philosophy of Science
+  year: 2007
+  volume: 74
+  issue: 3
+  start: 281
+  end: 303
+  doi: 10.1086/520777
+  url: https://doi.org/10.1086/520777
+- type: article
+  authors:
+  - family-names: Kitcher
+    given-names: Philip
+  title: Species
+  journal: Philosophy of Science
+  year: 1984
+  volume: 51
+  issue: 2
+  start: 308
+  end: 333
+  doi: 10.1086/289182
+  url: https://doi.org/10.1086/289182
+- type: article
+  authors:
+  - family-names: Ereshefsky
+    given-names: Marc
+  title: Eliminative Pluralism
+  journal: Philosophy of Science
+  year: 1992
+  volume: 59
+  issue: 4
+  start: 671
+  end: 690
+  doi: 10.1086/289701
+  url: https://doi.org/10.1086/289701
+- type: book
+  authors:
+  - family-names: Dupré
+    given-names: John
+  title: 'The disorder of things: metaphysical foundations of the disunity of science'
+  publisher:
+    name: Harvard University Press
+  year: 1993
+  isbn: '0674212606'
+  url: https://openlibrary.org/books/OL1710994M
+- type: article
+  authors:
+  - family-names: Kuhn
+    given-names: Thomas S.
+  title: Commensurability, Comparability, Communicability
+  journal: 'PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association'
+  year: 1983
+  volume: 1982
+  issue: 2
+  start: 669
+  end: 688
+  doi: 10.1086/psaprocbienmeetp.1982.2.192452
+  url: https://doi.org/10.1086/psaprocbienmeetp.1982.2.192452
+- type: article
+  authors:
+  - family-names: Kuhn
+    given-names: Thomas S.
+  title: The Road Since Structure
+  journal: 'PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association'
+  year: 1991
+  volume: 1990
+  issue: 2
+  start: 3
+  end: 13
+  doi: 10.1086/psaprocbienmeetp.1990.2.193054
+  url: https://doi.org/10.1086/psaprocbienmeetp.1990.2.193054
+- type: article
+  authors:
+  - family-names: Quine
+    given-names: W. V.
+  title: On empirically equivalent systems of the world
+  journal: Erkenntnis
+  year: 1975
+  volume: 9
+  issue: 3
+  start: 313
+  end: 328
+  doi: 10.1007/bf00178004
+  url: https://doi.org/10.1007/bf00178004
+- type: article
+  authors:
+  - family-names: Lande
+    given-names: Russell
+  - family-names: Arnold
+    given-names: Stevan J.
+  title: The Measurement of Selection on Correlated Characters
+  journal: Evolution
+  year: 1983
+  volume: 37
+  issue: 6
+  start: 1210
+  end: 1226
+  doi: 10.1111/j.1558-5646.1983.tb00236.x
+  url: https://doi.org/10.1111/j.1558-5646.1983.tb00236.x
+- type: book
+  authors:
+  - family-names: Schauer
+    given-names: Frederick
+  title: The Force of Law
+  publisher:
+    name: Harvard University Press
+  year: 2015
+  doi: 10.4159/9780674736191
+  url: https://doi.org/10.4159/9780674736191
+- type: article
+  authors:
+  - family-names: Worrall
+    given-names: John
+  title: 'Structural Realism: The Best of Both Worlds?'
+  journal: Dialectica
+  year: 1989
+  volume: 43
+  issue: 1/2
+  start: 99
+  end: 124
+  doi: 10.1111/j.1746-8361.1989.tb00933.x
+  url: https://doi.org/10.1111/j.1746-8361.1989.tb00933.x
+- type: generic
+  authors:
+  - family-names: Worrall
+    given-names: John
+  title: 'Fresnel, Poisson and the White Spot: The Role of Successful Predictions in the Acceptance of
+    Scientific Theories'
+  collection-title: 'The Uses of Experiment: Studies in the Natural Sciences'
+  publisher:
+    name: Cambridge University Press
+  year: 1989
+  start: 135
+  end: 157
+- type: article
+  authors:
+  - family-names: Laudan
+    given-names: Larry
+  title: A Confutation of Convergent Realism
+  journal: Philosophy of Science
+  year: 1981
+  volume: 48
+  issue: 1
+  start: 19
+  end: 49
+  doi: 10.1086/288975
+  url: https://doi.org/10.1086/288975
+- type: book
+  authors:
+  - family-names: Psillos
+    given-names: Stathis
+  title: 'Scientific realism: how science tracks truth'
+  publisher:
+    name: Routledge
+  year: 1999
+  isbn: 0415208181
+  url: https://openlibrary.org/books/OL39829M
+- type: book
+  authors:
+  - family-names: Adams
+    given-names: Henry
+  title: A letter to American teachers of history
+  publisher:
+    name: Press of J. H. Furst
+  year: 1910
+  url: https://archive.org/details/alettertoamerica00adamuoft
+- type: article
+  authors:
+  - family-names: Zahar
+    given-names: ELIE
+  title: Why did Einstein's Programme supersede Lorentz's? (I)
+  journal: The British Journal for the Philosophy of Science
+  year: 1973
+  volume: 24
+  issue: 2
+  start: 95
+  end: 123
+  doi: 10.1093/bjps/24.2.95
+  url: https://doi.org/10.1093/bjps/24.2.95
+- type: article
+  authors:
+  - family-names: Feynman
+    given-names: R. P.
+  title: Space-Time Approach to Non-Relativistic Quantum Mechanics
+  journal: Reviews of Modern Physics
+  year: 1948
+  volume: 20
+  issue: 2
+  start: 367
+  end: 387
+  doi: 10.1103/revmodphys.20.367
+  url: https://doi.org/10.1103/revmodphys.20.367
+- type: article
+  authors:
+  - family-names: Robertson
+    given-names: Alan
+  title: A mathematical model of the culling process in dairy cattle
+  journal: Animal Production
+  year: 1966
+  volume: 8
+  issue: 1
+  start: 95
+  end: 108
+  doi: 10.1017/s0003356100037752
+  url: https://doi.org/10.1017/s0003356100037752

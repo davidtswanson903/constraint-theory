@@ -1,0 +1,97 @@
+{
+  "lowerLine": {
+    "kind": "exact",
+    "text": "55",
+    "tex": "55"
+  },
+  "lowerLineChecks": {
+    "kind": "exact",
+    "text": "560",
+    "tex": "560"
+  },
+  "relay.depth0.blocks": {
+    "kind": "exact",
+    "text": "16",
+    "tex": "16"
+  },
+  "relay.depth1.blocks": {
+    "kind": "exact",
+    "text": "8",
+    "tex": "8"
+  },
+  "relay.depth2.blocks": {
+    "kind": "exact",
+    "text": "4",
+    "tex": "4"
+  },
+  "relay.depth3.blocks": {
+    "kind": "exact",
+    "text": "2",
+    "tex": "2"
+  },
+  "threePoint.a-b-c.crossings": {
+    "kind": "exact",
+    "text": "2",
+    "tex": "2"
+  },
+  "threePoint.a-b-c.rate": {
+    "kind": "exact",
+    "text": "1",
+    "tex": "1"
+  },
+  "threePoint.a-bc.crossings": {
+    "kind": "exact",
+    "text": "1",
+    "tex": "1"
+  },
+  "threePoint.a-bc.rate": {
+    "kind": "exact",
+    "text": "1/2",
+    "tex": "1/2"
+  },
+  "threePoint.ab-c.crossings": {
+    "kind": "exact",
+    "text": "1",
+    "tex": "1"
+  },
+  "threePoint.ab-c.rate": {
+    "kind": "exact",
+    "text": "1/2",
+    "tex": "1/2"
+  },
+  "threePoint.abc.crossings": {
+    "kind": "exact",
+    "text": "0",
+    "tex": "0"
+  },
+  "threePoint.abc.rate": {
+    "kind": "exact",
+    "text": "0",
+    "tex": "0"
+  },
+  "threePoint.ac-b.crossings": {
+    "kind": "exact",
+    "text": "2",
+    "tex": "2"
+  },
+  "threePoint.ac-b.rate": {
+    "kind": "exact",
+    "text": "1",
+    "tex": "1"
+  },
+  "topSpeed": {
+    "kind": "exact",
+    "text": "100",
+    "tex": "100"
+  },
+  "upperLine": {
+    "kind": "exact",
+    "text": "65",
+    "tex": "65"
+  },
+  "upperLineChecks": {
+    "kind": "exact",
+    "text": "350",
+    "tex": "350"
+  }
+}

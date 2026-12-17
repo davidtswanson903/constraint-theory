@@ -1,0 +1,79 @@
+# The theories the paper discloses: the account it teaches, and the two minimal constraint theories it builds in
+# public. Each: its name, and its name's form, whose technical words are tokens of the labels table; the artifacts
+# its disclosure carries (disclosure/, one document per theory, named by its key here); the definitions that state its
+# candidates and its admitted class, and the claims derived or filed in it; and, under open, each field of its
+# disclosure that the graph lacks and no computation supplies, flagged with what it would take, each a form; and,
+# under settled, each such field the repository settles as apparatus, stated as it is settled, each a form. The
+# validator holds the admitted class to disclosed claims: every claim these rest on, through any chain of uses, is a
+# row of claims.yaml, every chain ends at a definition or a filed premise, and every row of the registry belongs to
+# exactly one theory.
+account:
+  name: the account of description the paper teaches
+  form: the account of ⟦description⟧ the paper teaches
+  artifacts: [typing, inference, formalism]
+  settled:
+    between: 'left to each theory the account types: the ⟦between⟧ of a theory is what no admissible ⟦description⟧
+      separates at its kernel, and which ⟦description:plural⟧ are admissible that theory''s records say, as the
+      minimal theory of reality''s do (`disclosure/reality.md`); the account names no admissible
+      ⟦description:plural⟧ of its own ⟦candidate:plural⟧.'
+    cut_invariance: 'stated by `term.cut` and not run here, and not owed by this paper: it needs only the
+      ⟦first_order⟧ (Appendix A), and each theorem of the minimal theory of reality is stated for an arbitrary
+      ⟦event⟧ and an arbitrary ⟦description⟧ made at it and proved from its two ⟦constraint:plural⟧ alone, which is
+      the sense in which the paper calls that theory ⟦cut_invariant⟧. A test over an enumerated space of
+      ⟦cut:plural⟧ would separate the claims bound to one ⟦cut⟧, whose distinctions Appendix A leaves to the
+      account''s specification.'
+    soundness: 'the ⟦relabeling⟧ test decides whether two renderings carry one content on the ground of
+      `theorem.invariance.orbit`, with `theorem.invariance.relations` for the relations: two formalizations are
+      renamings of each other exactly when they share a kernel and pull their relations back to the same relations
+      on the ⟦candidate:plural⟧, so a rendering that changes only where tokens stand carries the content it carried.
+      That ground is named here, and no display of its own states it.'
+  admitted_class:
+  - term.theory
+  - term.hold
+  - term.channel
+  - term.constraint
+  - term.proper
+  - term.disclosure
+  - term.cut
+  claims:
+  - theorem.invariance.orbit
+  - theorem.redescription.detector
+  - identity.regress.coarsening
+  - theorem.reality.constraint
+  - theorem.content.exclusion
+  - theorem.record.registerable
+  - theorem.carrier.fitted
+  - theorem.record.certify
+  - theorem.model.admission
+  - theorem.carrier.ledger
+  - theorem.carrier.universal
+  - filed.carrier.searches
+  - theorem.hold.sustainable
+  - filed.disclosure.profession
+  - theorem.disclosure.owed
+  - theorem.vocabulary.join
+  - theorem.invariance.relations
+  - theorem.hold.budget
+  - theorem.hold.free
+reality:
+  name: the minimal constraint theory of reality
+  form: the minimal ⟦constraint_theory⟧ of reality
+  artifacts: [typing, inference]
+  admitted_class:
+  - term.reach.theory
+  claims:
+  - identity.reach.composition
+  - theorem.reach.horizon
+  - theorem.reach.present
+  - theorem.reach.mediation
+  - theorem.reach.correction
+selection:
+  name: the minimal constraint theory of selection
+  form: the minimal ⟦constraint_theory⟧ of selection
+  artifacts: [typing, inference]
+  admitted_class:
+  - term.selection.theory
+  claims:
+  - theorem.selection.price
+  - theorem.selection.faithful
+  - theorem.selection.fitness

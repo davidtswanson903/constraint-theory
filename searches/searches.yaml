@@ -1,0 +1,186 @@
+# The searches behind the paper's claims about what a literature holds or lacks, where the works a claim cites do not
+# carry it alone. A search may also stand beside a claim the works it cites carry; that claim's `reading` says what the
+# results show of it. Each search names the claims it serves, each in the paper's words and where it is printed, and its
+# queries. results.yaml holds what each query returned when the searches were run: the count of works it matched and
+# the first of them by relevance, each by its OpenAlex identifier, year, first author and title. Every result's title
+# and the opening of its abstract were examined. Under `read` is each result that bears on a claim, examined in its abstract
+# where it has one and in its title where it has none, by its identifier, with what it says that bears on the claim.
+searches:
+- key: carrier
+  claims:
+  - where: "Section II, the note to the mechanics row"
+    words: "the row needs only that the principle's makers sought no carrier"
+    cites: [Katzav (2004), Smart & Thébault (2015)]
+  queries:
+  - principle of least action mechanism
+  - why nature follows the principle of least action
+  - origin of the principle of least action
+  - principle of least action teleology metaphysics
+  read:
+  - work: W2109152527
+    says: "Katzav (2004), cited by the claim: the principle is incompatible with a world of objects and irreducible dispositions."
+  - work: W3096135131
+    says: "Maupertuis construed the principle as nature's thrift and an expression of God's wisdom; Euler and Lagrange framed it in purely mathematical terms and avoided its theological implications."
+  - work: W4387312960
+    says: "The teleological metaphysics projected onto the principle in the Enlightenment fell because it could not be modelled coherently in mathematics."
+  - work: W4384038607
+    says: "The principle's explanations keep their force after it is recovered from quantum theory as a limit; it is a diachronic constraint licensing explanation by constraint in Lange's sense, neither causal nor teleological."
+  - work: W2278580429
+    says: "Three centuries of discussion did not explain why nature applies the principle; proposes that energy is dynamic and time-oriented."
+  - work: W7128961904
+    says: "A preprint proposing a physical mechanism for the principle: the state of least resistance forced by a repulsion between vacuums, computed through the path integral."
+  - work: W7161788853
+    says: "A deposit stating that no mechanism had been offered for why nature enforces stationarity, and deriving the principle from the mechanics of an auxetic brane, the action identified with the strain energy of a particle's deformation trail."
+  - work: W7128372964
+    says: "A deposit construing the action kinematically, as the cost of resolving direction in null propagation, beneath both classical extremal paths and stationary phase."
+  - work: W7168027710
+    says: "A deposit deriving the principle as the statistical limit, over many events, of an information-theoretic settlement cost."
+- key: selection
+  claims:
+  - where: "Section VIII, its opening paragraph"
+    words: "neither has conceded to the other's best case"
+    cites: [Matthen & Ariew (2002), Walsh et al. (2002), Millstein (2006), Otsuka (2016), Pence (2021), Villegas (2024)]
+  - where: "Section VIII, its opening paragraph"
+    words: "a grain neither side has declared"
+    cites: [Matthen & Ariew (2002), Walsh et al. (2002), Millstein (2006), Otsuka (2016), Pence (2021), Villegas (2024)]
+  queries:
+  - statisticalist causalist debate natural selection
+  - is natural selection a cause
+  - natural selection and drift statistical interpretation
+  - levels of description natural selection causal statistical
+  read:
+  - work: W2624543427
+    says: "After fifteen years of debate, a statement of statisticalism meant as definitive: selection is a higher-order effect, trait fitness is primitive, the models are substrate neutral, and selection and drift are model-relative."
+  - work: W2014355014
+    says: "A statisticalist reply contesting that selection and drift are physical processes."
+  - work: W2106414733
+    says: "A causalist defence against Walsh's description-dependence critique, which, it says, still suggests a basis for reconciling the two views."
+  - work: W2025736814
+    says: "The causalists and statisticalists largely argue past each other: there are several fitness concepts, some causal and some statistical, and that settles nothing about fitness in general."
+  - work: W1541664043
+    says: "Process and product conceptions of selection and drift mark out nearly the same cases, which helps explain why the debate has been intractable."
+  - work: W3128653914
+    says: "The debate has foundered on an unrecognized question: when micro-level causes compose into a macro-level causal process."
+  - work: W4388283131
+    says: "Population genetics explains changes in a population's traits without detailed causal information about its members."
+  - work: W4405335111
+    says: "Causalism and propensionism are philosophically underdetermined: scientific practice cannot decide between them."
+  - work: W2088509286
+    says: "Many groupings of individuals meet the conditions of a population, the differences between them largely arbitrary; positions in the debate depend on a narrower view."
+  - work: W3191988852
+    says: "Pence (2021), cited by the claims: the debate has answered several independent questions, one set of which the work disentangles."
+  - work: W4395693613
+    says: "Villegas (2024), cited by the claims: carries the debate's tools into evolutionary developmental biology on the causalist side."
+- key: join
+  claims:
+  - where: "Section X, the paragraph after theorem.vocabulary.join"
+    words: "a join among them that a field had already made, distributed computing's from physics"
+    cites: [Lamport (1978)]
+    reading: "The results show other joins among the three fields that a field had made: economics took up distributed computing's result on common knowledge, finance took physics' speed of light, and work on information systems took Hayek's coordination. The sentence names one join and claims no more, and Lamport (1978), which it cites, makes that join."
+  queries:
+  - Hayek knowledge problem distributed computing
+  - Hayek use of knowledge in society computation
+  - distributed computing economics dispersed knowledge prices
+  - relativity of simultaneity economics
+  - special relativity financial markets
+  - common knowledge coordinated attack economics
+  read:
+  - work: W4405487354
+    says: "Halpern and Moses's observation, that common knowledge cannot arise where timing is uncertain, was discussed by Arrow et al. (1987) and Aumann (1989) and called a paradox by Morris (2014); the work defines common knowledge so that it can arise without simultaneity and proves an agreement theorem after Aumann (1976)."
+  - work: W2079339607
+    says: "Reviews the puzzles of common knowledge that culminate in the electronic-mail game and argues for their use in understanding coordination in economics."
+  - work: W2598139286
+    says: "Treats the coordinated attack and the electronic-mail game as two paradoxes of common knowledge."
+  - work: W2064666469
+    says: "Surveys common knowledge as game theory and computer science state it, and its effects on coordination and agreement in economic problems."
+  - work: W2949855974
+    says: "Measures the communication time between the Chicago and New York markets with relativistically correct tick data, as high-frequency trading cut it toward the bound the speed of light sets."
+  - work: W2185736607
+    says: "Examined in its title, as it has no abstract: the speed of light's impact on financial markets and their regulation."
+  - work: W2884160299
+    says: "Examined in its title, as it has no abstract: the speed of light applied to high-speed trading."
+  - work: W2137692442
+    says: "Takes Hayek's theory of economic coordination as an option for designing the decentralized coordination of information systems made of autonomous software agents with incomplete information."
+  - work: W2739041803
+    says: "Hayek's market as an information-processing system, its prices coordinating limited and local knowledge."
+  - work: W7113347347
+    says: "Criticises Hayek in the light of the theory of computability."
+  - work: W7165634305
+    says: "A deposit arguing that Hayek's critique of central planning and a line of work in distributed computing instantiate one coordination problem, a coordinator acting on stale estimates of local states."
+- key: demon
+  claims:
+  - where: "Section II, the second law's row"
+    words: "what the literature on the demon has argued ever since"
+    cites: [Bennett (1982), Earman & Norton (1999)]
+  queries:
+  - Maxwell's demon Landauer erasure exorcism
+  - Landauer's principle Maxwell's demon criticism
+  read:
+  - work: W1991075325
+    says: "Earman & Norton (1999), cited by the claim."
+  - work: W2030769814
+    says: "Examined in its title, as it has no abstract: Landauer's principle and the return of Maxwell's demon."
+  - work: W1999333609
+    says: "Examined in its title, as it has no abstract: notes on Landauer's principle, reversible computation and the demon."
+  - work: W1599699106
+    says: "Philosophers since Popper have found the literature on the demon deeply problematic; evaluates the attempts to exorcise it."
+  - work: W2065204350
+    says: "Thermal fluctuations disrupt any molecular demon, and the thermodynamics of computation is criticised in that light."
+  - work: W3121867053
+    says: "Critical remarks on Landauer's principle and thermal demons."
+  - work: W2619499276
+    says: "For more than 140 years the demon has challenged physicists, its many versions each answered with physical arguments."
+  - work: W4410599778
+    says: "Disputes the claim that erasure's entropy cost saves the second law and argues that measurement incurs the cost."
+  - work: W7168445559
+    says: "Information entropy is not thermodynamic entropy, and confusing them is the trouble."
+- key: grammar
+  claims:
+  - where: "Section II, after the grammar row"
+    words: "a dispute still open"
+    cites: [Chomsky (1981), Chomsky (1986), Pullum & Scholz (2002), Berwick et al. (2011)]
+  queries:
+  - poverty of the stimulus argument
+  - poverty of the stimulus innateness language acquisition debate
+  read:
+  - work: W2000709163
+    says: "Widely endorsed by linguists and resisted in philosophy, the argument is defended against philosophical criticism."
+  - work: W1997396881
+    says: "Pullum & Scholz (2002), cited by the claim."
+  - work: W2113069506
+    says: "Against Pullum & Scholz, the disconfirming evidence is insufficient, so the argument stands."
+  - work: W2582172641
+    says: "A rational learner with no language-specific bias learns the dependence of rules on phrase structure from typical input."
+  - work: W4393385514
+    says: "The argument is among the most contested evidence for innateness, and neural language models are taken up to test it."
+  - work: W7128632855
+    says: "Neural language models generalize from limited input on four canonical cases but learn less efficiently than children."
+- key: species
+  claims:
+  - where: "Section VIII, before theorem.hold.sustainable"
+    words: "a theorem explains why no record has settled them"
+    cites: [de Queiroz (2007), Mayden (1997), Okasha (2006), Dupré (1993), Ereshefsky (1992), Kitcher (1984)]
+  - where: "Section VIII, after Figure 2"
+    words: "their long run without settlement"
+    cites: [de Queiroz (2007), Mayden (1997), Okasha (2006), Dupré (1993), Ereshefsky (1992), Kitcher (1984)]
+  queries:
+  - species problem
+  - species concepts debate
+  - units of selection debate
+  read:
+  - work: W3124974717
+    says: "The species problem is one of the oldest controversies in natural history, and its persistence suggests more than a problem of fact or definition."
+  - work: W2156778659
+    says: "The species problem has plagued evolutionary biology since before the Origin of Species; it raises philosophical questions that need empirical evidence but cannot be settled by it."
+  - work: W2166972836
+    says: "de Queiroz (2007), cited by the claims: confusing delimitation with conceptualization led to half a century of controversy over the species category; proposes a unified concept."
+  - work: W2025960028
+    says: "The species-concept debate has been a persistent theme and remains unresolved, its concepts' subjectivity likely to keep it so."
+  - work: W2544320581
+    says: "The nature and definition of species continue to be debated."
+  - work: W3194646883
+    says: "Debates over the units and levels of selection have persisted for over fifty years."
+  - work: W1483086805
+    says: "The debate over the units of selection continues; its history starts with Wynne-Edwards's arguments for group selection."
+  - work: W4386246552
+    says: "The expression 'units of selection' names at least three concepts that do not pick out the same things, each answering its own question."

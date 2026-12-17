@@ -1,0 +1,2213 @@
+# Written by the run of the searches searches.yaml lists, on the day it gives; edit nothing here.
+# Each query of searches.yaml with the count of works it matched and its first results by relevance.
+run: 12 December 2026
+where: OpenAlex's works search, no filter, its first 25 results by relevance
+searches:
+- search: carrier
+  queries:
+  - query: principle of least action mechanism
+    count: 1510450
+    hits:
+    - work: W4213333150
+      year: 2020
+      author: М. Ya. Buchynskyi
+      title: Use of the of the least action principle for development of technological machine actuating mechanism
+    - work: W4375842493
+      year: 2022
+      author: 与效率的问题 以某国产自主研发
+      title: Research on Safety Margin Optimization of CVT Transmission Based on Principle of Least Action under Lubrication
+        Mechanism
+    - work: W7128961904
+      year: 2025
+      author: SYU JIA WUN
+      title: 'The Physical Mechanism of the Principle of Least Action: Spontaneous Decoherence and Destructive Interference
+        under Vacuum Repulsion Deadlocks'
+    - work: W7219471282
+      year: 2014
+      author: P.D. Lezhnyuk
+      title: Use of least action principle as a mechanism of natural optimization for SMART GRID technologies
+    - work: W2108828594
+      year: 2000
+      author: He Qing Huang
+      title: Hydraulic geometry and maximum flow efficiency as products of the principle of least action
+    - work: W4416901647
+      year: 2025
+      author: Ioannis Kleftogiannis
+      title: The principle of least action for random graphs
+    - work: W4405276435
+      year: 2024
+      author: S.V. Korotkevich
+      title: THE PRINCIPLE OF LEAST ACTION AND INVARIANTS
+    - work: W750471946
+      year: 2015
+      author: Alessandro Betti
+      title: The principle of least cognitive action
+    - work: W2030285383
+      year: 1912
+      author: Philip E. B. Jourdain
+      title: Maupertuis and the Principle of Least Action
+    - work: W3153733817
+      year: 2021
+      author: James Conor O'Brien
+      title: A Derivation for the Gravitational Potential from the Heisenberg Uncertainty Principle and the Principle of Least
+        Action
+    - work: W7128372964
+      year: 2026
+      author: Eric Thompson
+      title: Directional Resolution and the Physical Origin of the Principle of Least Action
+    - work: W2036766594
+      year: 2002
+      author: Jiří Stávek
+      title: The application of the principle of least action to some self-organized chemical reactions
+    - work: W1987944276
+      year: 1994
+      author: Mikel Susperregi
+      title: The principle of least action and clustering in cosmology
+    - work: W4387312960
+      year: 2023
+      author: Michael Veldman
+      title: 'Mathematizing Metaphysics: The Case of the Principle of Least Action'
+    - work: W2425788839
+      year: 2003
+      author: Юрий Евгеньевич Шелепин
+      title: Principle of least action, physiology of vision, and conditioned reflexes theory
+    - work: W3085764401
+      year: 2021
+      author: Skander Karkar
+      title: A Principle of Least Action for the Training of Neural Networks
+    - work: W4416578035
+      year: 2025
+      author: Miltiadis Karazoupis
+      title: 'The Principle of Least Action as the Arbiter of Informational Reality: A Proof of Necessary Asymmetry in Binary
+        Systems'
+    - work: W7118615442
+      year: 2026
+      author: Ehsan Azari
+      title: From the Principle of Least Action to the Principle of Co-Adaptation
+    - work: W2107914009
+      year: 2008
+      author: Ville R. I. Kaila
+      title: Natural selection for least action
+    - work: W7168027710
+      year: 2026
+      author: 琼金 黄
+      title: 'From Settlement Cost to Least Action: An Information-Settlement Origin of the Classical Variational Principle'
+    - work: W2148640538
+      year: 2012
+      author: Sergey G. Fedosın
+      title: The Principle Of Least Action In Covariant Theory Of Gravitation
+    - work: W7242017337
+      year: 2026
+      author: Henrik Matias Korkeamäki
+      title: A Scalar Theory of the Principle of Least Action
+    - work: W4401924951
+      year: 2024
+      author: Shuming Wen
+      title: Quantization of Action for Elementary Particles and the Principle of Least Action
+    - work: W4407542439
+      year: 2025
+      author: Martin Tamm
+      title: On the Use of the Principle of Least Action in Cosmology
+    - work: W7202370507
+      year: 2026
+      author: Anatoly Pankratov
+      title: Principle of Least Action (PLA) in World Ontology for the Analysis of Social Systems
+  - query: why nature follows the principle of least action
+    count: 1221513
+    hits:
+    - work: W4412762188
+      year: 2025
+      author: Javier De Rivero Paredes
+      title: Principle of Least Action and Evolution
+    - work: W2111930055
+      year: 2017
+      author: Vladislav Terekhovich
+      title: Metaphysics of the principle of least action
+    - work: W2278580429
+      year: 2016
+      author: H. Tributsch
+      title: On the Fundamental Meaning of the Principle of Least Action and Consequences for a “Dynamic” Quantum Physics
+    - work: W1999996788
+      year: 1900
+      author: William Gibson
+      title: III.—THE PRINCIPLE OF LEAST ACTION AS A PSYCHOLOGICAL PRINCIPLE
+    - work: W2109152527
+      year: 2004
+      author: Joel Katzav
+      title: Dispositions and the principle of least action
+    - work: W2746254176
+      year: 2018
+      author: Vu B Ho
+      title: On the Principle of Least Action
+    - work: W4407983185
+      year: 2025
+      author: H. Tributsch
+      title: Thermodynamic Energy-Laws Presuppose Time Orientation Subject to Principle of Least Action
+    - work: W2030285383
+      year: 1912
+      author: Philip E. B. Jourdain
+      title: Maupertuis and the Principle of Least Action
+    - work: W4405276435
+      year: 2024
+      author: S.V. Korotkevich
+      title: THE PRINCIPLE OF LEAST ACTION AND INVARIANTS
+    - work: W2476833003
+      year: 1871
+      author: Samuel Haughton
+      title: Principle of least action in nature, illustrated by animal mechanics
+    - work: W4387312960
+      year: 2023
+      author: Michael Veldman
+      title: 'Mathematizing Metaphysics: The Case of the Principle of Least Action'
+    - work: W7134933611
+      year: 2026
+      author: Nesar Holla
+      title: 'The Principle of Least Action: A Review'
+    - work: W4384038607
+      year: 2023
+      author: David Glick
+      title: The principle of least action and teleological explanation in physics
+    - work: W4243829478
+      year: 1871
+      author: Samuel Haughton
+      title: Three Lectures on the Principle of Least Action in Nature, Illustrated by Animal Mechanics
+    - work: W4407542439
+      year: 2025
+      author: Martin Tamm
+      title: On the Use of the Principle of Least Action in Cosmology
+    - work: W7161788853
+      year: 2026
+      author: Bharathi Jagadeesan
+      title: 'Paper LXXVIII: The Principle of Least Action as Auxetic Brane Shape Memory: How ν = −1 Mechanics Derives Hamilton''s
+        Principle, Fermat''s Principle, and Newton''s Laws as Theorems, and Extends Them to Macroscopic Distances'
+    - work: W4401924951
+      year: 2024
+      author: Shuming Wen
+      title: Quantization of Action for Elementary Particles and the Principle of Least Action
+    - work: W7242017337
+      year: 2026
+      author: Henrik Matias Korkeamäki
+      title: A Scalar Theory of the Principle of Least Action
+    - work: W2800189890
+      year: 2018
+      author: C.G. Gray
+      title: 'The Lazy Universe: An Introduction to the Principle of Least Action'
+    - work: W2913122841
+      year: 2019
+      author: Marco Storni
+      title: 'Maupertuis’s Principle of Least Action: Epistemology and Metaphysics'
+    - work: W2883418263
+      year: 2018
+      author: Tian Zhao
+      title: The Principle of Least Action for Reversible Thermodynamic Processes and Cycles
+    - work: W103365922
+      year: 2013
+      author: Vladislav Terekhovich
+      title: Philosophical and Methodological Problems of the Principle of Least Action.
+    - work: W1542732031
+      year: 2012
+      author: Vladislav Terekhovich
+      title: Probabilistic and Geometric Languages in the Context of the Principle of Least Action
+    - work: W7128372964
+      year: 2026
+      author: Eric Thompson
+      title: Directional Resolution and the Physical Origin of the Principle of Least Action
+    - work: W1901263135
+      year: 2015
+      author: Eugene V. Koonin
+      title: 'Why the Central Dogma: on the nature of the great biological exclusion principle'
+  - query: origin of the principle of least action
+    count: 1048313
+    hits:
+    - work: W7128372964
+      year: 2026
+      author: Eric Thompson
+      title: Directional Resolution and the Physical Origin of the Principle of Least Action
+    - work: W203963131
+      year: 2002
+      author: J. Christiaan Boudri
+      title: 'From Efficient to Final Causes: The Origin of the Principle of Least Action'
+    - work: W7168159815
+      year: 2026
+      author: Goce Chadzitaskos
+      title: Proper Time as an Embedding Coordinate and the Origin of the Principle of Least Action
+    - work: W2540143667
+      year: 2016
+      author: Hartmut Hecht
+      title: Gottfried Wilhelm Leibniz and the origin of the principle of least action – a never ending story
+    - work: W7161804365
+      year: 2026
+      author: Bharathi Jagadeesan
+      title: 'Paper CXXX: The Gauge Origin of the Principle of Least Action — G₂ Automorphisms, Mostow Rigidity, and the Sump
+        as Gauge-Fixed Vacuum'
+    - work: W7168027710
+      year: 2026
+      author: 琼金 黄
+      title: 'From Settlement Cost to Least Action: An Information-Settlement Origin of the Classical Variational Principle'
+    - work: W7126183885
+      year: 2026
+      author: Hamid Naghieh
+      title: 'A Relational Least Action Principle Hilbert‐Space: Origin of Gravity'
+    - work: W7167423119
+      year: 2026
+      author: Huowang Huang
+      title: 'Dynamical Expression of Metric Self-Consistency: The Logical Origin of Lagrangian Formalism — The Necessity
+        of the Principle of Least Action in Time Field Theory'
+    - work: W2081766347
+      year: 2003
+      author: Jozef Hanč
+      title: Simple derivation of Newtonian mechanics from the principle of least action
+    - work: W1999996788
+      year: 1900
+      author: William Gibson
+      title: III.—THE PRINCIPLE OF LEAST ACTION AS A PSYCHOLOGICAL PRINCIPLE
+    - work: W4405276435
+      year: 2024
+      author: S.V. Korotkevich
+      title: THE PRINCIPLE OF LEAST ACTION AND INVARIANTS
+    - work: W1987944276
+      year: 1994
+      author: Mikel Susperregi
+      title: The principle of least action and clustering in cosmology
+    - work: W4387312960
+      year: 2023
+      author: Michael Veldman
+      title: 'Mathematizing Metaphysics: The Case of the Principle of Least Action'
+    - work: W4412762188
+      year: 2025
+      author: Javier De Rivero Paredes
+      title: Principle of Least Action and Evolution
+    - work: W7134933611
+      year: 2026
+      author: Nesar Holla
+      title: 'The Principle of Least Action: A Review'
+    - work: W7172095644
+      year: 2026
+      author: Anatolii Mukha
+      title: χ‑Spectral Principle of Least Action
+    - work: W4384038607
+      year: 2023
+      author: David Glick
+      title: The principle of least action and teleological explanation in physics
+    - work: W7155703703
+      year: 2026
+      author: Xuefeng Yang
+      title: 'The Dual Matrix Model: Pure Algebraic Generation of Mass and the Origin of Least Action'
+    - work: W2107914009
+      year: 2008
+      author: Ville R. I. Kaila
+      title: Natural selection for least action
+    - work: W2279741086
+      year: 1913
+      author: Philip E. B. Jourdain
+      title: The Nature and Validity of the Principle of Least Action
+    - work: W7118615442
+      year: 2026
+      author: Ehsan Azari
+      title: From the Principle of Least Action to the Principle of Co-Adaptation
+    - work: W3185422012
+      year: 2021
+      author: Yuji Kajiyama
+      title: Explicit Calculation of Principle of Least Action
+    - work: W4401924951
+      year: 2024
+      author: Shuming Wen
+      title: Quantization of Action for Elementary Particles and the Principle of Least Action
+    - work: W4405800994
+      year: 2024
+      author: Stephane Herman Maes
+      title: The Multi-fold Least Action Principle, a Quasi Theory Of Everything
+    - work: W2800189890
+      year: 2018
+      author: C.G. Gray
+      title: 'The Lazy Universe: An Introduction to the Principle of Least Action'
+  - query: principle of least action teleology metaphysics
+    count: 24876
+    hits:
+    - work: W2111930055
+      year: 2017
+      author: Vladislav Terekhovich
+      title: Metaphysics of the principle of least action
+    - work: W4387312960
+      year: 2023
+      author: Michael Veldman
+      title: 'Mathematizing Metaphysics: The Case of the Principle of Least Action'
+    - work: W4384038607
+      year: 2023
+      author: David Glick
+      title: The principle of least action and teleological explanation in physics
+    - work: W3096135131
+      year: 2017
+      author: Yannick Van Den Abbeel
+      title: The Tension Between the Mathematical and Metaphysical Strands of Maupertuis’ Principle of Least Action
+    - work: W2001005506
+      year: 2003
+      author: Michael Stöltzner
+      title: The principle of least action as the logical empiricist's Shibboleth
+    - work: W2014563358
+      year: 2006
+      author: Martin Lin
+      title: Teleology and Human Action in Spinoza
+    - work: W2913122841
+      year: 2019
+      author: Marco Storni
+      title: 'Maupertuis’s Principle of Least Action: Epistemology and Metaphysics'
+    - work: W4225710860
+      year: 2022
+      author: Rudolf Meer
+      title: Between Old and New Teleology. Kant on Maupertuis’ Principle of Least Action
+    - work: W4311720002
+      year: 2022
+      author: Daniel James
+      title: 'Exploring the Metaphysics of Hegel''s Racism: The Teleology of the ‘Concept’ and the Taxonomy of Races'
+    - work: W4416008409
+      year: 2025
+      author: Renan Eduardo Stoll
+      title: Teleology in the coordination of the whole in Metaphysics Λ10
+    - work: W656745790
+      year: 2005
+      author: Monte Ransome Johnson
+      title: Aristotle on Teleology
+    - work: W7172106066
+      year: 2026
+      author: Yuuki Yamagishi
+      title: The Principle of Least Action ── The Foundation Beneath the Phase-Space Trilogy (Euler), yet Not Teleology ──
+        [Paper 84]
+    - work: W2121011260
+      year: 2003
+      author: Gergely Csibra
+      title: One-year-old infants use teleological representations of actions productively
+    - work: W1999996788
+      year: 1900
+      author: William Gibson
+      title: III.—THE PRINCIPLE OF LEAST ACTION AS A PSYCHOLOGICAL PRINCIPLE
+    - work: W2594380465
+      year: 2017
+      author: Andrew Cooper
+      title: 'Two directions for teleology: naturalism and idealism'
+    - work: W793252302
+      year: 1991
+      author: Rowland Stout
+      title: The teleological explanation of action
+    - work: W1608268694
+      year: 2007
+      author: Justin Garson
+      title: Function and Teleology
+    - work: W4242092225
+      year: 1990
+      author: Ernst von Glasersfeld
+      title: Teleology and the Concepts of Causation
+    - work: W4413446645
+      year: 2025
+      author: Stephen Harrop
+      title: Spinoza on Teleology, Action, and Explanatory Overdetermination
+    - work: W2800306592
+      year: 2018
+      author: Michael T. Ghiselin
+      title: B.F. Skinner and the Metaphysics of Darwinism
+    - work: W2280577346
+      year: 2016
+      author: Bruce G. Charlton
+      title: 'Reconceptualizing the metaphysical basis of biology: a new definition based on deistic teleology and an hierarchy
+        of organizing entities'
+    - work: W2785512848
+      year: 2018
+      author: Andrew Cooper
+      title: 'A critical method for natural history: the development of Kant’s teleological principle'
+    - work: W2103813089
+      year: 2013
+      author: Hein van den Berg
+      title: The Wolffian roots of Kant’s teleology
+    - work: W2890450002
+      year: 2018
+      author: Gabriele De Anna
+      title: Teleology and theology. On the specificity of teleological explanations
+    - work: W7125408106
+      year: 2026
+      author: Boris Kriger
+      title: The Principle of Optimal Coherence
+- search: selection
+  queries:
+  - query: statisticalist causalist debate natural selection
+    count: 43
+    hits:
+    - work: W2175147130
+      year: 2016
+      author: Jun Otsuka
+      title: A critical review of the statisticalist debate
+    - work: W3198956234
+      year: 2021
+      author: Fabio Sterpetti
+      title: Mathematical Explanations in Evolutionary Biology or Naturalism? A Challenge for the Statisticalist
+    - work: W3191988852
+      year: 2021
+      author: Charles H. Pence
+      title: The Causal Structure of Natural Selection
+    - work: W4395693613
+      year: 2024
+      author: Cristina Villegas
+      title: 'Variational propensities: development and ultimate causes'
+    - work: W2025736814
+      year: 2013
+      author: Grant Ramsey
+      title: Can fitness differences be a cause of evolution?
+    - work: W7132917043
+      year: 2022
+      author: Zhixiang Cheng
+      title: On the Explanatory and Interpretative Functions of Mathematical Models in Evolutionary Biology
+    - work: W1541664043
+      year: 2013
+      author: Charles H. Pence
+      title: Putting Process and Product Conceptions of Natural Selection and Genetic Drift to the Test
+    - work: W4380343016
+      year: 2023
+      author: Tiago Rama
+      title: Evolutionary Causation and Teleosemantics
+    - work: W4361005419
+      year: 2023
+      author: Caleb C. Hazelwood
+      title: 'Review of Charles H. Pence’s The Causal Structure of Natural Selection - Charles H. Pence, The Causal Structure
+        of Natural Selection. Elements in the Philosophy of Biology. Cambridge: Cambridge University Press (2021), 75 pp.
+        $22.00 (paperback).'
+    - work: W2582820870
+      year: 2016
+      author: Víctor J. Luque
+      title: 'From Toys to Games: Overcoming the View of Natural Selection as a Filter'
+    - work: W7171421019
+      year: 2026
+      author: Pim Edelaar
+      title: 'Expanding the second requirement: How does selection result in adaptation?'
+    - work: W2102566367
+      year: 2013
+      author: Charles H. Pence
+      title: A New Foundation for the Propensity Interpretation of Fitness
+    - work: W2624543427
+      year: 2017
+      author: Denis M. Walsh
+      title: Four Pillars of Statisticalism
+    - work: W4405335111
+      year: 2024
+      author: Mihail-Valentin Cernea
+      title: 'Causalism versus Propensionism in the Philosophy of Biology: A Case of Philosophical Underdetermination?'
+    - work: W4403981858
+      year: 2024
+      author: Tiago Rama
+      title: 'The historical transformation of individual concepts into populational ones: an explanatory shift in the gestation
+        of the modern synthesis'
+    - work: W4387612337
+      year: 2023
+      author: Samir Okasha
+      title: Philosophical foundations of microevolution
+    - work: W3005080291
+      year: 2020
+      author: Erik I. Svensson
+      title: O Causation, Where Art Thou?
+    - work: W7135181391
+      year: 2026
+      author: Tiago Rama
+      title: 'Function and Selection Beyond Externalism: Addressing the Impact of Explanatory Internalism in the Selected-Effect
+        Theory'
+    - work: W3128653914
+      year: 2020
+      author: Charles H. Pence
+      title: Causal Composition in Evolutionary Theory
+    - work: W2106414733
+      year: 2010
+      author: Robert Northcott
+      title: Walsh on Causes and Evolution
+    - work: W2261723596
+      year: 2016
+      author: Charles H. Pence
+      title: Is genetic drift a force?
+    - work: W4413739319
+      year: 2025
+      author: Caleb C. Hazelwood
+      title: Beanbag Holobionts
+    - work: W2100195397
+      year: 2012
+      author: Charles H. Pence
+      title: It’s Okay to Call Genetic Drift a ‘Force’
+    - work: W4387312928
+      year: 2023
+      author: Caleb C. Hazelwood
+      title: An Emerging Dilemma for Reciprocal Causation
+    - work: W2963987664
+      year: 2019
+      author: Jonathan Birch
+      title: Inclusive fitness as a criterion for improvement
+  - query: is natural selection a cause
+    count: 4289482
+    hits:
+    - work: W2079576186
+      year: 1898
+      author: Edward Bagnall Poulton
+      title: Natural Selection the Cause of Mimetic Resemblance and Common Warning Colours.
+    - work: W2035457902
+      year: 1990
+      author: Michael J. Wade
+      title: THE CAUSES OF NATURAL SELECTION
+    - work: W3022490097
+      year: 2020
+      author: Gupeng Zhang
+      title: 'Artificial selection versus natural selection: Which causes the Matthew effect of science funding allocation
+        in China?'
+    - work: W4223493992
+      year: 2022
+      author: Benjamin Sylvester Bradley
+      title: 'Natural selection according to Darwin: cause or effect?'
+    - work: W2164403110
+      year: 1996
+      author: Nick Barton
+      title: Natural selection and random genetic drift as causes of evolution on islands
+    - work: W2766381435
+      year: 2017
+      author: Mirte Bosse
+      title: Recent natural selection causes adaptive evolution of an avian polygenic trait
+    - work: W2079754050
+      year: 1990
+      author: Thomas Mitchell‐Olds
+      title: COMMENTS ON THE CAUSES OF NATURAL SELECTION
+    - work: W2000905430
+      year: 1995
+      author: Kerstin Johannesson
+      title: Strong natural selection causes microscale allozyme variation in a marine snail.
+    - work: W2011879571
+      year: 1986
+      author: Robin Hadlock Seeley
+      title: Intense natural selection caused a rapid morphological transition in a living marine snail
+    - work: W1747978679
+      year: 1946
+      author: Sewall Wright
+      title: GENETICS OF NATURAL POPULATIONS. XII. EXPERIMENTAL REPRODUCTION OF SOME OF THE CHANGES CAUSED BY NATURAL SELECTION
+        IN CERTAIN POPULATIONS OF DROSOPHILA PSEUDOOBSCURA
+    - work: W2016484512
+      year: 1983
+      author: André A. Dhondt
+      title: Variations in the number of overwintering stonechats possibly caused by natural selection
+    - work: W2042991109
+      year: 2013
+      author: Stefaan Blancke
+      title: 'From Ends to Causes (and Back Again) by Metaphor: The Paradox of Natural Selection'
+    - work: W2803129905
+      year: 2018
+      author: Pierrick Bourrat
+      title: Natural Selection and Drift as Individual-Level Causes of Evolution
+    - work: W4400419863
+      year: 2024
+      author: Kevin N. Laland
+      title: Understanding niche construction and phenotypic plasticity as causes of natural selection
+    - work: W2065863441
+      year: 1979
+      author: John Barkley Graham
+      title: Gene Exchange and Natural Selection Cause Bacillus subtilis to Evolve in Soil Culture
+    - work: W1491443684
+      year: 2013
+      author: Adam M. Siepielski
+      title: NONCONSUMPTIVE PREDATOR-DRIVEN MORTALITY CAUSES NATURAL SELECTION ON PREY
+    - work: W2969717802
+      year: 2019
+      author: Asher D. Cutter
+      title: Natural selection and demography as causes of molecular non-randomness
+    - work: W1542106129
+      year: 2008
+      author: Françoise Longy
+      title: 'Natural Selection as a Cause: Probability, Chance, and Selective Biases'
+    - work: W2153863517
+      year: 2005
+      author: Patrik Nosil
+      title: 'PERSPECTIVE: REPRODUCTIVE ISOLATION CAUSED BY NATURAL SELECTION AGAINST IMMIGRANTS FROM DIVERGENT HABITATS'
+    - work: W1230139036
+      year: 1980
+      author: Derek A. Roff
+      title: On defining the sufficient causes for natural selection to occur.
+    - work: W4388366130
+      year: 1997
+      author: Nick Barton
+      title: Natural selection and random genetic drift as causes of evolution on islands
+    - work: W2119059991
+      year: 2015
+      author: Michael A. Brockhurst
+      title: Experimental evolution can unravel the complex causes of natural selection in clinical infections
+    - work: W3174699148
+      year: 2021
+      author: Francis L. W. Ratnieks
+      title: 'Plants and pollinators: Will natural selection cause an imbalance between nectar supply and demand?'
+    - work: W2061841489
+      year: 1997
+      author: Eviatar Nevo
+      title: Natural selection causes microscale allozyme diversity in wild barley and a lichen at ‘Evolution Canyon’, Mt.
+        Carmel, Israel
+    - work: W4408774914
+      year: 2025
+      author: Zifeng Yang
+      title: Allelic Variation of Hd17 for Rice Heading Date is Caused by Natural Selection
+  - query: natural selection and drift statistical interpretation
+    count: 154320
+    hits:
+    - work: W94413049
+      year: 2007
+      author: Robert N. Brandon
+      title: What’s Wrong with the Emergentist Statistical Interpretation of Natural Selection and Random Drift?
+    - work: W2025946306
+      year: 2002
+      author: Denis M. Walsh
+      title: 'The Trials of Life: Natural Selection and Random Drift'
+    - work: W4388283131
+      year: 2023
+      author: Roger Deulofeu
+      title: Natural Selection and the Nature of Statistical Explanations
+    - work: W2325735799
+      year: 1957
+      author: Theodosius Dobzhansky
+      title: AN EXPERIMENTAL STUDY OF INTERACTION BETWEEN GENETIC DRIFT AND NATURAL SELECTION
+    - work: W1992272915
+      year: 2007
+      author: Alex R. Hall
+      title: Decay of unused characters by selection and drift
+    - work: W2014355014
+      year: 2010
+      author: Mohan Matthen
+      title: What Is Drift? A Response to Millstein, Skipper, and Dietrich
+    - work: W1496096547
+      year: 2013
+      author: Markku Karhunen
+      title: Statistical methods for detecting signals of natural selection in the wild
+    - work: W2309946484
+      year: 2016
+      author: Stefan Petkov
+      title: Explanatory unification and natural selection explanations
+    - work: W2021241387
+      year: 2006
+      author: Yvonne Willi
+      title: Genetic isolation of fragmented populations is exacerbated by drift and selection
+    - work: W2325950889
+      year: 2012
+      author: Elizabeth P. Beggrow
+      title: 'Students’ Mental Models of Evolutionary Causation: Natural Selection and Genetic Drift'
+    - work: W2096866954
+      year: 2000
+      author: Martin Kreitman
+      title: Methods to Detect Selection in Populations with Applications to the Human
+    - work: W2108146624
+      year: 2010
+      author: Harold P. de Vladar
+      title: The statistical mechanics of a polygenic character under stabilizing selection, mutation and drift
+    - work: W2035457902
+      year: 1990
+      author: Michael J. Wade
+      title: THE CAUSES OF NATURAL SELECTION
+    - work: W1592352328
+      year: 2009
+      author: Mohan Matthen
+      title: Drift and “Statistically Abstractive Explanation”
+    - work: W2176210096
+      year: 2013
+      author: Marc Lange
+      title: Really Statistical Explanations and Genetic Drift
+    - work: W1982983840
+      year: 2002
+      author: Sonya M. Clegg
+      title: 'MICROEVOLUTION IN ISLAND FORMS: THE ROLES OF DRIFT AND DIRECTIONAL SELECTION IN MORPHOLOGICAL DIVERGENCE OF
+        A PASSERINE BIRD'
+    - work: W2164024974
+      year: 2010
+      author: Yoshiyuki Suzuki
+      title: Statistical methods for detecting natural selection from genomic data
+    - work: W2123392556
+      year: 1985
+      author: Laurence D. Mueller
+      title: 'NATURAL SELECTION VS. RANDOM DRIFT: EVIDENCE FROM TEMPORAL VARIATION IN ALLELE FREQUENCIES IN NATURE'
+    - work: W2143887498
+      year: 2009
+      author: Guy Sella
+      title: Pervasive Natural Selection in the Drosophila Genome?
+    - work: W1664120934
+      year: 2000
+      author: Ellen Baake
+      title: 'BIOLOGICAL EVOLUTION THROUGH MUTATION, SELECTION, AND DRIFT: AN INTRODUCTORY REVIEW'
+    - work: W2014858191
+      year: 2014
+      author: Philippe Huneman
+      title: 'Inscrutability and the Opacity of Natural Selection and Random Genetic Drift: Distinguishing the Epistemic and
+        Metaphysical Aspects'
+    - work: W4386815564
+      year: 2023
+      author: Fabian Hinder
+      title: Feature Selection for Concept Drift Detection
+    - work: W4404285528
+      year: 2024
+      author: Devansh Pandey
+      title: Leveraging ancient DNA to uncover signals of natural selection in Europe lost due to admixture or drift
+    - work: W1541664043
+      year: 2013
+      author: Charles H. Pence
+      title: Putting Process and Product Conceptions of Natural Selection and Genetic Drift to the Test
+    - work: W2167193548
+      year: 1996
+      author: Frédéric Hospital
+      title: Interactions of selection, linkage and drift in the dynamics of polygenic characters
+  - query: levels of description natural selection causal statistical
+    count: 303171
+    hits:
+    - work: W298841817
+      year: 2014
+      author: Pierrick Bourrat
+      title: Reconceptualising evolution by natural selection
+    - work: W4388283131
+      year: 2023
+      author: Roger Deulofeu
+      title: Natural Selection and the Nature of Statistical Explanations
+    - work: W112879483
+      year: 2002
+      author: Jon Hodge
+      title: 'Session 3: Natural Selection as a Causal Theory'
+    - work: W3102621953
+      year: 2013
+      author: S. A. Frank
+      title: Natural selection. VII. History and interpretation of kin selection theory
+    - work: W7215038214
+      year: 2026
+      author: Matthew D. Turner
+      title: 'The causality of natural selection: a long overdue paradigm shift'
+    - work: W4580486
+      year: 2002
+      author: Mohan Matthen
+      title: Two Ways of Thinking About Fitness and Natural Selection
+    - work: W2092135296
+      year: 2009
+      author: T. Ryan Gregory
+      title: 'Understanding Natural Selection: Essential Concepts and Common Misconceptions'
+    - work: W3155575086
+      year: 2021
+      author: Kui Yu
+      title: A Unified View of Causal and Non-causal Feature Selection
+    - work: W2112244893
+      year: 2007
+      author: Peter H. Schwartz
+      title: 'Defining Dysfunction: Natural Selection, Design, and Drawing a Line'
+    - work: W1572104345
+      year: 2009
+      author: S. A. FRANK
+      title: Natural selection maximizes Fisher information
+    - work: W172433360
+      year: 2009
+      author: Peter Gildenhuys
+      title: A Causal Interpretation of Selection Theory
+    - work: W2088509286
+      year: 2014
+      author: Jacob Stegenga
+      title: Population Pluralism and Natural Selection
+    - work: W7155174516
+      year: 2026
+      author: Steven A. Frank
+      title: 'Causal attribution by the chain rule: unifying natural selection, learning, economics, and other disciplines'
+    - work: W2997194526
+      year: 2008
+      author: Leonardo Chiatti
+      title: Archetypes, Causal Description and Creativity in Natural World
+    - work: W2087184586
+      year: 2011
+      author: T. H. Michelene
+      title: Misconceived Causal Explanations for Emergent Processes
+    - work: W3123856905
+      year: 2021
+      author: Zachary M. Laubach
+      title: A biologist's guide to model selection and causal inference
+    - work: W2101271839
+      year: 2011
+      author: Pablo Razeto‐Barry
+      title: Probabilistic causation and the explanatory role of natural selection
+    - work: W2313301609
+      year: 1999
+      author: Samuel M. Scheiner
+      title: MEASURING NATURAL SELECTION ON PHENOTYPIC PLASTICITY
+    - work: W2054229127
+      year: 2011
+      author: Emmanuel Milot
+      title: Evidence for evolution in response to natural selection in a contemporary human population
+    - work: W2024917725
+      year: 2008
+      author: Lynne Mullen
+      title: 'NATURAL SELECTION ALONG AN ENVIRONMENTAL GRADIENT: A CLASSIC CLINE IN MOUSE PIGMENTATION'
+    - work: W4361229540
+      year: 2023
+      author: Dan Hendrycks
+      title: Natural Selection Favors AIs over Humans
+    - work: W2129698747
+      year: 2009
+      author: Catherine R. Linnen
+      title: Measuring Natural Selection on Genotypes and Phenotypes in the Wild
+    - work: W10652138
+      year: 2014
+      author: Steven A. Frank
+      title: The Inductive Theory of Natural Selection
+    - work: W3211148992
+      year: 2021
+      author: Jacob A. Moorad
+      title: Natural Selection and the Evolution of Asynchronous Aging
+    - work: W2123909976
+      year: 2012
+      author: Steven A. Frank
+      title: Natural selection. V. How to read the fundamental equations of evolutionary change in terms of information theory  # words: allow
+- search: join
+  queries:
+  - query: Hayek knowledge problem distributed computing
+    count: 5179
+    hits:
+    - work: W172825057
+      year: 2013
+      author: Richard Bronk
+      title: 'Hayek on the wisdom of prices: a reassessment'
+    - work: W7113347347
+      year: 2007
+      author: Allin Cottrell
+      title: Against Hayek
+    - work: W4411267742
+      year: 2025
+      author: James Lee Caton Jr
+      title: Hayek and the Machines
+    - work: W2105854715
+      year: 2007
+      author: Karim R. Lakhani
+      title: The Principles of Distributed Innovation
+    - work: W3124721249
+      year: 2011
+      author: Giovanni Cespa
+      title: 'Dynamic Trading and Asset Prices: Keynes vs. Hayek'
+    - work: W7165634305
+      year: 2026
+      author: Richard Alan Nicholson
+      title: 'Heterogeneous Local Knowledge Systems: A Formal Framework for Cross-Domain Coordinator-Free Substrate Design'
+    - work: W7225069470
+      year: null
+      author: Charles X. Yang
+      title: Hayek and Keynes from the Perspective of Natural Cybernetics
+    - work: W1530779284
+      year: 1994
+      author: Klaus B. Beckmann
+      title: Markets and the Use of Knowledge---Testing the "Hayek Hypothesis" in Experimental Stock Markets
+    - work: W2137692442
+      year: 2003
+      author: Torsten Eymann
+      title: Hayek's Catallaxy - A Forward Looking Concept for Information Systems?
+    - work: W7133348293
+      year: 2026
+      author: Brennan McDavid
+      title: 'Markets, agency, and trust: AI agents and the knowledge problem'
+    - work: W2910497620
+      year: 2018
+      author: Aref Ebadi
+      title: Scepticism, evolution and conservatism in the thought of F.A. Hayek
+    - work: W7125402837
+      year: 2026
+      author: Cédric Durand
+      title: The problem of knowledge in the Anthropocene
+    - work: W7166477014
+      year: 2026
+      author: Philippe Balbiani
+      title: Resolving Asynchronous Distributed Knowledge
+    - work: W4395002946
+      year: 2024
+      author: Max Hancock
+      title: 'Spontaneity and Control: Friedrich Hayek, Stafford Beer, and the Principles of Self-Organization'
+    - work: W7223215492
+      year: 2026
+      author: Alexey Yurievich Mikhaylov
+      title: Hayek's theory of private money as a conceptual framework for Sustainable DeFi
+    - work: W7106585329
+      year: 2025
+      author: Hugo Rincon Galeana
+      title: Methods for Analyzing Task Solvability in Distributed Computing
+    - work: W4292702590
+      year: 2022
+      author: Fabrizio Li Vigni
+      title: 'Hayek at the Santa Fe Institute: Origins, Models, and Organization of the Cradle of Complexity Sciences'
+    - work: W4408116496
+      year: 2025
+      author: Eduardo Barros Mariutti
+      title: 'A economia como ciência cognitiva: a dimensão conexionista do pensamento de Hayek'
+    - work: W2145368688
+      year: 2002
+      author: Kirsten Foss
+      title: Authority in the Context of Distributed Knowledge
+    - work: W4406734164
+      year: 2024
+      author: Deshmukh, Chinmay
+      title: 'Navigating governance challenges in public blockchain protocols: insights from Hayek and Habermas'
+    - work: W7112816220
+      year: 2023
+      author: Nikolay Nenov Nenovsky
+      title: Friedrich Hayek on the international monetary order. Ideas and projects from the 30s and 40s.
+    - work: W1775176047
+      year: 2007
+      author: Giovanni Cespa
+      title: 'Dynamic Trading and Asset Prices: Keynes Vs. Hayek'
+    - work: W2904497642
+      year: 2018
+      author: Yuri A. Lazebnik
+      title: Who is Dr. Frankenstein? Or, what Professor Hayek and his friends have done to science
+    - work: W4246662504
+      year: 2009
+      author: Kirsten Foss
+      title: 'Managerial Authority When Knowledge is Distributed: A Knowledge Governance Perspective'
+    - work: W1960192474
+      year: 2015
+      author: Klaus Jaffé
+      title: Agent Based Simulations Visualize Adam Smith's Invisible Hand by Solving Friedrich Hayek's Economic Calculus
+  - query: Hayek use of knowledge in society computation
+    count: 5957
+    hits:
+    - work: W411779950
+      year: 2005
+      author: Richard Allen EPSTEIN
+      title: 'The Uses and Limits of Local Knowledge: A Cautionary Note on Hayek'
+    - work: W2028749873
+      year: 2009
+      author: Thomas Marmefelt
+      title: Human knowledge, rules, and the spontaneous evolution of society in the social thought of Darwin, Hayek, and
+        Boulding
+    - work: W1607729041
+      year: 1996
+      author: Jack Birner
+      title: Mind, Market and Society in the Work of F.A. Hayek
+    - work: W2739041803
+      year: 2017
+      author: Samuel Bowles
+      title: 'Retrospectives: Friedrich Hayek and the Market Algorithm'
+    - work: W1999173545
+      year: 2009
+      author: Stefano Fiori
+      title: 'Hayek''s theory on complexity and knowledge: dichotomies, levels of analysis, and bounded rationality'
+    - work: W4411267742
+      year: 2025
+      author: James Lee Caton Jr
+      title: Hayek and the Machines
+    - work: W4393269614
+      year: 2024
+      author: Matthew A. Blakey
+      title: Hayek’s Knowledge Problem and its Relevance in Organizational Management
+    - work: W7223655994
+      year: 2026
+      author: Craig Wright
+      title: 'Data is not knowledge: Hayek’s epistemological challenge to artificial intelligence'
+    - work: W7113347347
+      year: 2007
+      author: Allin Cottrell
+      title: Against Hayek
+    - work: W2258166995
+      year: 2015
+      author: Mateusz Machaj
+      title: Hayek’s return to the roots?
+    - work: W4400598422
+      year: 2024
+      author: Robert Sugden
+      title: Hayek, Buchanan and the justification of the market
+    - work: W148579836
+      year: 2014
+      author: Cyril Holm
+      title: F. A. Hayek's Critique of Legislation
+    - work: W4390495000
+      year: 2024
+      author: Ádám Lovász
+      title: F.A. Hayek, Complexity Pioneer
+    - work: W3121967998
+      year: 2008
+      author: Enrico Bertacchini
+      title: What if Hayek Goes Shopping in the Bazaar?
+    - work: W815153926
+      year: 2011
+      author: Cara Anson Elliott
+      title: 'Friedrich von Hayek: The Socialist-Calculation Debate, Knowledge Arguments, And Modern Economic Development'
+    - work: W3121995163
+      year: 2016
+      author: Paul Andrew Lewis
+      title: 'The Emergence of “Emergence” In the Work of F. A. Hayek: A Historical Analysis'
+    - work: W3095771523
+      year: 2020
+      author: Mikko Tolonen
+      title: Mandeville, Hayek, and the Politics of Self-Esteem
+    - work: W2799813815
+      year: 2018
+      author: Tim Christiaens
+      title: Hayek’s vicarious secularization of providential theology
+    - work: W1517618786
+      year: 2002
+      author: Maurizio Mistri
+      title: Consumer Learning, Connectionism and Hayek's Theoretical Legacy
+    - work: W4313150094
+      year: 2005
+      author: Alessandro Innocenti
+      title: Thought- and performed experiments in Hayek and Morgenstern
+    - work: W1020425201
+      year: 2007
+      author: Eduardo Angelí
+      title: Hayek e teoria das instituições
+    - work: W2253232023
+      year: 2013
+      author: Francesco Di Iorio
+      title: Hayek's the Sensory Order and Gadamer's Phenomenological Hermeneutics
+    - work: W4392553520
+      year: 2024
+      author: Erwin Dekker
+      title: 'Hayek''s extended mind: on the (im)possibility of Austrian behavioural economics'
+    - work: W3124721249
+      year: 2011
+      author: Giovanni Cespa
+      title: 'Dynamic Trading and Asset Prices: Keynes vs. Hayek'
+    - work: W7247679102
+      year: 2025
+      author: Paul A. Villegas
+      title: A Refutation of Rothbardian and Hoppean Critiques of F. A. Hayek
+  - query: distributed computing economics dispersed knowledge prices
+    count: 28273
+    hits:
+    - work: W3084177365
+      year: 2020
+      author: Jian Pei
+      title: 'A Survey on Data Pricing: From Economics to Data Science'
+    - work: W7156785042
+      year: 2026
+      author: Jan Gogoll
+      title: 'The Ethical Knowledge Gap: Dispersed Knowledge, Sensemaking Failures, and Epistemic Dependence'
+    - work: W1566651018
+      year: 2012
+      author: Francesco Quatraro
+      title: The Economics of Structural Change in Knowledge
+    - work: W7242613777
+      year: 2026
+      author: Hunter Hughes
+      title: Knowledge Diffusion Economics
+    - work: W4394668418
+      year: 2002
+      author: Rajkumar Buyya
+      title: Economic-based Distributed Resource Management and Scheduling for Grid Computing
+    - work: W3021155263
+      year: 2009
+      author: George-Marios Angeletos
+      title: 'Policy with Dispersed Information: Policy with Dispersed Information'
+    - work: W2736795079
+      year: 2017
+      author: Wen‐Jyi Hwang
+      title: Recent Progress in Parallel and Distributed Computing
+    - work: W1534830325
+      year: 2009
+      author: Alexandros Marinos
+      title: Community Cloud Computing
+    - work: W1494151848
+      year: 2012
+      author: Marta Areosa
+      title: Asset Prices and Monetary Policy – A sticky-dispersed information model
+    - work: W3121549345
+      year: 2020
+      author: James Dow
+      title: Hysteresis in Price Efficiency and the Economics of Slow-Moving Capital
+    - work: W1967511265
+      year: 2015
+      author: Jenna Burrell
+      title: 'The myth of market price information: mobile phones and the application of economic knowledge in ICTD'
+    - work: W2277443414
+      year: 2014
+      author: Adel N. Toosi
+      title: 'On the economics of infrastructure as a service cloud providers: pricing, markets, and profit maximization'
+    - work: W172825057
+      year: 2013
+      author: Richard Bronk
+      title: 'Hayek on the wisdom of prices: a reassessment'
+    - work: W7163028984
+      year: 2022
+      author: Kazi Rakib Hasan Saurav
+      title: 'Scalable AI For Project Portfolio Management: A Mixed-Methods Study Combining Distributed Computing Benchmarks'
+    - work: W3122528450
+      year: 2018
+      author: Dirk Bergemann
+      title: The Design and Price of Information
+    - work: W7134272200
+      year: 2026
+      author: Alec Litowitz
+      title: 'Photons = Tokens: The Physics of AI and the Economics of Knowledge'
+    - work: W2264311874
+      year: 2015
+      author: Emanuele Brancati
+      title: 'The Role of Dispersed Information in Pricing Default: Evidence from the Great Recession'
+    - work: W338792489
+      year: 2006
+      author: Fangxing Fran Li
+      title: A Preliminary Analysis of the Economics of Using Distributed Energy as a Source of Reactive Power Supply
+    - work: W7130548788
+      year: 2025
+      author: Stefano Galantino
+      title: Distributed Orchestration in a Computing Continuum
+    - work: W3124345117
+      year: 2015
+      author: Joan Martínez Alier
+      title: Handbook of Ecological Economics
+    - work: W1982461819
+      year: 2009
+      author: Marc Rysman
+      title: The Economics of Two-Sided Markets
+    - work: W4246662504
+      year: 2009
+      author: Kirsten Foss
+      title: 'Managerial Authority When Knowledge is Distributed: A Knowledge Governance Perspective'
+    - work: W3157007363
+      year: 2021
+      author: Dániel Hörcher
+      title: A review of public transport economics
+    - work: W3022688173
+      year: 2017
+      author: Katharina Knoll
+      title: 'No Price Like Home: Global House Prices, 1870–2012'
+    - work: W3119030995
+      year: 2021
+      author: Narcisa Roxana Moşteanu
+      title: 'Fintech Frontiers in Quantum Computing, Fractals, and Blockchain Distributed Ledger: Paradigm Shifts and Open
+        Innovation'
+  - query: relativity of simultaneity economics
+    count: 1176
+    hits:
+    - work: W4226227463
+      year: 2022
+      author: Nikias Sarafoglou
+      title: Simultaneity in the Scientific Enterprise
+    - work: W4404686162
+      year: 2024
+      author: Samuel C. Fletcher
+      title: Foundations of General Relativity
+    - work: W7128765708
+      year: 2026
+      author: Yi-Fang Chang
+      title: Simple Superluminal Entangled Communication and Its Base of Complete Special Relativity, Extensive Special Relativity
+        and Quantum Theory
+    - work: W2982279652
+      year: 2019
+      author: Tobias Hansson Wahlberg
+      title: The creation of institutional reality, special theory of relativity, and mere Cambridge change
+    - work: W3015489667
+      year: 2013
+      author: Nicholas Baer
+      title: 'Absolute Relativity: Weimar Cinema and the Crisis of Historicism'
+    - work: W2913183869
+      year: 2018
+      author: Jordi Cat
+      title: 'Territorial Philosophies of Relativity and the Unity of Spain: Ors and Ortega on Einstein and Relativity at
+        the Service of Catalan Noucentisme and the Spanish Republic'
+    - work: W2059823586
+      year: 2010
+      author: E.A. Galperin
+      title: Hamiltonian systems, information transmittal and special relativity
+    - work: W563695952
+      year: 1897
+      author: William George Taylor
+      title: 'Values, Positive and Relative: The Relativity and Universality of Value'
+    - work: W1498608099
+      year: 2010
+      author: Gordon Sammut
+      title: 'The point of view : towards a social psychology of relativity'
+    - work: W4320064568
+      year: 2022
+      author: Fahri Özsungur
+      title: Relativity Approach to the Strategic Cyber Conflict Management in Businesses
+    - work: W2165689159
+      year: 2000
+      author: A Cerroni
+      title: 'Covariance/Invariance: A Cognitive Heuristic in Einstein''s Relativity Theory Formation'
+    - work: W2953411612
+      year: 2019
+      author: Antonio Cassella
+      title: Joining General Relativity to Particles Physics through Complex Numbers and Autism
+    - work: W3204933454
+      year: 2018
+      author: Chike F. Okolocha
+      title: Intersectionality, Relativity and Multiple Deprivation in Upper Saponba Area, Benin City, Nigeria
+    - work: W7105738133
+      year: 2025
+      author: Lopez Lopez, Jose
+      title: 'Semantic Relativity Theory: Gravity, Citability, and Resonance in the Age of Language Models'
+    - work: W2984800050
+      year: 2019
+      author: Wonyong Park
+      title: 'When Modern Physics Meets Nature of Science: The Representation of Nature of Science in General Relativity in
+        New Korean Physics Textbooks'
+    - work: W7108320890
+      year: 2025
+      author: Yaoharee Lahtee
+      title: 'Synthesis of the Information Universe: Relativity and Mass as Readouts of Retained Distinctions, Assembled from
+        Classical Equations over a Machine-Checked Kernel'
+    - work: W4400267059
+      year: 2024
+      author: Martin Pomares Calero
+      title: Entropy and Economics
+    - work: W2119653088
+      year: 2010
+      author: Turan Yay
+      title: Invisible hand in the process of making economics or on the method and scope of economics
+    - work: W2789862510
+      year: 2018
+      author: Robert Shiller
+      title: NARRATIVE ECONOMICS AND NEUROECONOMICS
+    - work: W2167688263
+      year: 2008
+      author: Olav Bjerkholt
+      title: Ragnar Frisch on scientific economics
+    - work: W1687307251
+      year: 2011
+      author: Siize Punabantu
+      title: Economics and Theoretical Physics
+    - work: W7219962246
+      year: 2025
+      author: Dewi Hikmah Marisda
+      title: 'Curriculum and Student Needs Analysis in Special Relativity Learning: A Preliminary Study for Developing Flipbook-Based
+        Interactive Modules'
+    - work: W2082103152
+      year: 2003
+      author: Willem H. Buiter
+      title: 'James Tobin: An Appreciation of his Contribution to Economics'
+    - work: W2542067104
+      year: 2015
+      author: Steve Fleetwood
+      title: Reflections upon neoclassical labour economics
+    - work: W4233309616
+      year: 2025
+      author: Ludovici , Andrea
+      title: Journal of King Abdulaziz University-Islamic Economics
+  - query: special relativity financial markets
+    count: 17198
+    hits:
+    - work: W2156598619
+      year: 2013
+      author: Petr Jizba
+      title: Special relativity induced by granular space
+    - work: W1984050077
+      year: 2012
+      author: Petr Jizba
+      title: Emergence of special and doubly special relativity
+    - work: W2925578338
+      year: 2019
+      author: Ilija Barukčić
+      title: Aristotle’s law of contradiction and Einstein’s special theory of relativity
+    - work: W2071538202
+      year: 2013
+      author: Petr Jizba
+      title: 'Space-Time Grains: Roots of Special and Doubly Special Relativity'
+    - work: W2054152369
+      year: 2013
+      author: Petr Jizba
+      title: 'Granular universe: statistical origin of special and doubly special relativity'
+    - work: W2071622779
+      year: 2012
+      author: Petr Jizba
+      title: Emergence of special and doubly special relativity from superstatistics path integrals
+    - work: W7148221721
+      year: 2020
+      author: Д.О. Тутов
+      title: Innovations in the financial market of Ukraine
+    - work: W2602676683
+      year: 2016
+      author: Stojan Davidovic
+      title: The ecology of financial markets
+    - work: W4318658008
+      year: 2022
+      author: Arnab Rai Choudhuri
+      title: Relativity and Electrodynamics
+    - work: W3124750114
+      year: 2009
+      author: David Tuckett
+      title: Addressing the Psychology of Financial Markets
+    - work: W7151507187
+      year: 2026
+      author: Li Lin
+      title: 'Financial Relativity: An Information-Geometric Interpretation of Asset Pricing'
+    - work: W2118252486
+      year: 1993
+      author: Bernard M. S. van Praag
+      title: The Relativity of the Welfare Concept
+    - work: W2884160299
+      year: 2018
+      author: Espen Gaarder Haug
+      title: 'Double Light Speed: History, Confusion, and Recent Applications to High Speed Trading'
+    - work: W3085070139
+      year: 2018
+      author: Sid Ghoshal
+      title: Algorithmic decision making in financial markets
+    - work: W3173700049
+      year: 2021
+      author: A Vijayakumar
+      title: RELATIVITY OF INDIAN STOCK MARKET WITH EXCHANGE RATE, GOLD AND CRUDE OIL
+    - work: W7112294047
+      year: 2025
+      author: Simmonds, Alexander
+      title: Laws at the Speed of Light:A Study of the Legal Implications of Time Dilation in Accordance with Einstein’s Theory
+        of Special Relativity
+    - work: W7138012677
+      year: 2026
+      author: J. Adam Perry
+      title: 'The Relativity of Information:'
+    - work: W7113271928
+      year: 2023
+      author: Alex Simmonds
+      title: 'Is the Speed of Law Faster than the Speed of Light: Considerations of the Impact of Special Relativity on the
+        Operation of Law in the Context of Deep Space Missions'
+    - work: W7149645123
+      year: 2020
+      author: Maria Tselika
+      title: 'Behavioural Biases in Financial Markets : the Elusives Case of Hearding'
+    - work: W4244901484
+      year: 1943
+      author: George O'Brien
+      title: Economic Relativity.
+    - work: W2185736607
+      year: 2014
+      author: James J. Angel
+      title: 'When Finance Meets Physics: The Impact of the Speed of Light on Financial Markets and their Regulation'
+    - work: W4413503444
+      year: 2025
+      author: Kamel Ourabah
+      title: Superstatistics in the context of relativity
+    - work: W2949855974
+      year: 2014
+      author: Gregory Laughlin
+      title: Information Transmission between Financial Markets in Chicago and New York
+    - work: W2244461443
+      year: 1897
+      author: G. G. Chisholm
+      title: On the Relativity of geographical advantages
+    - work: W3199205006
+      year: 2021
+      author: Wael Kortam
+      title: Foundations of a Relativity Marketing Theory
+  - query: common knowledge coordinated attack economics
+    count: 103777
+    hits:
+    - work: W2598139286
+      year: 2017
+      author: Harvey Lederman
+      title: 'Two Paradoxes of Common Knowledge: Coordinated Attack and Electronic Mail'
+    - work: W4410940498
+      year: 2025
+      author: Yuliyan Mitkov
+      title: Private sunspots in games of coordinated attack
+    - work: W1852556899
+      year: 1994
+      author: John D Geanakoplos
+      title: Chapter 40 Common knowledge
+    - work: W2129289996
+      year: 2008
+      author: Ken Binmore
+      title: Do Conventions Need to Be Common Knowledge?
+    - work: W4255587274
+      year: 2017
+      author: Harvey Lederman
+      title: Common Knowledge
+    - work: W2965049754
+      year: 2019
+      author: Dominik Klein
+      title: Converging on Common Knowledge
+    - work: W4319921249
+      year: 2023
+      author: Anna Cartwright
+      title: The Economics of Ransomware Attacks on Integrated Supply Chain Networks
+    - work: W2181478133
+      year: 2015
+      author: Ole Jann
+      title: How Jeremy Bentham Would Defend Against Coordinated Attacks
+    - work: W7133192389
+      year: 2026
+      author: Thomas J. Lockhart
+      title: Achieving Common Knowledge
+    - work: W3147553544
+      year: 2021
+      author: Richmond H. Thomason
+      title: Common Knowledge, Common Attitudes and Social Reasoning
+    - work: W7223036390
+      year: 2026
+      author: Siddharth Namachivayam
+      title: Topological Semantics for Common Inductive Knowledge
+    - work: W7128402725
+      year: 2026
+      author: Siddharth Namachivayam
+      title: Topological Semantics for Common Inductive Knowledge
+    - work: W2127392812
+      year: 2025
+      author: Hans van Ditmarsch
+      title: Common Knowledge and Common Belief
+    - work: W2014212577
+      year: 2004
+      author: Sanjay Jain
+      title: The economics of high-visibility terrorism
+    - work: W4405487354
+      year: 2024
+      author: Yannai A. Gonczarowski
+      title: Common Knowledge, Regained
+    - work: W7225217367
+      year: 2019
+      author: C de Witt
+      title: Multi-agent common knowledge reinforcement learning
+    - work: W2064666469
+      year: 2000
+      author: Fr�d�ric Koessler
+      title: 'Common knowledge and interactive behaviors: A survey'
+    - work: W2058552668
+      year: 2001
+      author: Frédéric Koessler
+      title: Common knowledge and consensus with noisy communication
+    - work: W2079339607
+      year: 2002
+      author: Stephen Morris
+      title: 'Coordination, Communication, and Common Knowledge: A Retrospective on the Electronic-mail Game'
+    - work: W130903978
+      year: 2012
+      author: Nuh Aygün Dalkıran
+      title: Common Knowledge and State-Dependent Equilibria
+    - work: W4389312781
+      year: 2023
+      author: Lucie Ménager
+      title: Common Knowledge in Game Theory
+    - work: W2964096659
+      year: 2021
+      author: Antonio Penta
+      title: Rationalizability, Observability, and Common Knowledge
+    - work: W4393941198
+      year: 2024
+      author: Giorgio Sbardolini
+      title: Who’s afraid of common knowledge?
+    - work: W4226079449
+      year: 2022
+      author: Min Zhou
+      title: Revealing Vulnerability of N-1 Secure Power Systems to Coordinated Cyber-Physical Attacks
+    - work: W3009158626
+      year: 2020
+      author: Boudewijn de Bruin
+      title: 'Epistemic Corporate Culture : Knowledge, Common Knowledge, and Professional Oaths'
+- search: demon
+  queries:
+  - query: Maxwell's demon Landauer erasure exorcism
+    count: 76
+    hits:
+    - work: W2030769814
+      year: 2005
+      author: John D. Norton
+      title: 'Eaters of the lotus: Landauer''s principle and the return of Maxwell''s demon'
+    - work: W1991075325
+      year: 1999
+      author: John Earman
+      title: 'EXORCIST XIV: The Wrath of Maxwell’s Demon. Part II. From Szilard to Landauer and Beyond'
+    - work: W1999333609
+      year: 2003
+      author: Charles H. Bennett
+      title: Notes on Landauer's principle, reversible computation, and Maxwell's Demon
+    - work: W1543229415
+      year: 2009
+      author: Koji Maruyama
+      title: 'Colloquium: The physics of Maxwell’s demon and information'
+    - work: W2964600368
+      year: 2019
+      author: Edward Yu. Bormashenko
+      title: 'The Landauer Principle: Re-Formulation of the Second Thermodynamics Law or a Step to Great Unification?'
+    - work: W7211925608
+      year: 2026
+      author: Ruth E. Kastner
+      title: Maxwell’s Demon
+    - work: W7204217092
+      year: null
+      author: Amir Koutahi
+      title: Maxwell’s Demon, or God?
+    - work: W7242073328
+      year: null
+      author: Amir Koutahi
+      title: 'Maxwell’s Demon Unbound: Infinite Memory, the Second Law, and the Limits of Physical Agency'
+    - work: W2065204350
+      year: 2013
+      author: John D. Norton
+      title: 'All Shook Up: Fluctuations, Maxwell’s Demon and the Thermodynamics of Computation'
+    - work: W2930124401
+      year: 2019
+      author: Gabriel Teixeira Landi
+      title: A resource theory of Maxwell's demons
+    - work: W4411422391
+      year: 2025
+      author: ''
+      title: Wrestling Maxwell's Demon
+    - work: W4205378761
+      year: 2022
+      author: P. W. Fontana
+      title: Hidden Dissipation and Irreversibility in Maxwell’s Demon
+    - work: W3184314165
+      year: 2021
+      author: Jelena Dimitrijević
+      title: Philosophical aspects of the problem of Maxwell's demon
+    - work: W7160730693
+      year: 2026
+      author: Ruth E. Kastner
+      title: 'Maxwell''s Demon: Defeated by Quantum Mechanics'
+    - work: W2261647513
+      year: 2016
+      author: Ian J. Ford
+      title: Maxwell’s demon and the management of ignorance in stochastic thermodynamics
+    - work: W1494680993
+      year: 2007
+      author: Elias P. Gyftopoulos
+      title: On the lack of relation between physics and "Quantum discord and Maxwell's demons"
+    - work: W1732701799
+      year: 2011
+      author: Stephen Travis Bannerman
+      title: Cooling atomic ensembles with Maxwell's demon
+    - work: W1569893058
+      year: 2011
+      author: Karl Svozil
+      title: What Maxwell's demon could do for you
+    - work: W7168445559
+      year: 2026
+      author: John D. Norton
+      title: Thermodynamics not Information and Computation defeats Maxwell's Demon
+    - work: W4366999486
+      year: 2023
+      author: Fırat Kıyak
+      title: Read-once machines and the thermodynamic complexity of Maxwell's demons  # words: allow
+    - work: W2546492573
+      year: 2017
+      author: Angeline Shu
+      title: Power of an optical Maxwell's demon in the presence of photon-number correlations
+    - work: W1796911890
+      year: 2007
+      author: Elias P. Gyftopoulos
+      title: Comments on the breakdown of the Landauer bound for information erasure in the quantum regime
+    - work: W2260711508
+      year: 2016
+      author: Mario Arnolfo Ciampini
+      title: Experimental entanglement-enhanced work extraction based on a Maxwell’s demon
+    - work: W1490935643
+      year: 2015
+      author: John Goold
+      title: Nonequilibrium Quantum Landauer Principle
+    - work: W2974562366
+      year: 2019
+      author: Gabriela Fernandes Martins
+      title: Autonomous quantum Maxwell’s demon using superconducting devices
+  - query: Landauer's principle Maxwell's demon criticism
+    count: 336
+    hits:
+    - work: W2128553810
+      year: 2014
+      author: László B. Kish
+      title: 'Demons: Maxwell''s demon, Szilard''s engine and Landauer''s erasure–dissipation'
+    - work: W1543229415
+      year: 2009
+      author: Koji Maruyama
+      title: 'Colloquium: The physics of Maxwell’s demon and information'
+    - work: W4399257492
+      year: 2024
+      author: Erkki Brändas
+      title: Landauer’s Principle and Thermodynamics
+    - work: W2110954540
+      year: 2011
+      author: Daniel Parker
+      title: Information-Theoretic Statistical Mechanics without Landauer’s Principle
+    - work: W7211925608
+      year: 2026
+      author: Ruth E. Kastner
+      title: Maxwell’s Demon
+    - work: W2619499276
+      year: 2017
+      author: Andrew F. Rex
+      title: Maxwell’s Demon—A Historical Review
+    - work: W7204217092
+      year: null
+      author: Amir Koutahi
+      title: Maxwell’s Demon, or God?
+    - work: W2029333328
+      year: 2005
+      author: C Van den Broeck
+      title: From Maxwell demon to Brownian motor
+    - work: W4417344679
+      year: 2025
+      author: Evgenii Rudnyi
+      title: 'Szilard’s Demon: Information as a Physical Quantity?'
+    - work: W2228026312
+      year: 2009
+      author: O. J. E. Maroney
+      title: Generalizing Landauer’s principle
+    - work: W4410599778
+      year: 2025
+      author: Ruth E. Kastner
+      title: Maxwell’s Demon Is Foiled by the Entropy Cost of Measurement, Not Erasure
+    - work: W7160411789
+      year: 2026
+      author: Wonchan Jeong
+      title: Maxwell's Demon Identified at the Black Hole
+    - work: W4410221484
+      year: 2025
+      author: Pritam Chattopadhyay
+      title: Landauer principle and thermodynamics of computation
+    - work: W7160730693
+      year: 2026
+      author: Ruth E. Kastner
+      title: 'Maxwell''s Demon: Defeated by Quantum Mechanics'
+    - work: W2090713871
+      year: 2013
+      author: Neal G. Anderson
+      title: Conditioning, Correlation and Entropy Generation in Maxwell’s Demon
+    - work: W3184314165
+      year: 2021
+      author: Jelena Dimitrijević
+      title: Philosophical aspects of the problem of Maxwell's demon
+    - work: W1599699106
+      year: 2002
+      author: Craig Callender
+      title: Who’s Afraid of Maxwell’s Demon—and Which One?
+    - work: W2964252889
+      year: 2019
+      author: Meir Hemmo
+      title: 'The physics of implementing logic: Landauer''s principle and the multiple-computations theorem'
+    - work: W4415818906
+      year: 2025
+      author: Ian Todd
+      title: 'Timing inaccessibility and the projection bound: Resolving Maxwell’s demon for continuous biological substrates'
+    - work: W3121867053
+      year: 2014
+      author: László B. Kish
+      title: Critical Remarks on Landauer's principle of erasure-dissipation
+    - work: W4402645743
+      year: 2024
+      author: Javier Anta
+      title: Rethinking the Intellectual Genesis of Landauer’s Principle
+    - work: W2799305664
+      year: 2018
+      author: Wojciech Hubert Zurek
+      title: 'Eliminating ensembles from equilibrium statistical physics: Maxwell’s demon, Szilard’s engine, and thermodynamics
+        via entanglement'
+    - work: W2974562366
+      year: 2019
+      author: Gabriela Fernandes Martins
+      title: Autonomous quantum Maxwell’s demon using superconducting devices
+    - work: W3193969850
+      year: 2021
+      author: Eduardo Mizraji
+      title: 'The biological Maxwell''s demons: exploring ideas about the information processing in biological systems'
+    - work: W7151417813
+      year: 2023
+      author: Marc Lagoin
+      title: 'Thermodynamique dans les systèmes stationnaires hors équilibre macroscopiques : démons de Maxwell et machines
+        thermiques aléatoires'
+- search: grammar
+  queries:
+  - query: poverty of the stimulus argument
+    count: 48737
+    hits:
+    - work: W2000709163
+      year: 2001
+      author: Stephen Laurence
+      title: The Poverty of the Stimulus Argument
+    - work: W2018247628
+      year: 1991
+      author: Vivian J. Cook
+      title: The poverty-of-the-stimulus argument and multicompetence
+    - work: W19571819
+      year: 2005
+      author: William J. Idsardi
+      title: Poverty of the Stimulus Arguments in Phonology
+    - work: W2886406108
+      year: 1999
+      author: Gary Marcus
+      title: Poverty of the stimulus arguments
+    - work: W1491825772
+      year: 2008
+      author: Andrea Gualmini
+      title: On that one poverty of the stimulus argument
+    - work: W4362613157
+      year: 2023
+      author: Pouya Vakili
+      title: Criticism of the Poverty of the Stimulus Argument (POSA)
+    - work: W2130627276
+      year: 2004
+      author: Jeffrey L. Lidz
+      title: 'Reaffirming the poverty of the stimulus argument: a reply to the replies'
+    - work: W4206903046
+      year: 2020
+      author: Ilya Yu. Bulov
+      title: 'INNATE COGNITIVE CAPACITIES: THE POVERTY OF THE STIMULUS ARGUMENT VS. THE CURRY ARGUMENT'
+    - work: W2073837240
+      year: 2003
+      author: Vivian Cook
+      title: The poverty-of-the-stimulus argument and structure-dependency in L2 users of English
+    - work: W2485813450
+      year: 2007
+      author: Ana Lúcia Santos
+      title: A poverty-of-the-stimulus argument for the innateness of the identification conditions on VP ellipsis
+    - work: W7128632855
+      year: 2026
+      author: Xiulin Yang
+      title: A Unified Assessment of the Poverty of the Stimulus Argument for Neural Language Models
+    - work: W1578937843
+      year: 2007
+      author: Sara Feijóo
+      title: 'Little Red Riding Hood and the Chomskyan Wolf: A debate on Poverty of the Stimulus Arguments'
+    - work: W2513784171
+      year: 2016
+      author: Diana Matusina
+      title: Poverty-of-the-stimulus argument and the innateness of structure dependency in second language acquisition
+    - work: W4403671114
+      year: 2015
+      author: Naoki Usui
+      title: 'The Possibility of “the Innate Mind”: What Does (or Doesn’t) the Poverty of the Stimulus Argument Tell Us about
+        Innateness?'
+    - work: W2119821417
+      year: 2005
+      author: Ted Schoneberger
+      title: 'A Philosopher’s War on Poverty of the Stimulus Arguments: A Review of Fiona Cowie’s What’s Within? Nativism
+        Reconsidered'
+    - work: W2113069506
+      year: 2002
+      author: Julie Anne Legate
+      title: Empirical re-assessment of stimulus poverty arguments
+    - work: W2592245327
+      year: 2016
+      author: Howard Lasnik
+      title: The Argument from the Poverty of the Stimulus
+    - work: W2069110323
+      year: 2002
+      author: Janet Dean Fodor
+      title: Understanding stimulus poverty arguments
+    - work: W1997396881
+      year: 2002
+      author: Geoffrey K. Pullum
+      title: Empirical assessment of stimulus poverty arguments
+    - work: W4393385514
+      year: 2024
+      author: Nur Lan
+      title: Large Language Models and the Argument from the Poverty of the Stimulus
+    - work: W2740057086
+      year: 2017
+      author: Domi Dessaix
+      title: 'Nativism and the poverty of the stimulus: A demanding argument for the ‘innateness’ of language'
+    - work: W7135634618
+      year: 2019
+      author: Cinnamon Ann Jenson
+      title: Three Poverty of Stimulus Arguments
+    - work: W786385893
+      year: 1994
+      author: Robert D. Van Valin
+      title: Extraction Restrictions, Competing Theories and the Argument from the Poverty of the Stimulus
+    - work: W370083564
+      year: 2004
+      author: Parissa Zohari
+      title: Language acquisition and the argument from the poverty of the stimulus
+    - work: W2467370994
+      year: 2016
+      author: David King
+      title: POVERTY OF STIMULUS ARGUMENTS AND BEHAVIOURISM
+  - query: poverty of the stimulus innateness language acquisition debate
+    count: 3238
+    hits:
+    - work: W2000709163
+      year: 2001
+      author: Stephen Laurence
+      title: The Poverty of the Stimulus Argument
+    - work: W2740057086
+      year: 2017
+      author: Domi Dessaix
+      title: 'Nativism and the poverty of the stimulus: A demanding argument for the ‘innateness’ of language'
+    - work: W4393385514
+      year: 2024
+      author: Nur Lan
+      title: Large Language Models and the Argument from the Poverty of the Stimulus
+    - work: W2582172641
+      year: 2006
+      author: Andrew Perfors
+      title: Poverty of the Stimulus? A Rational Approach
+    - work: W2596367661
+      year: 2016
+      author: Yarden Kedar
+      title: Innateness of Language
+    - work: W4403671114
+      year: 2015
+      author: Naoki Usui
+      title: 'The Possibility of “the Innate Mind”: What Does (or Doesn’t) the Poverty of the Stimulus Argument Tell Us about
+        Innateness?'
+    - work: W2172003157
+      year: 2007
+      author: Eve C. Zyzik
+      title: 'THE ‘LANGUAGE INSTINCT’ DEBATE: REVISED EDITION'
+    - work: W4362613157
+      year: 2023
+      author: Pouya Vakili
+      title: Criticism of the Poverty of the Stimulus Argument (POSA)
+    - work: W655864
+      year: 2004
+      author: Florencia Reali
+      title: 'Structure Dependence in Language Acquisition: Uncovering the Statistical Richness of the Stimulus'
+    - work: W1557168788
+      year: 2001
+      author: Stephen Crain
+      title: Nature, Nurture And Universal Grammar
+    - work: W7128632855
+      year: 2026
+      author: Xiulin Yang
+      title: A Unified Assessment of the Poverty of the Stimulus Argument for Neural Language Models
+    - work: W1491825772
+      year: 2008
+      author: Andrea Gualmini
+      title: On that one poverty of the stimulus argument
+    - work: W4385652452
+      year: 2023
+      author: Csaba Veres
+      title: Self supervised learning and the poverty of the stimulus
+    - work: W2123487278
+      year: 2010
+      author: Nick Chater
+      title: Language Acquisition Meets Language Evolution
+    - work: W1507850472
+      year: 2000
+      author: Petra Hendriks
+      title: The problem with logic in the logical problem of language acquisition
+    - work: W4309419356
+      year: 2022
+      author: Alex Warstadt
+      title: What Artificial Neural Networks Can Tell Us about Human Language Acquisition
+    - work: W7131203033
+      year: 2026
+      author: Xavier Hinaut
+      title: Bootstrapping Poverty of the Stimulus Through Random Projections
+    - work: W4238392828
+      year: 2009
+      author: Siobhan Chapman
+      title: Key Ideas in Linguistics and the Philosophy of Language
+    - work: W1578937843
+      year: 2007
+      author: Sara Feijóo
+      title: 'Little Red Riding Hood and the Chomskyan Wolf: A debate on Poverty of the Stimulus Arguments'
+    - work: W7212401950
+      year: 2022
+      author: Semahat Aysu
+      title: Universal Grammar (Ug) and Second Language Acquisition
+    - work: W2767487109
+      year: 2001
+      author: John D. Lewis
+      title: 'A Connectionist Investigtion of Linguistic Arguments from the Poverty of the Stimulus: Learning the Unlearnable'
+    - work: W7214791187
+      year: 2024
+      author: Jakov Proroković
+      title: 'The Acquisition of Language: Evidence in Syntax'
+    - work: W2139270507
+      year: 2012
+      author: Anthony Brandt
+      title: Music and Early Language Acquisition
+    - work: W2170223597
+      year: 2008
+      author: Xuan-Nga Cao
+      title: Bigrams and the Richness of the Stimulus
+    - work: W7140255442
+      year: 2026
+      author: Federico Fede
+      title: Le Competenze Morfosintattiche dei Large Language Models come Banco di Prova della Grammatica Generativa
+- search: species
+  queries:
+  - query: species problem
+    count: 3725539
+    hits:
+    - work: W2119951239
+      year: 2001
+      author: Jody Hey
+      title: The mind of the species problem
+    - work: W2122264567
+      year: 1974
+      author: Michael T. Ghiselin
+      title: A Radical Solution to the Species Problem
+    - work: W2027987815
+      year: 1936
+      author: Edgar Anderson
+      title: The Species Problem in Iris
+    - work: W2103304336
+      year: 2005
+      author: Kevin de Queiroz
+      title: Different species problems and their resolution
+    - work: W2071095972
+      year: 2010
+      author: Marc Ereshefsky
+      title: Microbiology and the species problem
+    - work: W3035495385
+      year: 1994
+      author: David Baum
+      title: Genealogical perspectives on the species problem
+    - work: W4231945334
+      year: 2010
+      author: Richard A. Richards
+      title: 'The Species Problem: A Philosophical Analysis'
+    - work: W3041133358
+      year: 1997
+      author: Richard L. Mayden
+      title: 'A hierarchy of species concepts : The denouncement of the saga of the species problem'
+    - work: W2145291445
+      year: 2009
+      author: Marc Ereshefsky
+      title: Darwin’s solution to the species problem
+    - work: W2182065692
+      year: 2015
+      author: Benjamin M. Fitzpatrick
+      title: Hybridization and the species problem in conservation
+    - work: W4388248067
+      year: 2001
+      author: Jody Hey
+      title: 'Genes, Categories, and Species: The Evolutionary and Cognitive Causes of the Species Problem'
+    - work: W4407877443
+      year: 2003
+      author: David N. Stamos
+      title: 'The Species Problem: Biological Species, Ontology, and the Metaphysics of Biology'
+    - work: W2156778659
+      year: 2003
+      author: Massimo Pigliucci
+      title: 'Species as family resemblance concepts: The (dis‐)solution of the species problem?'
+    - work: W2031023953
+      year: 1989
+      author: Mark Ridley
+      title: The cladistic solution to the species problem
+    - work: W2044944607
+      year: 2005
+      author: Thomas A. C. Reydon
+      title: On the nature of the species problem and the four meanings of ‘species’
+    - work: W3124974717
+      year: 1993
+      author: Robert J. O’Hara
+      title: Systematic Generalization, Historical Fate, and the Species Problem
+    - work: W3125583943
+      year: 1994
+      author: Robert J. O’Hara
+      title: Evolutionary History and the Species Problem
+    - work: W1973558337
+      year: 1974
+      author: Ernst Mayr
+      title: The Species Problem
+    - work: W2043317692
+      year: 1992
+      author: Martha Ligia Guarnizo Rojas
+      title: 'The Species Problem and Conservation: What are We Protecting?'
+    - work: W284549993
+      year: 1980
+      author: Louis Euzet
+      title: Species problems in parasitic animals.
+    - work: W2503865009
+      year: 2013
+      author: Igor Ya. Pavlinov
+      title: The Species Problem - Ongoing Issues
+    - work: W2413703376
+      year: 2011
+      author: Mark W Ellis
+      title: The problem with the species problem.
+    - work: W1977687273
+      year: 2007
+      author: Wendy C Gibson
+      title: Resolution of the species problem in African trypanosomes
+    - work: W1991379703
+      year: 1951
+      author: Elsie M. Burrows
+      title: Autecology and the species problem in Fucus
+    - work: W2144291562
+      year: 1948
+      author: Hilbrand Boschma
+      title: The species problem in Millepora
+  - query: species concepts debate
+    count: 468501
+    hits:
+    - work: W2025960028
+      year: 2007
+      author: Kevin Winker
+      title: 'VAINLY BEATING THE AIR: SPECIES-CONCEPT DEBATES NEED NOT IMPEDE PROGRESS IN SCIENCE OR CONSERVATION'
+    - work: W641093634
+      year: 2000
+      author: Quentin D. Wheeler
+      title: 'Species concepts and phylogenetic theory : a debate'
+    - work: W1499084479
+      year: 1995
+      author: Robert M. Zink
+      title: The Debate over Species Concepts and Its Implications for Ornithology
+    - work: W2103514807
+      year: 2013
+      author: George Sangster
+      title: The application of species criteria in avian taxonomy and its implications for the debate over species concepts
+    - work: W1717896876
+      year: 2001
+      author: Konrad Bachmann
+      title: Species concepts – the continuing debate
+    - work: W1998302612
+      year: 2009
+      author: Christoph L. Häuser
+      title: The debate about the biological species concept - a review
+    - work: W2792270445
+      year: 2018
+      author: Frank E. Zachos
+      title: 'Mammals and meaningful taxonomic units: the debate about species concepts and conservation'
+    - work: W1836639786
+      year: 2002
+      author: Antony S. Harold
+      title: 'SPECIES CONCEPTS AND PHYLOGENETIC THEORY: A DEBATE'
+    - work: W1990143013
+      year: 2007
+      author: Charles R. Warren
+      title: 'Perspectives on the `alien'' versus `native'' species debate: a critique of concepts, language and practice'
+    - work: W2024602980
+      year: 2005
+      author: Sylvain Godreuil
+      title: Which species concept for pathogenic bacteria?An E-Debate
+    - work: W2151783169
+      year: 2014
+      author: Cristina Giacoma
+      title: 'The species concept: an old debate with new applications and practicalities'
+    - work: W3010097665
+      year: 2003
+      author: G H Nelson
+      title: 'Book review - "Species concepts and phylogenetic theory: a debate"'
+    - work: W2516897188
+      year: 2001
+      author: David K. Yeates
+      title: 'Species Concepts and Phylogenetic Theory: A Debate. Quentin D. Wheeler , Rudolf Meier'
+    - work: W241356934
+      year: 2002
+      author: Thomas A. C. Reydon
+      title: 'Quentin D. Wheeler and Rudolf Meier (Eds.) (2000). Species Concepts and Phylogenetic Theory: A Debate'
+    - work: W2290475055
+      year: 2009
+      author: David A. Caron
+      title: Microbial Eukaryote Diversity and Biogeography Recent insights into protistan ecology are fueling a debate over
+        their diversity, distribution, and also the species concept
+    - work: W2157030269
+      year: 2006
+      author: Jody Hey
+      title: On the failure of modern species concepts
+    - work: W2040936387
+      year: 1998
+      author: David M. Ward
+      title: A natural species concept for prokaryotes
+    - work: W2166972836
+      year: 2007
+      author: Kevin de Queiroz
+      title: Species Concepts and Species Delimitation
+    - work: W2028365689
+      year: 2012
+      author: Shu‐Sheng Liu
+      title: 'Species Concepts as Applied to the Whitefly Bemisia tabaci Systematics: How Many Species Are There?'
+    - work: W2544320581
+      year: 2016
+      author: John V. Freudenstein
+      title: Biodiversity and the Species Concept—Lineages are not Enough
+    - work: W2138229895
+      year: 2002
+      author: Richard L. Mayden
+      title: On biological species, species concepts and individuation in the natural world
+    - work: W2141047744
+      year: 2001
+      author: Ramon A. Rossello-Mora
+      title: The species concept for prokaryotes
+    - work: W2110067782
+      year: 2005
+      author: Rohini Balakrishnan
+      title: 'Species Concepts, Species Boundaries and Species Identification: A View from the Tropics'
+    - work: W2592054650
+      year: 2017
+      author: Geoffrey E. Hill
+      title: The mitonuclear compatibility species concept
+    - work: W2883836657
+      year: 2018
+      author: Frank E. Zachos
+      title: (New) Species concepts, species delimitation and the inherent limitations of taxonomy
+  - query: units of selection debate
+    count: 852852
+    hits:
+    - work: W2008608197
+      year: 2004
+      author: Denis M. Walsh
+      title: Bookkeeping or Metaphysics? The Units of Selection Debate
+    - work: W7170006331
+      year: 2017
+      author: 전진권
+      title: Unit of Selection Debates and Model View
+    - work: W2082042983
+      year: 2014
+      author: William Yaworsky
+      title: Gender and Politics Among Anthropologists in the Units of Selection Debate
+    - work: W4244373099
+      year: 2019
+      author: Hudson Kern Reeve
+      title: 'Levels of Selection: Burying the Units-of-Selection Debate and Unearthing the Crucial New Issues'
+    - work: W2997596532
+      year: 2000
+      author: Hudson Kern Reeve
+      title: '1. Levels of Selection: Burying the Units-of- Selection Debate and Unearthing the Crucial New Issues'
+    - work: W2147640450
+      year: 2000
+      author: Elisabeth A. Lloyd
+      title: 'Groups on Groups: Some Dynamics and Possible Resolution of the Units of Selection Debates in Evolutionary Biology'
+    - work: W2505911695
+      year: 2007
+      author: Elisabeth A. Lloyd
+      title: Units and Levels of Selection
+    - work: W2025946306
+      year: 2002
+      author: Denis M. Walsh
+      title: 'The Trials of Life: Natural Selection and Random Drift'
+    - work: W765751430
+      year: 2008
+      author: Elisabeth A. Lloyd
+      title: Units and Levels of Selection
+    - work: W4386246552
+      year: 2023
+      author: Javier Suárez
+      title: Units of Selection
+    - work: W1483086805
+      year: 2007
+      author: John Maynard Smith
+      title: The Units of Selection
+    - work: W7118001555
+      year: 2025
+      author: Sandy C. Boucher
+      title: The Units of Selection
+    - work: W2313950485
+      year: 1986
+      author: Elisabeth A. Lloyd
+      title: Evaluation of Evidence in Group Selection Debates
+    - work: W2325173861
+      year: 1980
+      author: Elliott R. Sober
+      title: Holism, Individualism, and the Units of Selection
+    - work: W2754923322
+      year: 2017
+      author: Elisabeth A. Lloyd
+      title: Multilevel Selection and Units of Selection Up and Down the Biological Hierarchy
+    - work: W2160776712
+      year: 2013
+      author: Rasmus Grønfeldt Winther
+      title: 'Pluralism in evolutionary controversies: styles and averaging strategies in hierarchical selection theories'
+    - work: W2011913821
+      year: 2002
+      author: Ohad Nachtomy
+      title: Leibnizian Organisms, Nested Individuals, and Units of Selection
+    - work: W7155158581
+      year: 2025
+      author: Juan Ignacio Pérez Iglesias
+      title: Reductionism, Emergence, the Unity of Selection, and the Origin of Altruism
+    - work: W2070577306
+      year: 2012
+      author: Melvyn F. Greaves
+      title: Cancer stem cells as ‘units of selection’
+    - work: W4390407695
+      year: 2023
+      author: César Marín
+      title: Three types of units of selection
+    - work: W123367365
+      year: 1997
+      author: Armando Aranda‐Anzaldo
+      title: 'The gene as the unit of selection: a case of evolutive delusion'
+    - work: W1970503392
+      year: 2010
+      author: André Lévy
+      title: 'Pattern, process and the evolution of meaning: species and units of selection'
+    - work: W3194646883
+      year: 2021
+      author: Pierrick Bourrat
+      title: Facts, Conventions, and the Levels of Selection
+    - work: W3009754551
+      year: 2020
+      author: David C. Queller
+      title: The gene's eye view, the Gouldian knot, Fisherian swords and the causes of selection
+    - work: W2162999647
+      year: 2004
+      author: Ruth Forsdyke
+      title: GROUP SELECTION, ALTRUISTIC PREFERENCES AND ECONOMIC THEORY

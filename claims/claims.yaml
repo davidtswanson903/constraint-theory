@@ -1,0 +1,811 @@
+# The claims: each display of the paper is a record under its key, whose first word is its grade, which grade states
+# again: term (a definition), identity, theorem or filed; fitted, for a claim fitted to a record, has no record here.
+# A record's statement is the display word for word as the paper prints it; label is the display's title where it
+# has one; consumes lists the claims it rests on; section names the part of the paper that displays it, by the
+# label the Draft gives it (§2a), which the built paper prints by its decimal number (Section 3), taken
+# from the manuscript by ct.tables.paper_sections, so every page that names a section prints that number; and source
+# says where it comes from, by its grade: a definition is stipulated in its section; an identity is unfolded beside
+# its display, a theorem printed in full where printed says, each with its proof files in proofs/lean/; a filed claim
+# is taken from each work under read_from, at the place named, in the words quoted, with the instrument of the
+# examination and its span under `reading`; a fitted one would name the family
+# admitted and the record it was fitted to.
+# Its status: checked for a theorem or identity proved in Lean and tested exactly on small cases, its standing
+# derived; open for one whose display is larger than what is proved, which says under proved what holds until the
+# display is restated; stated for a definition or a filed premise the paper adopts.
+# Each record's form is its statement with every technical occurrence of a label word written as a token resolved
+# from labels/labels.yaml (labels/__init__.py), and label_form the same for its label; rendering a form under the
+# table gives back the statement word for word. A label word a statement uses in its ordinary sense stays plain, and
+# each such occurrence is listed under ordinary, with why.
+# The two displays that also stake a prediction keep only their theorem here; each prediction is in
+# predictions.yaml, shown in its theorem's display.
+# A record's finiteness says whether its display or proof spends the finiteness of a set (the step that needs it) or
+# only assumes it (no step needs it), and where: the audit of finiteness (tables/audits.md) is generated from it.
+# A theorem's or identity's evidence lists its Lean declarations and the exact checks that tested its statement
+# before the proof (proofs/checks/, and tests/ for the relabeling test); owed would list any still to prove, and
+# none is.
+# Where a display also projects its structure onto theories, fields or records, asserted quotes the display's words
+# that are the construal, asserted as the paper's; the Lean statement states the rest.
+# The graph's version and the records it superseded are in ledger.yaml beside this file, and each theory's kernel
+# and the relations over its classes in kernels.yaml.
+
+term.theory:
+  grade: term
+  statement: 'A *description* is a map d: X → Y from what is available at a site to what is recorded there. Its *grain* is its kernel, ker d = {(x, x′) : d(x) = d(x′)}, the pairs it records alike; the classes of ker d are its *blocks*, and q: X → X/ker d takes each element to its block. A *formal theory* is a grain on a set X of *candidates* together with a *verdict* v: X → {0, 1} that depends on a candidate only through its block, v = w ∘ q for some w on the blocks. Its *admitted class* is A = v⁻¹(1).'
+  form: 'A *⟦description⟧* is a map d: X → Y from what is available at a ⟦site⟧ to what is recorded there. Its *⟦grain⟧* is its kernel, ker d = {(x, x′) : d(x) = d(x′)}, the pairs it records alike; the classes of ker d are its *⟦block:plural⟧*, and q: X → X/ker d takes each element to its ⟦block⟧. A *⟦formal_theory⟧* is a ⟦grain⟧ on a set X of *⟦candidate:plural⟧* together with a *⟦verdict⟧* v: X → {0, 1} that depends on a ⟦candidate⟧ only through its ⟦block⟧, v = w ∘ q for some w on the ⟦block:plural⟧. Its *⟦admitted_class⟧* is A = v⁻¹(1).'
+  standing: stated
+  status: stated
+  consumes: []
+  section: §2
+  source:
+    stipulated: §2
+term.hold:
+  grade: term
+  statement: A *course* is a sequence (xₜ) of states in X over a span T, one state obtaining at each step. A *hold* is a quantity stipulated invariant over T at a grain; write ι for the partition of X it holds. A step *crosses* ι when xₜ and xₜ₊₁ lie in different blocks of ι, and the hold's *rate* is the number of crossings per unit of span. Its *tolerance* is the drift under which what requires the hold is still served.
+  form: A *⟦course⟧* is a sequence (xₜ) of states in X over a ⟦span⟧ T, one state obtaining at each step. A *⟦hold⟧* is a quantity stipulated invariant over T at a ⟦grain⟧; write ι for the partition of X it ⟦hold:verb⟧. A step *⟦crossing:verb⟧* ι when xₜ and xₜ₊₁ lie in different ⟦block:plural⟧ of ι, and the ⟦hold⟧'s *⟦rate⟧* is the number of ⟦crossing:plural⟧ per unit of ⟦span⟧. Its *⟦tolerance⟧* is the drift under which what requires the ⟦hold⟧ is still served.
+  ordinary:
+  - word: invariant
+    why: 'stipulated invariant: the adjective, unchanging over the span, not what every transport fixes'
+  - word: write
+    why: 'write ι for: the verb that introduces notation, not a re-separation restoring a hold'
+  standing: stated
+  status: stated
+  consumes:
+  - term.theory
+  section: §2
+  source:
+    stipulated: §2
+  finiteness:
+    use: spent
+    where: a hold's rate is its crossings per unit of a span, so the span is finite
+term.channel:
+  grade: term
+  statement: The *sole-channel* condition holds when each later description factors through the one before, dₖ₊₁ = fₖ ∘ dₖ, so that it reaches what it describes only by way of its predecessor.
+  form: The *⟦sole_channel:adjective⟧* condition holds when each later ⟦description⟧ factors through the one before, dₖ₊₁ = fₖ ∘ dₖ, so that it reaches what it ⟦description:verb⟧ only by way of its predecessor.
+  ordinary:
+  - word: holds
+    why: "the condition holds: is true, not the hold's verb"
+  - word: reaches
+    why: 'it reaches what it describes: gets to its object, the reverse of reach between events'
+  standing: stated
+  status: stated
+  consumes:
+  - term.theory
+  section: §2
+  source:
+    stipulated: §2
+theorem.invariance.orbit:
+  grade: theorem
+  statement: 'For surjections d: X → Y and d′: X → Y′, there is a bijection β: Y → Y′ with d′ = β ∘ d if and only if ker d = ker d′.'
+  form: 'For surjections d: X → Y and d′: X → Y′, there is a bijection β: Y → Y′ with d′ = β ∘ d if and only if ker d = ker d′.'
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  section: §2
+  source:
+    printed: Appendix A
+    lean:
+    - proofs/lean/CT/Orbit.lean
+  evidence:
+  - lean:proofs/lean/CT/Orbit.lean::exists_equiv_comp_iff_ker_eq
+  - proofs/checks/test_invariance.py::test_a_renaming_exists_exactly_when_the_kernels_agree
+  - proofs/checks/test_invariance.py::test_without_onto_no_bijection_joins_the_images
+  - tests/test_disclosure.py::test_relabeling_changes_the_text_exactly_at_the_tokens
+term.constraint:
+  grade: term
+  statement: A *relabeling* is a substitution on a representation that fixes its kernel and the relations over the kernel's classes. The *constraint* a formal theory states is the quotient X/ker d with the relations its formalizations induce on the blocks, taken up to isomorphism commuting with q.
+  form: A *⟦relabeling⟧* is a substitution on a representation that fixes its kernel and the relations over the kernel's classes. The *⟦constraint⟧* a ⟦formal_theory⟧ states is the quotient X/ker d with the relations its formalizations induce on the ⟦block:plural⟧, taken up to isomorphism commuting with q.
+  ordinary:
+  - word: fixes
+    why: 'fixes its kernel: leaves it as it is, not a description fixing a value'
+  standing: stated
+  status: stated
+  consumes:
+  - term.theory
+  section: §2
+  source:
+    stipulated: §2
+theorem.redescription.detector:
+  grade: theorem
+  statement: 'Let C be a finite set of cases, G the group the admissible redescriptions generate, acting on the cases and through them on their partitions, and o: C → O an outcome. Among the partitions of C that G fixes and that refine ker o, there is a unique coarsest one, their join.'
+  form: 'Let C be a finite set of cases, G the group the admissible ⟦redescription:plural⟧ generate, acting on the cases and through them on their partitions, and o: C → O an outcome. Among the partitions of C that G fixes and that refine ker o, there is a unique coarsest one, their join.'
+  ordinary:
+  - word: fixes
+    why: "the partitions G fixes: the fixed points of a group's action"
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  section: §2
+  source:
+    printed: Appendix A
+    lean:
+    - proofs/lean/CT/Detector.lean
+  finiteness:
+    use: assumed
+    where: a finite set of cases; the join exists in the partition lattice of any set
+  evidence:
+  - lean:proofs/lean/CT/Detector.lean::isGreatest_sSup_fixed_le_ker
+  - proofs/checks/test_detector.py::test_the_join_of_the_fixed_refinements_is_their_unique_coarsest
+  - proofs/checks/test_detector.py::test_an_action_on_the_partitions_alone_leaves_no_coarsest
+term.reach.theory:
+  grade: term
+  statement: 'Let S be a finite set of at least two *sites* with a metric ρ, and let an *event* e = (s, t) pair a site with a time. Each event takes a value from a set V of at least two, and an *assignment* w gives every event its value. A *hop* e′ → e says that what is at e′ bears directly on e; *reach* ≼ is the reflexive and transitive closure of the hops, and the *cone* of e is C(e) = {e′ : e′ ≼ e}. A description at e *fixes* the value at e′ when every two assignments it records alike agree there. The minimal theory has two constraints. *Situatedness*: every description is made at an event e and *registers* only its cone, that is, d(w) = g(w|C(e)) for some g. *Finite reach*: there are bounds r, τ > 0 such that every hop (s′, t′) → (s, t) has ρ(s′, s) ≤ r and t − t′ ≥ τ. Its candidates are arrangements of sites, hops and descriptions at events, and its admitted class is the arrangements that meet both.'
+  form: 'Let S be a finite set of at least two *⟦site:plural⟧* with a metric ρ, and let an *⟦event⟧* e = (s, t) pair a ⟦site⟧ with a time. Each ⟦event⟧ takes a value from a set V of at least two, and an *⟦assignment⟧* w gives every ⟦event⟧ its value. A *⟦hop⟧* e′ → e says that what is at e′ bears directly on e; *⟦reach⟧* ≼ is the reflexive and transitive closure of the ⟦hop:plural⟧, and the *⟦cone⟧* of e is C(e) = {e′ : e′ ≼ e}. A ⟦description⟧ at e *⟦fixes⟧* the value at e′ when every two ⟦assignment:plural⟧ it records alike agree there. The minimal theory has two ⟦constraint:plural⟧. *⟦^situatedness⟧*: every ⟦description⟧ is made at an ⟦event⟧ e and *⟦registers⟧* only its ⟦cone⟧, that is, d(w) = g(w|C(e)) for some g. *⟦^finite_reach⟧*: there are bounds r, τ > 0 such that every ⟦hop⟧ (s′, t′) → (s, t) has ρ(s′, s) ≤ r and t − t′ ≥ τ. Its ⟦candidate:plural⟧ are arrangements of ⟦site:plural⟧, ⟦hop:plural⟧ and ⟦description:plural⟧ at ⟦event:plural⟧, and its ⟦admitted_class⟧ is the arrangements that meet both.'
+  standing: stated
+  status: stated
+  consumes:
+  - term.theory
+  - term.constraint
+  section: §2a
+  source:
+    stipulated: §2a
+  finiteness:
+    use: assumed
+    where: a finite set of sites; no proof of the minimal theory's results spends it
+identity.reach.composition:
+  grade: identity
+  statement: If e′ ≼ e, then C(e′) ⊆ C(e). So a combination h(d₁, …, dₖ) of descriptions made at events in C(e) registers only C(e), and situatedness admits it as a description at e.
+  form: If e′ ≼ e, then C(e′) ⊆ C(e). So a combination h(d₁, …, dₖ) of ⟦description:plural⟧ made at ⟦event:plural⟧ in C(e) ⟦registers⟧ only C(e), and ⟦situatedness⟧ ⟦admitted_class:verb⟧ it as a ⟦description⟧ at e.
+  standing: derived
+  status: checked
+  consumes:
+  - term.reach.theory
+  section: §2a
+  source:
+    unfolded: §2a
+    lean:
+    - proofs/lean/CT/Reach.lean
+  evidence:
+  - lean:proofs/lean/CT/Reach.lean::cone_subset_cone_of_reach
+  - lean:proofs/lean/CT/Reach.lean::situated_combination
+  - proofs/checks/test_reach.py::test_cones_grow_along_reach
+  - proofs/checks/test_reach.py::test_a_combination_of_descriptions_in_a_cone_reads_only_the_cone
+theorem.reach.horizon:
+  grade: theorem
+  statement: 'Under finite reach, e′ ≼ e implies ρ(s′, s) ≤ (r/τ)(t − t′): whatever has reached a site over a span of length Δ lies within (r/τ)Δ of it.'
+  form: 'Under ⟦finite_reach⟧, e′ ≼ e implies ρ(s′, s) ≤ (r/τ)(t − t′): whatever has ⟦reach:past⟧ a ⟦site⟧ over a ⟦span⟧ of length Δ lies within (r/τ)Δ of it.'
+  label: Every span has a horizon
+  label_form: Every ⟦span⟧ has a horizon
+  standing: derived
+  status: checked
+  consumes:
+  - term.reach.theory
+  section: §2a
+  source:
+    printed: §2a
+    lean:
+    - proofs/lean/CT/Reach.lean
+  evidence:
+  - lean:proofs/lean/CT/Reach.lean::dist_le_of_reach
+  - proofs/checks/test_reach.py::test_every_span_has_a_horizon_and_a_lag
+  - proofs/checks/test_reach.py::test_the_independence_models_and_the_other_exits
+theorem.reach.present:
+  grade: theorem
+  statement: Under situatedness and finite reach, a description at (s, t) fixes the value at (s′, t′) only if ρ(s′, s) ≤ (r/τ)(t − t′). In particular no description at one site fixes another site's value at the same time, so none fixes the state of the arrangement at its own time.
+  form: Under ⟦situatedness⟧ and ⟦finite_reach⟧, a ⟦description⟧ at (s, t) ⟦fixes⟧ the value at (s′, t′) only if ρ(s′, s) ≤ (r/τ)(t − t′). In particular no ⟦description⟧ at one ⟦site⟧ ⟦fixes⟧ another ⟦site⟧'s value at the same time, so none ⟦fixes⟧ the state of the arrangement at its own time.
+  label: No site fixes the present
+  label_form: No ⟦site⟧ ⟦fixes⟧ the present
+  standing: derived
+  status: checked
+  consumes:
+  - term.reach.theory
+  - theorem.reach.horizon
+  section: §2a
+  source:
+    printed: §2a
+    lean:
+    - proofs/lean/CT/Reach.lean
+  evidence:
+  - lean:proofs/lean/CT/Reach.lean::dist_le_of_fixes
+  - lean:proofs/lean/CT/Reach.lean::not_fixes_present
+  - proofs/checks/test_reach.py::test_no_site_fixes_the_present
+  - proofs/checks/test_reach.py::test_the_independence_models_and_the_other_exits
+identity.regress.coarsening:
+  grade: identity
+  statement: 'A description of a description separates no more than the first did: if d₂ = f ∘ d₁, then ker d₁ ⊆ ker d₂.'
+  form: 'A ⟦description⟧ of a ⟦description⟧ separates no more than the first did: if d₂ = f ∘ d₁, then ker d₁ ⊆ ker d₂.'
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  section: §2a
+  source:
+    unfolded: §2a
+    lean:
+    - proofs/lean/CT/Coarsening.lean
+  evidence:
+  - lean:proofs/lean/CT/Coarsening.lean::ker_le_ker_of_eq_comp
+  - proofs/checks/test_reach.py::test_tops_are_coarse_along_the_sole_channel
+theorem.reach.mediation:
+  grade: theorem
+  statement: '(a) Under finite reach, if ρ(s′, s) > r, every chain of hops from s′ to s passes through at least ⌈ρ(s′, s)/r⌉ − 1 sites other than s′ and s. (b) Where descriptions d₀, …, dₖ along such a chain form the sole channel term.channel defines, dᵢ₊₁ = fᵢ ∘ dᵢ, the description at its top separates no more than any beneath it: ker dᵢ ⊆ ker dₖ for every i.'
+  form: '(a) Under ⟦finite_reach⟧, if ρ(s′, s) > r, every chain of ⟦hop:plural⟧ from s′ to s passes through at least ⌈ρ(s′, s)/r⌉ − 1 ⟦site:plural⟧ other than s′ and s. (b) Where ⟦description:plural⟧ d₀, …, dₖ along such a chain form the ⟦sole_channel⟧ term.channel defines, dᵢ₊₁ = fᵢ ∘ dᵢ, the ⟦description⟧ at its top separates no more than any beneath it: ker dᵢ ⊆ ker dₖ for every i.'
+  label: Mediation is forced, and tops are coarse
+  label_form: Mediation is forced, and tops are coarse
+  standing: derived
+  status: checked
+  consumes:
+  - term.reach.theory
+  - term.channel
+  - identity.regress.coarsening
+  section: §2a
+  source:
+    printed: §2a
+    lean:
+    - proofs/lean/CT/Reach.lean
+  evidence:
+  - lean:proofs/lean/CT/Reach.lean::card_relays_of_chain
+  - lean:proofs/lean/CT/Reach.lean::ker_le_ker_top_of_soleChannel
+  - proofs/checks/test_reach.py::test_mediation_is_forced
+  - proofs/checks/test_reach.py::test_tops_are_coarse_along_the_sole_channel
+  - proofs/checks/test_reach.py::test_a_side_channel_lets_the_top_separate_more
+theorem.reach.correction:
+  grade: theorem
+  statement: "Let a system be a set of at least two sites. Under situatedness and finite reach, no description at one of its sites fixes the system's present. A description at (s″, t″) fixes the value at an event (s′, t′), such as a fault, only if t″ − t′ ≥ (τ/r) ρ(s′, s″): none made earlier fixes it, and at its own time only a description at its own site does. Where a chain from s′ to s″ is the sole channel, no description along it separates more than the one at s′."
+  form: "Let a system be a set of at least two ⟦site:plural⟧. Under ⟦situatedness⟧ and ⟦finite_reach⟧, no ⟦description⟧ at one of its ⟦site:plural⟧ ⟦fixes⟧ the system's present. A ⟦description⟧ at (s″, t″) ⟦fixes⟧ the value at an ⟦event⟧ (s′, t′), such as a fault, only if t″ − t′ ≥ (τ/r) ρ(s′, s″): none made earlier ⟦fixes⟧ it, and at its own time only a ⟦description⟧ at its own ⟦site⟧ does. Where a chain from s′ to s″ is the ⟦sole_channel⟧, no ⟦description⟧ along it separates more than the one at s′."
+  label: Self-correction is retrospective and distributed
+  label_form: Self-correction is retrospective and distributed
+  standing: derived
+  status: checked
+  consumes:
+  - theorem.reach.present
+  - theorem.reach.mediation
+  section: §2a
+  source:
+    printed: §2a
+    lean:
+    - proofs/lean/CT/Reach.lean
+  evidence:
+  - lean:proofs/lean/CT/Reach.lean::not_fixes_system_present
+  - lean:proofs/lean/CT/Reach.lean::lag_of_fixes
+  - lean:proofs/lean/CT/Reach.lean::ker_first_le_of_soleChannel
+  - proofs/checks/test_reach.py::test_no_site_fixes_the_present
+  - proofs/checks/test_reach.py::test_every_span_has_a_horizon_and_a_lag
+  - proofs/checks/test_reach.py::test_tops_are_coarse_along_the_sole_channel
+  - proofs/checks/test_reach.py::test_a_side_channel_lets_the_top_separate_more
+theorem.reality.constraint:
+  grade: theorem
+  statement: 'Every theory about reality is a constraint theory: whatever it says about reality, it says by the candidates it rejects, at the grain at which it rejects them.'
+  form: 'Every theory ⟦about_reality⟧ is a ⟦constraint_theory⟧: whatever it says about reality, it says by the ⟦candidate:plural⟧ it rejects, at the ⟦grain⟧ at which it rejects them.'
+  ordinary:
+  - word: about reality
+    why: 'says about reality: what a theory says, its rejected set, not the predicate about reality'
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  - term.constraint
+  - term.proper
+  section: §3
+  source:
+    printed: §3
+    lean:
+    - proofs/lean/CT/Thesis.lean
+  asserted:
+  - Every theory about reality is a constraint theory
+  evidence:
+  - lean:proofs/lean/CT/Thesis.lean::constraint_of_proper
+  - proofs/checks/test_records.py::test_a_proper_verdict_has_the_shape_its_kernel_gives
+term.proper:
+  grade: term
+  statement: "Let a theory's candidates X be descriptions of reality and its verdict v: X → {0, 1}. What the theory says about reality is its rejected set v⁻¹(0), and the theory is *about reality* when v⁻¹(0) is not empty. Call such a theory *proper*: its properness is certified only by exhibiting an x ∈ X with v(x) = 0, and never by the descriptions it admits."
+  form: "Let a theory's ⟦candidate:plural⟧ X be ⟦description:plural⟧ of reality and its ⟦verdict⟧ v: X → {0, 1}. What the theory says about reality is its rejected set v⁻¹(0), and the theory is *⟦about_reality⟧* when v⁻¹(0) is not empty. Call such a theory *⟦properness:adjective⟧*: its ⟦properness⟧ is certified only by exhibiting an x ∈ X with v(x) = 0, and never by the ⟦description:plural⟧ it ⟦admitted_class:verb⟧."
+  ordinary:
+  - word: about reality
+    why: 'says about reality: what a theory says, its rejected set, not the predicate about reality'
+  standing: stated
+  status: stated
+  consumes:
+  - term.theory
+  section: §3
+  source:
+    stipulated: §3
+theorem.content.exclusion:
+  grade: theorem
+  statement: Let O ⊆ X be the candidates that obtain, and a record any finite R ⊆ O. Let v₀ admit every candidate, and let v be sound, v(x) = 1 for every x ∈ O. Then v₀ and v agree on every record, so no record separates them, and v is certified proper only by exhibiting an x ∈ X with v(x) = 0.
+  form: Let O ⊆ X be the ⟦candidate:plural⟧ that obtain, and a record any finite R ⊆ O. Let v₀ ⟦admitted_class:verb_base⟧ every ⟦candidate⟧, and let v be sound, v(x) = 1 for every x ∈ O. Then v₀ and v agree on every record, so no record separates them, and v is certified ⟦properness:adjective⟧ only by exhibiting an x ∈ X with v(x) = 0.
+  label: Content is exclusion
+  label_form: Content is exclusion
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  - term.proper
+  section: §4
+  source:
+    printed: §4
+    lean:
+    - proofs/lean/CT/Exclusion.lean
+  finiteness:
+    use: assumed
+    where: a record is a finite set of what obtains; the two verdicts agree on every subset of it, finite or not
+  evidence:
+  - lean:proofs/lean/CT/Exclusion.lean::agree_on_records
+  - proofs/checks/test_records.py::test_content_is_exclusion
+theorem.record.registerable:
+  grade: theorem
+  statement: "Let a theory's candidates be courses h: T → S with admitted class A, and call a record k-time when it registers a course's states at k times. If for every time t and state s some h ∈ A has h(t) = s, no one-time record exhibits a rejection, and the theory's constraint is registerable only by records of two times or more."
+  form: "Let a theory's ⟦candidate:plural⟧ be ⟦course:plural⟧ h: T → S with ⟦admitted_class⟧ A, and call a record k-time when it ⟦registers⟧ a ⟦course⟧'s states at k times. If for every time t and state s some h ∈ A has h(t) = s, no one-time record exhibits a rejection, and the theory's ⟦constraint⟧ is ⟦registerable⟧ only by records of two times or more."
+  label: Registerability
+  label_form: ⟦^registerable:noun⟧
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  - term.hold
+  - term.constraint
+  section: §4
+  source:
+    printed: §4
+    lean:
+    - proofs/lean/CT/Registerable.lean
+  finiteness:
+    use: assumed
+    where: a record registers a course at k times; the theorem holds of a record at any set of times
+  evidence:
+  - lean:proofs/lean/CT/Registerable.lean::two_le_card_of_rejects
+  - proofs/checks/test_records.py::test_a_theory_of_courses_registers_only_on_records_of_two_times
+theorem.carrier.fitted:
+  grade: theorem
+  statement: Let r be the description of courses whose outputs are a constraint's registered regularities, and let a model m be fitted so that, for every record R of r-values, m admits R exactly when the constraint does. Then no record of r-values separates m from the constraint, and what m says beyond them distinguishes courses that r merges, which no such record registers. Whatever the carrier claims beyond the regularities is therefore a further claim, owing an account of its own.
+  form: Let r be the ⟦description⟧ of ⟦course:plural⟧ whose outputs are a ⟦constraint⟧'s ⟦registerable:past⟧ regularities, and let a ⟦model⟧ m be fitted so that, for every record R of r-values, m ⟦admitted_class:verb⟧ R exactly when the ⟦constraint⟧ does. Then no record of r-values separates m from the ⟦constraint⟧, and what m says beyond them distinguishes ⟦course:plural⟧ that r merges, which no such record ⟦registers⟧. Whatever the carrier claims beyond the regularities is therefore a further claim, owing an account of its own.
+  label: The carrier is a fitted model taken as a cause
+  label_form: The carrier is a fitted ⟦model⟧ taken as a cause
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  - theorem.record.certify
+  - term.hold
+  - term.constraint
+  section: §4
+  source:
+    printed: §4
+    lean:
+    - proofs/lean/CT/Fitted.lean
+  asserted:
+  - Whatever the carrier claims beyond the regularities is therefore a further claim, owing an account of its own.
+  evidence:
+  - lean:proofs/lean/CT/Fitted.lean::fitted_model_unseparated
+  - proofs/checks/test_records.py::test_a_fitted_model_is_separated_by_no_record_of_regularities
+theorem.record.certify:
+  grade: theorem
+  statement: (a) No function of a description's outputs separates two candidates the description merges. (b) The grains consistent with a verdict v observed on every candidate are exactly the partitions that refine ker v, the interval from the discrete partition up to ker v in the partition lattice. (c) A second description e checks a description d exactly on the pairs in ker d ∖ ker e, so descriptions that share a grain check each other nowhere, no description checks itself, and checking is not symmetric.
+  form: (a) No function of a ⟦description⟧'s outputs separates two ⟦candidate:plural⟧ the ⟦description⟧ merges. (b) The ⟦grain:plural⟧ consistent with a ⟦verdict⟧ v observed on every ⟦candidate⟧ are exactly the partitions that refine ker v, the interval from the discrete partition up to ker v in the partition lattice. (c) A second ⟦description⟧ e ⟦check:verb⟧ a ⟦description⟧ d exactly on the pairs in ker d ∖ ker e, so ⟦description:plural⟧ that share a ⟦grain⟧ ⟦check⟧ each other nowhere, no ⟦description⟧ ⟦check:verb⟧ itself, and ⟦check:gerund⟧ is not symmetric.
+  label: What a record cannot certify
+  label_form: What a record cannot certify
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  section: §4
+  source:
+    printed: §4
+    lean:
+    - proofs/lean/CT/Certify.lean
+  evidence:
+  - lean:proofs/lean/CT/Certify.lean::comp_eq_of_merges
+  - lean:proofs/lean/CT/Certify.lean::consistent_grains_eq_Iic
+  - lean:proofs/lean/CT/Certify.lean::checkedPairs_props
+  - proofs/checks/test_records.py::test_what_a_record_cannot_certify
+  - proofs/checks/test_records.py::test_a_proper_verdict_has_the_shape_its_kernel_gives
+  - proofs/checks/test_records.py::test_two_lines_check_each_other_on_the_band_between_them
+theorem.model.admission:
+  grade: theorem
+  statement: Let a model be a family of members m(θ), θ ∈ Θ, and for a record R let Θ(R) be the parameters whose members admit R. If Θ(R) is not empty for every finite record R consistent with the candidates, no finite record rejects the model, and fit to R certifies of a member only that its parameter lies in Θ(R).
+  form: Let a ⟦model⟧ be a family of members m(θ), θ ∈ Θ, and for a record R let Θ(R) be the parameters whose members ⟦admitted_class:verb_base⟧ R. If Θ(R) is not empty for every finite record R consistent with the ⟦candidate:plural⟧, no finite record rejects the ⟦model⟧, and fit to R certifies of a member only that its parameter lies in Θ(R).
+  label: Admission is never identification
+  label_form: ⟦^admitted_class:noun⟧ is never identification
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  - theorem.content.exclusion
+  section: §4
+  source:
+    printed: §4
+    lean:
+    - proofs/lean/CT/Admission.lean
+  finiteness:
+    use: spent
+    where: 'the hypothesis holds of finite records: polynomials match every finite set of measurements at distinct points, and not every infinite one'
+  evidence:
+  - lean:proofs/lean/CT/Admission.lean::admission_not_identification
+  - proofs/checks/test_records.py::test_admission_is_never_identification
+theorem.carrier.ledger:
+  grade: theorem
+  statement: "Take a claim that a substrate carries a constraint as saying that the substrate's state fixes the constraint's: over a span, the substrate is held as a partition σ that refines the constraint's partition κ. Every crossing of κ is then a crossing of σ, so the constraint's drift is at most the substrate's rate. The claim owes three entries: the substrate's rate, the constraint's drift, and the match, which says which of the substrate's crossings carry over to the constraint. A substrate entered at rate zero is never crossed, an exact and unpaid hold of the kind Appendix A calls free, so it adds no entry the constraint lacked. A constraint that keeps its block while its substrate turns over depends on the substrate in no record, so the attribution fails whole."
+  form: "Take a claim that a ⟦substrate⟧ carries a ⟦constraint⟧ as saying that the ⟦substrate⟧'s state ⟦fixes⟧ the ⟦constraint⟧'s: over a ⟦span⟧, the ⟦substrate⟧ is ⟦hold:past⟧ as a partition σ that refines the ⟦constraint⟧'s partition κ. Every ⟦crossing⟧ of κ is then a ⟦crossing⟧ of σ, so the ⟦constraint⟧'s drift is at most the ⟦substrate⟧'s ⟦rate⟧. The claim owes three entries: the ⟦substrate⟧'s ⟦rate⟧, the ⟦constraint⟧'s drift, and the match, which says which of the ⟦substrate⟧'s ⟦crossing:plural⟧ carry over to the ⟦constraint⟧. A ⟦substrate⟧ entered at ⟦rate⟧ zero is never ⟦crossing:past⟧, an exact and unpaid ⟦hold⟧ of the kind Appendix A calls ⟦free⟧, so it adds no entry the ⟦constraint⟧ lacked. A ⟦constraint⟧ that keeps its ⟦block⟧ while its ⟦substrate⟧ turns over depends on the ⟦substrate⟧ in no record, so the attribution fails whole."
+  label: The decay ledger
+  label_form: The decay ledger
+  standing: derived
+  status: checked
+  consumes:
+  - term.hold
+  - theorem.hold.free
+  - theorem.hold.budget
+  - term.constraint
+  section: §5
+  source:
+    printed: §5
+    lean:
+    - proofs/lean/CT/Ledger.lean
+  asserted:
+  - Take a claim that a substrate carries a constraint as saying that the substrate's state fixes the constraint's
+  - "The claim owes three entries: the substrate's rate, the constraint's drift, and the match, which says which of the substrate's crossings carry over to the constraint."
+  - so the attribution fails whole
+  evidence:
+  - lean:proofs/lean/CT/Ledger.lean::crossings_subset_and_drift_le
+  - lean:proofs/lean/CT/Ledger.lean::crossings_empty_of_rate_zero
+  - lean:proofs/lean/CT/Ledger.lean::block_function_const
+  - proofs/checks/test_holds.py::test_the_ledger_drift_within_rate_and_the_exempt_substrate
+  - proofs/checks/test_holds.py::test_without_refinement_the_drift_can_exceed_the_rate
+theorem.carrier.universal:
+  grade: theorem
+  statement: If a constraint holds in every instance of its domain, no contrast within the domain separates instances where it holds from instances where it fails, so no contrast method exhibits a specific carrier for it.
+  form: If a ⟦constraint⟧ holds in every instance of its domain, no contrast within the domain separates instances where it holds from instances where it fails, so no contrast method exhibits a specific carrier for it.
+  label: Universal carriage
+  label_form: Universal carriage
+  ordinary:
+  - word: holds
+    why: "a constraint holds in every instance: is true there, not the hold's verb"
+  - word: holds
+    why: "instances where it holds: where it is true, not the hold's verb"
+  standing: derived
+  status: checked
+  consumes:
+  - term.theory
+  - term.constraint
+  section: §5
+  source:
+    printed: §5
+    lean:
+    - proofs/lean/CT/Universal.lean
+  asserted:
+  - so no contrast method exhibits a specific carrier for it
+  evidence:
+  - lean:proofs/lean/CT/Universal.lean::no_contrast_of_universal
+  - proofs/checks/test_records.py::test_a_universal_constraint_has_no_contrast
+filed.carrier.searches:
+  grade: filed
+  statement: The searches for caloric and for a medium at rest each ended without a carrier, or with one kept only by exemption.
+  form: The searches for caloric and for a medium at rest each ended without a carrier, or with one kept only by ⟦exemption⟧.
+  ordinary:
+  - word: kept
+    why: 'a carrier kept only by exemption: retained in the theory, not a hold kept over a span'
+  standing: stated
+  status: stated
+  consumes: []
+  section: §5
+  reading:
+    instrument: none beyond the examination, since an examination of a text has no other
+    span: none beyond the text's date
+  source:
+    read_from:
+    - work: Fox (1971)
+      where: the history of the caloric theory and its successes, Laplace's account of the speed of sound among them
+      ref: fox1971
+      locator: the book, Open Library's record of its 1971 edition
+    - work: Rumford (1798)
+      where: the boring of cannon, water brought to the boil by the friction alone, the source of the heat appearing inexhaustible
+      ref: rumford1798
+      locator: Philosophical Transactions 88, the paper's text
+    - work: Joule (1850)
+      where: the paddle-wheel measurements, the work that raises a pound of water one degree at a fixed rate of exchange
+      ref: joule1850
+      locator: Philosophical Transactions 140, the paper's text
+    - work: Michelson and Morley (1887)
+      where: the results, no relative motion of the Earth and the medium found
+      ref: michelson-morley1887
+      locator: Wikisource's text, the results
+    - work: FitzGerald (1889)
+      where: the letter proposing that moving bodies contract, which hides the drift
+      ref: fitzgerald1889
+      locator: Wikisource's text of the letter
+    - work: Lorentz (1904)
+      where: section 1, the contraction of moving bodies given in his electron theory
+      ref: lorentz1904
+      locator: Wikisource's text, section 1
+    - work: Einstein (1905)
+      where: the introduction, the constancy of light's speed stated without the medium
+      ref: einstein1905
+      locator: Wikisource's text, the introduction
+theorem.hold.sustainable:
+  grade: theorem
+  statement: "Call a hold ι sustainable at budget B when rate(ι) ≤ B. The sustainable holds are closed under coarsening but not, in general, under common refinement, because the crossings of a common refinement are the union of its members' crossings. They have one finest member exactly when the common refinement of all the minimal ones, those with no sustainable proper refinement, is itself sustainable. The smallest case without one has three points. Take the course a, b, c at a budget of one crossing per two steps: {a | bc} and {ab | c} are each crossed once, and their common refinement {a | b | c} twice."
+  form: "Call a ⟦hold⟧ ι sustainable at budget B when rate(ι) ≤ B. The sustainable ⟦hold:plural⟧ are closed under coarsening but not, in general, under common refinement, because the ⟦crossing:plural⟧ of a common refinement are the union of its members' ⟦crossing:plural⟧. They have one finest member exactly when the common refinement of all the minimal ones, those with no sustainable proper refinement, is itself sustainable. The smallest case without one has three points. Take the ⟦course⟧ a, b, c at a budget of one ⟦crossing⟧ per two steps: {a | bc} and {ab | c} are each ⟦crossing:past⟧ once, and their common refinement {a | b | c} twice."
+  label: The world need not single out one individuation
+  label_form: The world need not single out one individuation
+  ordinary:
+  - word: rate
+    why: 'rate(ι): the function symbol in a formula'
+  - word: proper
+    why: "a proper refinement: a strict refinement, the lattice's sense, not properness"
+  standing: derived
+  status: checked
+  consumes:
+  - term.hold
+  - theorem.hold.budget
+  section: §6
+  source:
+    printed: Appendix A
+    lean:
+    - proofs/lean/CT/Sustainable.lean
+  finiteness:
+    use: spent
+    where: every sustainable hold lies above a minimal one because a course visits finitely many states, and the holds that split every other state off are finitely many; the set of states may be of any size
+  evidence:
+  - lean:proofs/lean/CT/Sustainable.lean::sustainable_of_le
+  - lean:proofs/lean/CT/Sustainable.lean::crossings_inf
+  - lean:proofs/lean/CT/Sustainable.lean::exists_isLeast_iff_sInf_minimal
+  - lean:proofs/lean/CT/Sustainable.lean::three_points_no_finest
+  - lean:proofs/lean/CT/Sustainable.lean::exists_finest_of_small
+  - proofs/checks/test_holds.py::test_rate_is_monotone_and_a_meet_is_crossed_where_either_member_is
+  - proofs/checks/test_holds.py::test_the_sustainable_holds_and_the_least_element_criterion
+  - proofs/checks/test_holds.py::test_the_criterion_holds_with_states_the_course_never_visits
+  - proofs/checks/test_holds.py::test_the_three_point_case
+  - proofs/checks/test_holds.py::test_two_points_or_one_step_have_a_finest_sustainable_hold
+filed.disclosure.profession:
+  grade: filed
+  statement: Scientific bodies and journals profess that the claims they publish are open to checking by others. The Royal Society takes its motto as a determination "to verify all statements by an appeal to facts determined by experiment" (Royal Society, n.d.), and the transparency guidelines written for journals begin from transparency, openness and reproducibility as "vital features of science" (Nosek et al., 2015, p. 1422).
+  form: Scientific bodies and journals profess that the claims they publish are open to checking by others. The Royal Society takes its motto as a determination "to verify all statements by an appeal to facts determined by experiment" (Royal Society, n.d.), and the transparency guidelines written for journals begin from transparency, openness and reproducibility as "vital features of science" (Nosek et al., 2015, p. 1422).
+  ordinary:
+  - word: checking
+    why: "open to checking by others: the professed checking, in the filed words' own sense"
+  standing: stated
+  status: stated
+  consumes: []
+  section: §8
+  reading:
+    instrument: none beyond the examination, since an examination of a text has no other
+    span: none beyond the text's date
+  source:
+    read_from:
+    - work: Royal Society (n.d.)
+      where: the passage in which the Society takes its motto, a web page without a date or a page number
+      words: to verify all statements by an appeal to facts determined by experiment
+      ref: royalsociety-nd
+      locator: https://royalsociety.org/about-us/who-we-are/history/
+    - work: Nosek et al. (2015)
+      where: p. 1422
+      words: vital features of science
+      ref: nosek-etal2015
+      locator: p. 1422, the article's first sentence
+term.disclosure:
+  grade: term
+  statement: A theory's *typing disclosure* states its candidates, its grain, the constraint it states, its admitted class and each claim's standing. Its *inference disclosure* states which claims are derived and from what, which are filed from the record, and which are fitted to one.
+  form: A theory's *⟦typing_disclosure⟧* states its ⟦candidate:plural⟧, its ⟦grain⟧, the ⟦constraint⟧ it states, its ⟦admitted_class⟧ and each claim's standing. Its *⟦inference_disclosure⟧* states which claims are derived and from what, which are filed from the record, and which are fitted to one.
+  standing: stated
+  status: stated
+  consumes:
+  - term.theory
+  - term.constraint
+  section: §8
+  source:
+    stipulated: §8
+theorem.disclosure.owed:
+  grade: theorem
+  statement: A second description checks a theory only on pairs the theory's grain merges, a record of its verdicts fixes no grain finer than ker v, and fit certifies only admission. So a field that holds filed.disclosure.profession owes, for each theory about reality it publishes, both disclosures, and nothing less lets another description know that it has checked all that it says.
+  form: A second ⟦description⟧ ⟦check:verb⟧ a theory only on pairs the theory's ⟦grain⟧ merges, a record of its ⟦verdict:plural⟧ fixes no ⟦grain⟧ finer than ker v, and fit certifies only ⟦admitted_class:noun⟧. So a field that holds filed.disclosure.profession owes, for each theory ⟦about_reality⟧ it publishes, both disclosures, and nothing less lets another ⟦description⟧ know that it has ⟦check:past⟧ all that it says.
+  ordinary:
+  - word: fixes
+    why: 'fixes no grain: determines, not a description fixing a value'
+  - word: holds
+    why: "a field that holds the premise: maintains it, not the hold's verb"
+  standing: derived
+  status: checked
+  consumes:
+  - filed.disclosure.profession
+  - term.disclosure
+  - theorem.record.certify
+  - theorem.model.admission
+  section: §8
+  source:
+    printed: §8
+    lean:
+    - proofs/lean/CT/Owed.lean
+  asserted:
+  - So a field that holds filed.disclosure.profession owes, for each theory about reality it publishes, both disclosures, and nothing less lets another description know that it has checked all that it says.
+  evidence:
+  - lean:proofs/lean/CT/Owed.lean::owed_core
+  - proofs/checks/test_records.py::test_a_second_description_checks_a_theory_only_where_its_grain_merges
+  - proofs/checks/test_records.py::test_what_a_record_cannot_certify
+  - proofs/checks/test_records.py::test_admission_is_never_identification
+  - proofs/checks/test_records.py::test_a_record_of_verdicts_fixes_no_grain_finer_than_the_kernel
+theorem.vocabulary.join:
+  grade: theorem
+  statement: "A join on words pairs the blocks of two fields' theories that their vocabularies name alike. Without a typing they share, whether disclosed or carried by a common formalism, theories in two fields can be joined only on their words, and a join on words is not invariant under relabeling: once there are two words and each field has a block, some renaming of one field's terms leaves its content as it was (theorem.invariance.orbit) and changes the join."
+  form: "A join on words pairs the ⟦block:plural⟧ of two fields' theories that their vocabularies name alike. Without a typing they share, whether disclosed or carried by a common formalism, theories in two fields can be joined only on their words, and a join on words is not invariant under ⟦relabeling⟧: once there are two words and each field has a ⟦block⟧, some renaming of one field's terms leaves its content as it was (theorem.invariance.orbit) and changes the join."
+  ordinary:
+  - word: invariant
+    why: 'invariant under relabeling: unchanged by a transformation, not what every transport fixes'
+  standing: derived
+  status: checked
+  consumes:
+  - term.constraint
+  - theorem.invariance.orbit
+  section: §8
+  source:
+    printed: §8
+    lean:
+    - proofs/lean/CT/Join.lean
+  asserted:
+  - Without a typing they share, whether disclosed or carried by a common formalism, theories in two fields can be joined only on their words
+  evidence:
+  - lean:proofs/lean/CT/Join.lean::exists_renaming_changes_wordJoin
+  - proofs/checks/test_records.py::test_a_join_on_words_is_not_invariant_under_relabeling
+term.cut:
+  grade: term
+  statement: 'A *cut* is the standpoint from which a description registers: the site at which it is made, the grain it holds, and the order in which it takes up what reaches it, each a hold kept over the span it registers. A claim about descriptions is *cut-invariant* when it holds of every description whatever its cut, and a law that is cut-invariant is *first order*.'
+  form: 'A *⟦cut⟧* is the standpoint from which a ⟦description⟧ ⟦registers⟧: the ⟦site⟧ at which it is made, the ⟦grain⟧ it ⟦hold:verb⟧, and the order in which it takes up what ⟦reach:verb⟧ it, each a ⟦hold⟧ ⟦kept⟧ over the ⟦span⟧ it ⟦registers⟧. A claim about ⟦description:plural⟧ is *⟦cut_invariant⟧* when it holds of every ⟦description⟧ whatever its ⟦cut⟧, and a law that is ⟦cut_invariant⟧ is *⟦first_order⟧*.'
+  ordinary:
+  - word: order
+    why: 'the order in which it takes up what reaches it: a sequence, the registering order, not a quantifier position'
+  - word: holds
+    why: "when it holds of every description: is true of it, not the hold's verb"
+  standing: stated
+  status: stated
+  consumes:
+  - term.theory
+  - term.hold
+  - term.reach.theory
+  - theorem.hold.budget
+  section: Appendix A
+  source:
+    stipulated: Appendix A
+theorem.invariance.relations:
+  grade: theorem
+  statement: 'Let d: X → Y and d′: X → Y′ be onto, and let relations R₁, …, Rₘ on Y and R′₁, …, R′ₘ on Y′ be given, Rᵢ and R′ᵢ of one arity. Pull a relation back along a description, so that d∗Rᵢ holds of (x₁, …, xₖ) when Rᵢ holds of (d(x₁), …, d(xₖ)). There is a bijection β: Y → Y′ with d′ = β ∘ d that carries each Rᵢ onto R′ᵢ if and only if ker d = ker d′ and d∗Rᵢ = d′∗R′ᵢ for every i.'
+  form: 'Let d: X → Y and d′: X → Y′ be onto, and let relations R₁, …, Rₘ on Y and R′₁, …, R′ₘ on Y′ be given, Rᵢ and R′ᵢ of one arity. Pull a relation back along a ⟦description⟧, so that d∗Rᵢ holds of (x₁, …, xₖ) when Rᵢ holds of (d(x₁), …, d(xₖ)). There is a bijection β: Y → Y′ with d′ = β ∘ d that carries each Rᵢ onto R′ᵢ if and only if ker d = ker d′ and d∗Rᵢ = d′∗R′ᵢ for every i.'
+  ordinary:
+  - word: arity
+    why: "of one arity: the number of a relation's arguments, not the counting measure's order"
+  - word: holds
+    why: "d∗Rᵢ holds of: is true of, not the hold's verb"
+  - word: holds
+    why: "Rᵢ holds of: is true of, not the hold's verb"
+  standing: derived
+  status: checked
+  consumes:
+  - theorem.invariance.orbit
+  section: Appendix A
+  source:
+    printed: Appendix A
+    lean:
+    - proofs/lean/CT/Relations.lean
+  evidence:
+  - lean:proofs/lean/CT/Relations.lean::exists_equiv_carrying_iff
+  - proofs/checks/test_invariance.py::test_a_renaming_carries_the_relations_exactly_when_they_pull_back_alike
+  - tests/test_disclosure.py::test_relabeling_changes_the_text_exactly_at_the_tokens
+theorem.hold.budget:
+  grade: theorem
+  statement: 'Call an act that restores a hold after a crossing a *write*, say that the hold is *kept* over the span when each of its crossings is answered by at least one write, and let a budget B allow at most B writes per step. A hold kept within budget B has rate(ι) ≤ B. Rate is monotone under refinement: if ι ⊆ ι′, then cross(ι′) ⊆ cross(ι), so rate(ι′) ≤ rate(ι).'
+  form: 'Call an act that restores a ⟦hold⟧ after a ⟦crossing⟧ a *⟦write⟧*, say that the ⟦hold⟧ is *⟦kept⟧* over the ⟦span⟧ when each of its ⟦crossing:plural⟧ is answered by at least one ⟦write⟧, and let a budget B allow at most B ⟦write:plural⟧ per step. A ⟦hold⟧ ⟦kept⟧ within budget B has rate(ι) ≤ B. ⟦^rate⟧ is monotone under refinement: if ι ⊆ ι′, then cross(ι′) ⊆ cross(ι), so rate(ι′) ≤ rate(ι).'
+  label: The bound
+  label_form: The bound
+  ordinary:
+  - word: rate
+    why: 'rate(ι): the function symbol in a formula'
+  - word: cross
+    why: 'cross(ι′): the function symbol in a formula'
+  - word: cross
+    why: 'cross(ι): the function symbol in a formula'
+  - word: rate
+    why: 'rate(ι′): the function symbol in a formula'
+  - word: rate
+    why: 'rate(ι): the function symbol in a formula'
+  standing: derived
+  status: checked
+  consumes:
+  - term.hold
+  section: Appendix A
+  source:
+    printed: Appendix A
+    lean:
+    - proofs/lean/CT/Budget.lean
+  finiteness:
+    use: spent
+    where: a kept hold's crossings number at most B writes a step over the span's n steps
+  evidence:
+  - lean:proofs/lean/CT/Budget.lean::rate_le_of_kept
+  - lean:proofs/lean/CT/Budget.lean::crossings_subset_and_rate_le_of_le
+  - proofs/checks/test_holds.py::test_the_bound_a_kept_hold_has_its_rate_within_the_budget
+  - proofs/checks/test_holds.py::test_without_writes_a_hold_keeps_any_rate_at_budget_zero
+  - proofs/checks/test_holds.py::test_rate_is_monotone_and_a_meet_is_crossed_where_either_member_is
+theorem.hold.free:
+  grade: theorem
+  statement: 'Call a hold *free* on a set of courses when no step of any of them crosses it, so that the block it assigns is conserved along each course, and let γ be the partition their steps generate, the finest partition that puts xₜ and xₜ₊₁ in one block at every step of every course. A hold ι is free exactly when γ ⊆ ι, so the free holds are the partitions from γ up to the indiscrete one. A free hold is exact, with no drift to tolerate, and unpaid: a hold is free exactly when it can be kept at budget zero.'
+  form: 'Call a ⟦hold⟧ *⟦free⟧* on a set of ⟦course:plural⟧ when no step of any of them ⟦crossing:verb⟧ it, so that the ⟦block⟧ it assigns is conserved along each ⟦course⟧, and let γ be the partition their steps generate, the finest partition that puts xₜ and xₜ₊₁ in one ⟦block⟧ at every step of every ⟦course⟧. A ⟦hold⟧ ι is ⟦free⟧ exactly when γ ⊆ ι, so the ⟦free⟧ ⟦hold:plural⟧ are the partitions from γ up to the indiscrete one. A ⟦free⟧ ⟦hold⟧ is exact, with no drift to tolerate, and unpaid: a ⟦hold⟧ is ⟦free⟧ exactly when it can be ⟦kept⟧ at budget zero.'
+  label: The exact case
+  label_form: The exact case
+  standing: derived
+  status: checked
+  consumes:
+  - term.hold
+  - theorem.hold.budget
+  section: Appendix A
+  source:
+    printed: Appendix A
+    lean:
+    - proofs/lean/CT/Free.lean
+  evidence:
+  - lean:proofs/lean/CT/Free.lean::isFree_iff
+  - proofs/checks/test_holds.py::test_the_free_holds_are_the_coarsenings_of_the_step_partition
+term.selection.theory:
+  grade: term
+  statement: "Let P be a census of a population and P′ the next, with one trait measured at both, z on P and z′ on P′, and let parentage give each member j of P′ weights aⱼᵢ ≥ 0 over the members i of P. Write wᵢ = Σⱼ aⱼᵢ for the fitness of i, z′ᵢ = Σⱼ aⱼᵢ z′ⱼ / wᵢ for the mean trait of its offspring, with wᵢ z′ᵢ = Σⱼ aⱼᵢ z′ⱼ counted as zero for a member with none, and Δzᵢ = z′ᵢ − zᵢ, with means, variances and covariances taken over P and w̄ the mean fitness. The theory has two constraints. *Descent*: every member of P′ descends from members of P, Σᵢ aⱼᵢ = 1 for every j, with one weight of 1 for an asexual parent and two of ½ for two parents. *Faithful transmission*: each offspring's trait is its parents' mean, z′ⱼ = Σᵢ aⱼᵢ zᵢ. Its candidates are records of two censuses with their parentage, and its admitted class is the records that meet both."
+  form: "Let P be a census of a population and P′ the next, with one trait measured at both, z on P and z′ on P′, and let parentage give each member j of P′ weights aⱼᵢ ≥ 0 over the members i of P. Write wᵢ = Σⱼ aⱼᵢ for the fitness of i, z′ᵢ = Σⱼ aⱼᵢ z′ⱼ / wᵢ for the mean trait of its offspring, with wᵢ z′ᵢ = Σⱼ aⱼᵢ z′ⱼ counted as zero for a member with none, and Δzᵢ = z′ᵢ − zᵢ, with means, variances and covariances taken over P and w̄ the mean fitness. The theory has two ⟦constraint:plural⟧. *⟦^descent⟧*: every member of P′ ⟦descent:verb⟧ from members of P, Σᵢ aⱼᵢ = 1 for every j, with one weight of 1 for an asexual parent and two of ½ for two parents. *⟦^faithful_transmission⟧*: each offspring's trait is its parents' mean, z′ⱼ = Σᵢ aⱼᵢ zᵢ. Its ⟦candidate:plural⟧ are records of two censuses with their parentage, and its ⟦admitted_class⟧ is the records that meet both."
+  ordinary:
+  - word: Write
+    why: 'Write wᵢ for: the verb that introduces notation, not a re-separation restoring a hold'
+  standing: stated
+  status: stated
+  consumes:
+  - term.theory
+  - term.constraint
+  section: Appendix C
+  source:
+    stipulated: Appendix C
+  finiteness:
+    use: spent
+    where: means, variances and covariances are taken over a finite census
+theorem.selection.price:
+  grade: theorem
+  statement: Under descent, w̄ Δz̄ = Cov(w, z) + E(w Δz).
+  form: Under ⟦descent⟧, w̄ Δz̄ = Cov(w, z) + E(w Δz).
+  label: Price's identity
+  label_form: Price's identity
+  standing: derived
+  status: checked
+  consumes:
+  - term.selection.theory
+  section: Appendix C
+  source:
+    printed: Appendix C
+    lean:
+    - proofs/lean/CT/Selection.lean
+  evidence:
+  - lean:proofs/lean/CT/Selection.lean::price
+  - proofs/checks/test_selection.py::test_prices_identity_on_every_asexual_record
+  - proofs/checks/test_selection.py::test_prices_identity_and_lewontins_principle_on_two_parent_records
+  - proofs/checks/test_selection.py::test_appendix_cs_exits
+theorem.selection.faithful:
+  grade: theorem
+  statement: 'Under both constraints, with a next census that is not empty, E(w Δz) = 0 and Δz̄ = Cov(w, z)/w̄: the mean trait changes exactly when trait and fitness covary, and in the direction of the covariance.'
+  form: 'Under both ⟦constraint:plural⟧, with a next census that is not empty, E(w Δz) = 0 and Δz̄ = Cov(w, z)/w̄: the mean trait changes exactly when trait and fitness covary, and in the direction of the covariance.'
+  label: Lewontin's principle, exact
+  label_form: Lewontin's principle, exact
+  standing: derived
+  status: checked
+  consumes:
+  - theorem.selection.price
+  section: Appendix C
+  source:
+    printed: Appendix C
+    lean:
+    - proofs/lean/CT/Selection.lean
+  evidence:
+  - lean:proofs/lean/CT/Selection.lean::lewontin
+  - proofs/checks/test_selection.py::test_lewontins_principle_on_every_faithful_asexual_record
+  - proofs/checks/test_selection.py::test_prices_identity_and_lewontins_principle_on_two_parent_records
+  - proofs/checks/test_selection.py::test_appendix_cs_exits
+theorem.selection.fitness:
+  grade: theorem
+  statement: Over three censuses, the second not empty, take fitness itself as the trait and let it be transmitted faithfully. Then the change in mean fitness is Var(w)/w̄ ≥ 0, zero exactly when every member has the same fitness.
+  form: Over three censuses, the second not empty, take fitness itself as the trait and let it be ⟦faithful_transmission:verb⟧. Then the change in mean fitness is Var(w)/w̄ ≥ 0, zero exactly when every member has the same fitness.
+  label: The fundamental theorem, simplest form
+  label_form: The fundamental theorem, simplest form
+  standing: derived
+  status: checked
+  consumes:
+  - theorem.selection.faithful
+  section: Appendix C
+  source:
+    printed: Appendix C
+    lean:
+    - proofs/lean/CT/Selection.lean
+  evidence:
+  - lean:proofs/lean/CT/Selection.lean::fisher
+  - proofs/checks/test_selection.py::test_the_fundamental_theorem_on_every_faithful_three_census_record
+  - proofs/checks/test_selection.py::test_appendix_cs_exits

@@ -1,0 +1,44 @@
+{
+  "upload_type": "software",
+  "title": "Every theory about reality is a constraint theory: the claims as records, with Lean 4 proofs and exact checks",
+  "creators": [
+    {
+      "name": "Swanson, David T.",
+      "orcid": "0009-0003-0580-6476"
+    }
+  ],
+  "description": "<p><strong>What it is.</strong> The repository that holds the paper's checks: its claims as records, their proofs, and the renders generated from both, in three layers. The records in <code>claims/</code> are the theory, one record per claim the paper displays, under the key that heads its display; each states its grade, its statement, the claims it consumes and where it comes from. Every technical word of a record is a token of the labels table in <code>labels/</code>, so a renaming edits that table alone, and the validator shows that relabeling changes the text where tokens stand and nowhere else.</p>\n<p><strong>What it proves.</strong> In Lean 4 with Mathlib, with no sorry and no added axiom, in 147 declarations: each theorem and identity the paper displays, among them the thesis, the five consequences, the minimal theory of reality's horizon, present, mediation and correction, universal carriage, the decay ledger, the sustainable holds, and Price's identity, Lewontin's principle and the fundamental theorem. <code>proofs/blueprint.md</code> links each derived claim to the declarations that prove it.</p>\n<p><strong>What it computes.</strong> Each theorem tested exactly on small cases in <code>proofs/checks/</code>, on the partition lattice the library in <code>lattice/</code> computes, the detector on the case sets in <code>cases/</code>; the validator, which runs every check a valid disclosure passes, on the records and on each disclosure, and writes <code>validator/report.md</code>; and the renders, generated, never typed or drawn: the tables in <code>tables/</code>, the figures in <code>figures/</code>, and in <code>disclosure/</code> the dependency map and each theory's disclosure, its typing and its inference.</p>\n<p><strong>Records.</strong> <code>claims/kernels.yaml</code> gives each disclosed theory its kernel, and <code>claims/ledger.yaml</code> the graph's version with every record it superseded, kept as it stood. <code>searches/</code> holds the record of each search a sentence about a literature rests on: its queries, what they returned on the day they ran, and the results examined. <code>tables/differencing.md</code> sets each part of the account beside the positions nearest it in the literature, with what the account recovers and what it adds.</p>\n<p><strong>What it is not.</strong> It holds no measurement and no experiment, so it runs none, and it is not a library or a product: each file answers a claim of the paper, and the table in its README says which. The claims hold or fail the same without it; what it settles is whether anyone has to take them on trust.</p>\n<p><strong>Check.</strong> <code>pip install -e \".[dev]\"</code>, then <code>make validate</code> for the validator and <code>make check</code> for every check and test; <code>make lean</code> rebuilds the proofs with the Lean toolchain and packages that <code>proofs/lean/</code> pins.</p>\n<p><strong>Relation.</strong> It supplements the paper, whose data availability statement cites this archive, and each record carries the other's DOI in its related works.</p>",
+  "keywords": [
+    "constraint theory",
+    "admitted class",
+    "carrier",
+    "decay ledger",
+    "typing disclosure",
+    "inference disclosure",
+    "validator",
+    "dependency map",
+    "exact checks",
+    "partition lattice",
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "reproducibility",
+    "sustainable holds",
+    "Price equation",
+    "Lewontin's principle",
+    "philosophy of science",
+    "natural selection",
+    "second law of thermodynamics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25323343",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "language": "eng"
+}

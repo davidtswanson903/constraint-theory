@@ -1,0 +1,320 @@
+# The labels table: every technical word of the paper's records, one row per label. The structure column is the
+# object and the words are presentation, so renaming edits this table and nothing else, and the theory is unchanged
+# under any substitution that keeps the rows distinct. Each record's form writes every technical occurrence of a
+# label word as a token resolved from this table (labels/__init__.py).
+#
+# Each row: its key (the token's name, never shown), its word, the forms the records use beside it (a plural, a verb
+# form, an adjective), its level in the account (null for a word only one of the paper's two minimal theories uses,
+# named under `theory`), and the structure it names. The first thirty rows are the paper's labels as received. A row
+# marked `draft` is this repository's draft of a word the paper defines that the received table lacks: its structure
+# is taken from the display or the section named under `defined_by`, and a word the received table gives replaces it.
+
+- key: description
+  word: description
+  forms: {plural: descriptions, verb: describes}
+  level: 1
+  structure: a map from what is available at a site to what is recorded there
+- key: site
+  word: site
+  forms: {plural: sites}
+  level: 1
+  structure: 'where a description is enacted: what is available there and what is recorded; in an arrangement, a node
+    with its register and holds'
+- key: grain
+  word: grain
+  forms: {plural: grains}
+  level: 1
+  structure: 'the description''s kernel: the pairs it does not tell apart'
+- key: course
+  word: course
+  forms: {plural: courses}
+  level: 2
+  structure: one state obtaining at each step over a span
+- key: span
+  word: span
+  level: 2
+  structure: the ticks across which holds must cooperate for statements to register
+- key: clock
+  word: clock
+  level: 2
+  structure: a hold on the registering order
+- key: hold
+  word: hold
+  forms: {plural: holds, verb: holds, past: held}
+  level: 2
+  structure: a quantity stipulated invariant over a span at a grain
+- key: tolerance
+  word: tolerance
+  forms: {plural: tolerances}
+  level: 2
+  structure: the drift under which what requires the hold is still served
+- key: rate
+  word: rate
+  level: 2
+  structure: the course's crossing rate of the held quantity's kernel
+- key: write
+  word: write
+  forms: {plural: writes}
+  level: 2
+  structure: a re-separation of a crossed pair, restoring the hold
+- key: sole_channel
+  word: sole channel
+  forms: {adjective: sole-channel}
+  level: 2
+  structure: later descriptions take earlier ones as their only route to the object
+- key: side_channel
+  word: side channel
+  level: 2
+  structure: an independent downstream route to the object
+- key: cut
+  word: cut
+  forms: {plural: cuts}
+  level: 3
+  structure: the minimal package of holds under which registering is possible
+- key: substrate
+  word: substrate
+  level: 3
+  structure: the held surface of a cut
+- key: enactment
+  word: enactment
+  level: 3
+  structure: the form of a response, taken from the act
+- key: transport
+  word: transport
+  level: 3
+  structure: a redescription between cuts
+- key: invariant
+  word: invariant
+  level: 3
+  structure: what every transport fixes
+- key: orders
+  word: orders
+  forms: {singular: order}
+  level: 3
+  structure: 'quantifier positions over cuts: every, one, within one, none'
+- key: between
+  word: between
+  level: 3
+  structure: the pairs no admissible describer separates
+- key: formal_theory
+  word: formal theory
+  level: 4
+  structure: a grain on candidates plus a verdict that factors through it
+- key: admitted_class
+  word: admitted class
+  forms: {verb: admits, verb_base: admit, noun: admission}
+  level: 4
+  structure: the verdict's acceptance preimage
+- key: check
+  word: check
+  forms: {verb: checks, gerund: checking, past: checked}
+  level: 4
+  structure: the pairs a second grain separates and the first does not
+- key: properness
+  word: properness
+  forms: {adjective: proper}
+  level: 4
+  structure: certified only by an exhibited exclusion
+- key: register
+  word: register
+  level: 4
+  structure: a second grain over spans and sources, written before verification
+- key: model
+  word: model
+  level: 5
+  structure: a family admitted by measurements at a cut, parameters set by fit
+- key: residue
+  word: residue
+  level: 5
+  structure: the merged-pair count of a grain
+- key: arity
+  word: arity
+  level: 5
+  structure: the order of the counting measure on a grain
+- key: relabeling
+  word: relabeling
+  level: 4
+  structure: a substitution on a representation that fixes the graph — kernel and relations
+- key: redescription
+  word: redescription
+  forms: {plural: redescriptions}
+  level: 3
+  structure: 'a new admissible description of the same arrangement: what each site registers and holds, and how sites
+    join, stay as they were'
+- key: cut_invariant
+  word: cut-invariant
+  level: 3
+  structure: holding at every cut, whatever its grain and site
+
+# Drafted rows: words the paper defines that the received table lacks.
+- key: about_reality
+  word: about reality
+  level: 4
+  structure: a theory whose rejected set is not empty
+  draft: true
+  defined_by: term.proper
+- key: assignment
+  word: assignment
+  forms: {plural: assignments}
+  level: null
+  theory: reality
+  structure: a value for every event
+  draft: true
+  defined_by: term.reach.theory
+- key: block
+  word: block
+  forms: {plural: blocks}
+  level: 1
+  structure: a class of a description's kernel
+  draft: true
+  defined_by: term.theory
+- key: candidate
+  word: candidate
+  forms: {plural: candidates}
+  level: 4
+  structure: a member of the set a formal theory's verdict judges
+  draft: true
+  defined_by: term.theory
+- key: cone
+  word: cone
+  level: 3
+  structure: 'the events that reach an event, C(e) = {e′ : e′ ≼ e}'
+  draft: true
+  defined_by: term.reach.theory
+- key: constraint
+  word: constraint
+  forms: {plural: constraints}
+  level: 4
+  structure: the quotient of the candidates by a grain, with the relations its formalizations induce on the blocks, up
+    to isomorphism commuting with the quotient map
+  draft: true
+  defined_by: term.constraint
+- key: crossing
+  word: crossing
+  forms: {plural: crossings, verb: crosses, verb_base: cross, past: crossed}
+  level: 2
+  structure: a step of a course whose two states lie in different blocks of a hold
+  draft: true
+  defined_by: term.hold
+- key: descent
+  word: descent
+  forms: {verb: descends}
+  level: null
+  theory: selection
+  structure: every member of the next census descends from members of the census, its parentage weights summing to one
+  draft: true
+  defined_by: term.selection.theory
+- key: event
+  word: event
+  forms: {plural: events}
+  level: null
+  theory: reality
+  structure: a site paired with a time, e = (s, t)
+  draft: true
+  defined_by: term.reach.theory
+- key: exemption
+  word: exemption
+  level: 4
+  structure: a substrate excused from the ledger by being given exactly the invariance its constraint already had
+  draft: true
+  defined_by: §5
+- key: faithful_transmission
+  word: faithful transmission
+  forms: {verb: transmitted faithfully}
+  level: null
+  theory: selection
+  structure: each offspring's trait is its parents' mean
+  draft: true
+  defined_by: term.selection.theory
+- key: finite_reach
+  word: finite reach
+  level: 1
+  structure: bounds r, τ > 0 such that every hop spans at most r and takes at least τ
+  draft: true
+  defined_by: term.reach.theory
+- key: fixes
+  word: fixes
+  level: 3
+  structure: a description fixes the value at an event when every two assignments it records alike agree there
+  draft: true
+  defined_by: term.reach.theory
+- key: free
+  word: free
+  level: 2
+  structure: a hold no step of any course crosses, so that the block it assigns is conserved along each course
+  draft: true
+  defined_by: theorem.hold.free
+- key: hop
+  word: hop
+  forms: {plural: hops}
+  level: null
+  theory: reality
+  structure: what is at one event bearing directly on another, e′ → e
+  draft: true
+  defined_by: term.reach.theory
+- key: inference_disclosure
+  word: inference disclosure
+  level: 4
+  structure: which claims are derived and from what, which are filed from the record, and which are fitted to one
+  draft: true
+  defined_by: term.disclosure
+- key: reach
+  word: reach
+  forms: {verb: reaches, past: reached}
+  level: 3
+  structure: the reflexive and transitive closure of the hops, ≼
+  draft: true
+  defined_by: term.reach.theory
+- key: registerable
+  word: registerable
+  forms: {noun: registerability, past: registered}
+  level: 4
+  structure: a constraint some record at a grain exhibits a rejection of
+  draft: true
+  defined_by: §4
+- key: registers
+  word: registers
+  forms: {gerund: registering}
+  level: 1
+  structure: 'what a description takes into its value: the part U of an assignment its value depends on alone,
+    d(w) = g(w|U) for some g'
+  draft: true
+  defined_by: term.reach.theory
+- key: situatedness
+  word: situatedness
+  level: 1
+  structure: every description is made at an event and registers only its cone
+  draft: true
+  defined_by: term.reach.theory
+- key: typing_disclosure
+  word: typing disclosure
+  level: 4
+  structure: a theory's candidates, its grain, the constraint it states, its admitted class and each claim's standing
+  draft: true
+  defined_by: term.disclosure
+- key: verdict
+  word: verdict
+  forms: {plural: verdicts}
+  level: 4
+  structure: a map from the candidates to {0, 1} that depends on a candidate only through its block
+  draft: true
+  defined_by: term.theory
+- key: kept
+  word: kept
+  level: 2
+  structure: a hold each of whose crossings over a span is answered by at least one write
+  draft: true
+  defined_by: theorem.hold.budget
+- key: first_order
+  word: first order
+  level: 3
+  structure: 'the order of a cut-invariant law: the quantifier position every'
+  draft: true
+  defined_by: term.cut
+- key: constraint_theory
+  word: constraint theory
+  level: 4
+  structure: a theory whose verdict depends on a candidate only through its block, so that what it says is a
+    constraint
+  draft: true
+  defined_by: §3

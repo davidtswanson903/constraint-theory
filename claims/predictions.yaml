@@ -1,0 +1,27 @@
+# The predictions: what the work stakes on data not yet released, kept apart from the claims. A claim states what
+# the work establishes; a prediction what it stakes. A prediction rests on claims, and no claim rests on one.
+# Each: its statement (values as tokens), the claims it rests on (`consumes`), and its status, open or checked; a checked
+# prediction names its evidence, the tests that compute what it predicts. The paper marks it `% prediction: key`.
+# A prediction published on its own page before its data would be registered in registrations.yaml beside this file; none
+# is.
+# The two predictions the paper states inside theorem displays, word for word, split from them: each is shown in the
+# display of the theorem it rests on, which `display` names, and carries its form and its ordinary list, as the
+# claims do.
+
+prediction.carrier.universal:
+  statement: The prediction is that every search for such a carrier ends without one, or with a candidate that survives only by an exemption. It fails if one constraint, classed as universal independently of the search, had a specific carrier found by a contrast method.
+  form: The prediction is that every search for such a carrier ends without one, or with a candidate that survives only by an ⟦exemption⟧. It fails if one ⟦constraint⟧, classed as universal independently of the search, had a specific carrier found by a contrast method.
+  ordinary:
+  - word: candidate
+    why: "a candidate that survives: a proposed carrier, not a member of a theory's candidates"
+  status: open
+  display: theorem.carrier.universal
+  consumes:
+  - theorem.carrier.universal
+prediction.vocabulary.join:
+  statement: So work joined on vocabulary fails in three ways, as a mechanism imported with a word, as a claim carried without its conditions, and as a dispute in which one word names two grains, while work joined on disclosed typings composes across fields that share no words. The prediction fails if work joined on vocabulary alone is shown to carry its source's constraint, conditions included, as reliably as work joined on disclosed typings.
+  form: So work joined on vocabulary fails in three ways, as a mechanism imported with a word, as a claim carried without its conditions, and as a dispute in which one word names two ⟦grain:plural⟧, while work joined on disclosed typings composes across fields that share no words. The prediction fails if work joined on vocabulary alone is shown to carry its source's ⟦constraint⟧, conditions included, as reliably as work joined on disclosed typings.
+  status: open
+  display: theorem.vocabulary.join
+  consumes:
+  - theorem.vocabulary.join

@@ -1,0 +1,175 @@
+"""Partitions of a finite set, ordered by refinement: the partition lattice Appendix A works in, with the kernel of a
+map, the meet and the join, and the pairs one partition merges and another separates, on which the second checks the
+first.
+
+A partition is a frozenset of blocks, each a non-empty frozenset of the set's elements, so equal partitions compare
+equal and hash alike. The finer of two partitions is the smaller: π refines π′ when every block of π lies inside a
+block of π′. The discrete partition, each element alone, lies below every partition, and the indiscrete one, a single
+block, above every partition. The meet π ∧ π′ is the common refinement, whose blocks are the non-empty intersections
+of theirs; the join π ∨ π′ is the finest partition both refine, the transitive closure of their union.
+"""
+from __future__ import annotations
+
+from collections.abc import Callable, Hashable, Iterable, Iterator
+
+from repokit.equations import equation
+
+Partition = frozenset
+
+
+def partition(blocks: Iterable[Iterable[Hashable]]) -> Partition:
+    """The partition with these blocks, empty blocks dropped."""
+    return frozenset(frozenset(block) for block in blocks if block)
+
+
+def elements(p: Partition) -> frozenset:
+    """The set a partition partitions, the union of its blocks."""
+    return frozenset().union(*p)
+
+
+def discrete(points: Iterable[Hashable]) -> Partition:
+    """The discrete partition, each element in a block of its own: the finest."""
+    return partition([x] for x in points)
+
+
+def indiscrete(points: Iterable[Hashable]) -> Partition:
+    """The indiscrete partition, every element in one block: the coarsest."""
+    return partition([list(points)])
+
+
+@equation("term.theory")
+def kernel(f: Callable[[Hashable], Hashable], points: Iterable[Hashable]) -> Partition:
+    """The kernel of a map, ker f = {(x, x′) : f(x) = f(x′)}, as the partition into the fibres of f: the blocks of a
+    description (term.theory)."""
+    fibres: dict = {}
+    for x in points:
+        fibres.setdefault(f(x), []).append(x)
+    return partition(fibres.values())
+
+
+def block_map(p: Partition) -> dict:
+    """Each element's block, so that two elements share a block exactly when they map to one."""
+    return {x: block for block in p for x in block}
+
+
+def same_block(p: Partition, x: Hashable, y: Hashable) -> bool:
+    """Whether x and y lie in one block of p, the relation p is taken as."""
+    return any(x in block and y in block for block in p)
+
+
+def related_pairs(p: Partition) -> frozenset:
+    """The partition taken as the equivalence relation it is: the ordered pairs that lie in one block."""
+    return frozenset((x, y) for block in p for x in block for y in block)
+
+
+@equation("theorem.record.certify")
+def checked_pairs(checked: Partition, checker: Partition) -> frozenset:
+    """The ordered pairs the first partition merges and the second separates: ker d ∖ ker e for checked = ker d and
+    checker = ker e, the pairs on which e checks d (theorem.record.certify (c)). Each unordered pair appears in both
+    orders, and no pair of an element with itself."""
+    return related_pairs(checked) - related_pairs(checker)
+
+
+@equation("theorem.record.certify")
+def checked_count(checked: Partition, checker: Partition) -> int:
+    """The number of unordered pairs of distinct elements the first partition merges and the second separates:
+    |ker d ∖ ker e| / 2, the count theorem.record.certify (c) gives checking."""
+    return len(checked_pairs(checked, checker)) // 2
+
+
+@equation("identity.regress.coarsening")
+def refines(p: Partition, q: Partition) -> bool:
+    """π ⊆ π′: every block of p lies inside a block of q, so p is the finer and q a coarsening of it, the order in
+    which identity.regress.coarsening has ker d₁ ⊆ ker d₂."""
+    return all(any(block <= other for other in q) for block in p)
+
+
+@equation("theorem.hold.sustainable")
+def meet(p: Partition, q: Partition) -> Partition:
+    """The common refinement p ∧ q, whose blocks are the non-empty intersections of the blocks of p and q, the meet
+    whose crossings theorem.hold.sustainable pools."""
+    return partition(a & b for a in p for b in q)
+
+
+def _union_find(points: Iterable[Hashable], links: Iterable[tuple]) -> Partition:
+    """The finest partition of the points that puts each linked pair in one block."""
+    parent = {x: x for x in points}
+
+    def root(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    for x, y in links:
+        parent[root(x)] = root(y)
+    return kernel(root, list(parent))
+
+
+@equation("theorem.hold.free")
+def generated(links: Iterable[tuple], points: Iterable[Hashable]) -> Partition:
+    """The partition a set of pairs generates on the points: the finest one that puts each pair in one block, the
+    equivalence relation the pairs generate, as theorem.hold.free's γ is generated by the steps."""
+    return _union_find(points, links)
+
+
+@equation("theorem.redescription.detector")
+def join(p: Partition, q: Partition) -> Partition:
+    """The join p ∨ q, the finest partition both refine: the transitive closure of their union, which
+    theorem.redescription.detector takes of the fixed refinements."""
+    links = [(x, y) for part in (p, q) for block in part for x in block for y in block]
+    return _union_find(elements(p) | elements(q), links)
+
+
+@equation("theorem.hold.sustainable")
+def meet_all(members: Iterable[Partition], points: Iterable[Hashable]) -> Partition:
+    """The common refinement of every member, the indiscrete partition of the points when there is none: of the
+    minimal sustainable holds, the one theorem.hold.sustainable asks to be sustainable."""
+    result = indiscrete(points)
+    for member in members:
+        result = meet(result, member)
+    return result
+
+
+@equation("theorem.redescription.detector")
+def join_all(members: Iterable[Partition], points: Iterable[Hashable]) -> Partition:
+    """The join of every member, the discrete partition of the points when there is none: the finest partition
+    every member refines, theorem.redescription.detector's sorting when the members are its fixed refinements."""
+    result = discrete(points)
+    for member in members:
+        result = join(result, member)
+    return result
+
+
+def partitions(points: Iterable[Hashable]) -> Iterator[Partition]:
+    """Every partition of the points, each once: the first point joins a block of a partition of the rest, or stands
+    alone."""
+    points = list(points)
+    if not points:
+        yield frozenset()
+        return
+    first, rest = points[0], points[1:]
+    for smaller in partitions(rest):
+        yield smaller | {frozenset([first])}
+        for block in smaller:
+            yield (smaller - {block}) | {block | {first}}
+
+
+def minimal(members: Iterable[Partition]) -> list[Partition]:
+    """The members with no strictly finer member among them."""
+    members = list(members)
+    return [m for m in members if not any(other != m and refines(other, m) for other in members)]
+
+
+def least(members: Iterable[Partition]) -> Partition | None:
+    """The member every member coarsens, its finest, or None when there is none."""
+    members = list(members)
+    found = [m for m in members if all(refines(m, other) for other in members)]
+    return found[0] if found else None
+
+
+def greatest(members: Iterable[Partition]) -> Partition | None:
+    """The member that coarsens every member, its coarsest, or None when there is none."""
+    members = list(members)
+    found = [m for m in members if all(refines(other, m) for other in members)]
+    return found[0] if found else None

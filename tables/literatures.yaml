@@ -1,0 +1,41 @@
+# Table 2, the three literatures: one record per field, its three cells as the paper's table gives them, and
+# under `instances` each instance the middle cell names, in its words, with the works section 2a of the paper
+# cites for it by their author-year keys. The caption is the paper's. ct.tables renders the table and its
+# instances.
+caption: "One derivation, three fields. Each field reached its instance of a step in its own terms."
+columns:
+- Field
+- Its proved instance
+- The step it fills
+rows:
+- field: Physics
+  instance: relativity of simultaneity; horizon structure
+  step: the cone; no site fixes the present
+  instances:
+  - words: relativity of simultaneity
+    cited:
+    - Einstein (1905)
+  - words: horizon structure
+    cited:
+    - Rindler (1956)
+- field: Distributed computing
+  instance: no global state observed at an instant, only consistent cuts assembled after the fact; no common knowledge over uncertain channels; the consensus impossibilities
+  step: no global now; coordination on stale composites
+  instances:
+  - words: no global state observed at an instant, only consistent cuts assembled after the fact
+    cited:
+    - Lamport (1978)
+    - Chandy & Lamport (1985)
+  - words: no common knowledge over uncertain channels
+    cited:
+    - Halpern & Moses (1990)
+  - words: the consensus impossibilities
+    cited:
+    - Fischer et al. (1985)
+- field: Economics
+  instance: the knowledge problem
+  step: staleness distributed, no center exempt
+  instances:
+  - words: the knowledge problem
+    cited:
+    - Hayek (1945)
